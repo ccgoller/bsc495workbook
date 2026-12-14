@@ -36,8 +36,8 @@ We will be working with fungi, which are generally not harmful to humans, but ca
 Additionally, we may not be able to work in a laminar flow hood, which increases the risk of contamination. Be extra cautious with sterile technique and be prepared for some contamination in your plates. **Work carefully and do not leave plates open for long periods of time.**
 :::
 
-**Water Agar Plates:**
-Student scholars isolate fungal endophytes from leaves on water agar. We use one 100x15mm Petri dish to plate up to 6 leaf discs (@fig-Wateragar).
+**[Water Agar](glossary.qmd#gloss-wateragar) Plates:**
+Student scholars isolate fungal [endophytes](glossary.qmd#gloss-endophyte) from leaves on water agar. We use one 100x15mm Petri dish to plate up to 6 leaf discs (@fig-Wateragar).
 
 **Water Agar Recipe:**
 Suspend 39 grams bacteriological agar in 1000 mL (1 L) distilled water. Heat to boiling to dissolve the medium completely (in most cases, this step can be skipped as autoclaving will dissolve media). Sterilize by autoclaving at 15 lbs pressure at 121 °C for 15 minutes.
@@ -50,10 +50,10 @@ Place all Petri dishes in an autoclavable bag and sterilize at 15 lbs. pressure 
 ## Module 1.2 – Metadata Directions
 
 ### Metadata
-**Metadata** is the data providing information about other data. 
+**[Metadata](glossary.qmd#gloss-metadata)** is the data providing information about other data. 
 In this project, metadata refers to information related to the fungi you will study, including information about the substrate (e.g., plant host for fungal endophytes), location (latitude and longitude), elevation, images, fungal species, growth rates, assay information, images, and other variables. This document guides you through capturing this data and where to document it.
 
-Once you have selected the plant(s) that you will isolate fungi from, upload an image of each plant to your course's iNaturalist Project page. This part of the larger MycoEd Fungal Genomics Education Project. The fungi you isolate from this plant and the data associated with the fungal isolates will be linked back to this observation. These data will then be freely available to you and any other researchers interested in investigating fungal endophyte ecology and genomics.
+Once you have selected the plant(s) that you will isolate fungi from, upload an image of each plant to your course's [iNaturalist](glossary.qmd#gloss-inaturalist) Project page. This part of the larger MycoEd Fungal Genomics Education Project. The fungi you isolate from this plant and the data associated with the fungal isolates will be linked back to this observation. These data will then be freely available to you and any other researchers interested in investigating fungal endophyte ecology and genomics.
 
 Record metadata on the [**Endophyte spreadsheet**](https://docs.google.com/spreadsheets/d/1mwfepj-iDCfE9ZHvsbBmc7eAuIUaboug/edit?usp=sharing&ouid=105826871227022710667&rtpof=true&sd=true). We will continue adding to this spreadsheet as we collect more data on our fungal isolates. This spreadsheet will be shared with you and your instructor/TA.
 
@@ -110,7 +110,7 @@ We will be sampling plant tissue and isolating endophytic fungi for an experimen
 
 #### Homework Assignment 1: Get Set Up to Use iNaturalist
 
-- Go to https://www.inaturalist.org/ and make an account if you don't already have one.
+- Go to [iNaturalist](https://www.inaturalist.org/) and make an account if you don't already have one.
 - Download the iNaturalist App to your phone.
 - Give your iNaturalist user ID to your course instructor or TA. They will need this to add you to the course project. Be sure to ask your instructor for the name of the course project.
 - Join your course project. Within your iNaturalist account, go to: Community>Projects Assuming you're invited you should see the name of your course project. Join the project. If you don't see it, send your iNaturalist user ID to your Instructor or TA to receive an invitation.
@@ -207,7 +207,7 @@ Every species of plant surveyed to date hosts a multitude of fungal **endophytes
 
 All lineages of fungi contain endophytic species, however the majority of fungal endophytes described to date are Ascomycetes. Research has shown that fungal endophytes impact both plant species fitness and plant community fitness. Fungal endophytes can confer abiotic and biotic stress tolerance, influence biomass and water consumption, and alter resource allocation. The fungi live either between the plant cells, between the cell wall and the cell membrane, or sometimes even within the cell membrane. This project is part of the MycoEd Fungal Genomics Education Project. **The goal of this long-term research project is to produce fungal reference genomes to better understand their biology.**
 
-![Fungal Sampling. Leaves have different shapes and sizes. Leaf pathologies and diseases can be identified by inspection of leaves. Figure created with BioRender.com.](images/LeafPathologies.png){#fig-leafpathologies fig-alt="Plant Leaf Pathologies." fig-align="center" lightbox="true"}
+![Fungal Sampling. Leaves have different shapes and sizes. Leaf pathologies and diseases can be identified by inspection of leaves. Figure created with BioRender.com.](images/LeafPathologies.png){#fig-leafpathologies fig-alt="Illustration of several plant leaves of different shapes and sizes, showing common leaf pathologies such as spots and lesions." fig-align="center" lightbox="true"}
 
 
 ### Learning Goals
@@ -286,7 +286,7 @@ Label the @fig-Wateragar plate with your name and divide into six sections. Labe
 1. Sanitize/sterilize all work surfaces. Wipe surfaces with ethanol. Choose a working location with the least amount of airflow to prevent contamination. 
 2. Sterilize tools (scalpel or hole punch and forceps). Use ethanol and allow to air dry.
 3. Cut leaf tissues. You may take as many cuttings from each leaf as desired. Be sure to label cuttings appropriately as described above. Cuttings should be ~1 cm.
-4. Surface sterilize leaf tissue. Using sterilized forceps (heat and cool as above), immerse each cutting in 10% bleach solution for 10 seconds.
+4. [Surface sterilize](glossary.qmd#gloss-surfacesterilization) leaf tissue. Using sterilized forceps (heat and cool as above), immerse each cutting in 10% bleach solution for 10 seconds.
    a. To prepare the bleach solution, sterilize water by boiling water for 10 minutes. You will need enough water for the bleach solution and rinse step. Distilled water is preferred. If unavailable, use tap water. Let water cool to room temperature before coming into contact with plant tissue.
    b. Mix 1ml (1/4 teaspoon) household bleach with 500 ml (2 cups) sterilized water.
 5. Rinse leaf tissue. Transfer leaf cutting from bleach solution using forceps and swirl in sterile water or 70% ethanol to rinse. Let excess water drip off leaf cutting or place on clean kimwipes to dry.

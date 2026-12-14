@@ -26,7 +26,8 @@ Core project configuration is in [`_quarto.yml`](./_quarto.yml), where the book 
 - `module0.qmd` to `module7.qmd` — course modules
 - `summary.qmd` — summary chapter
 - `about.qmd` — author page
-- `references.qmd` / `references.bib` — references
+- `references.qmd` / `references.bib` — references (cite with `[@key]`)
+- `glossary.qmd` — glossary of key terms
 - `_quarto.yml` — Quarto book configuration
 - `.github/workflows/` — GitHub Actions workflows for rendering and deployment
 
