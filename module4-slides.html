@@ -6,24 +6,27 @@
 <script src="module4-slides_files/libs/quarto-html/tippy.umd.min.js"></script>
 <link href="module4-slides_files/libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="module4-slides_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="module4-slides_files/libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.9.38">
+<link href="module4-slides_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.9">
 
   <meta name="author" content="Carlos C. Goller">
   <title>Module 4: DNA Sequencing</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="module4-slides_files/libs/revealjs/dist/reset.css">
   <link rel="stylesheet" href="module4-slides_files/libs/revealjs/dist/reveal.css">
   <style>
     /* Default styles provided by pandoc.
     ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
     */
-    code{white-space: pre-wrap;}
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -32,7 +35,7 @@
       vertical-align: middle;
     }
   </style>
-  <link rel="stylesheet" href="module4-slides_files/libs/revealjs/dist/theme/quarto-2740581606dc327e82f18f789b69d8a0.css">
+  <link rel="stylesheet" href="module4-slides_files/libs/revealjs/dist/theme/quarto-00ad5a49dff614330cd349bcec985ec3.css">
   <link rel="stylesheet" href="module-slides.css">
   <link href="module4-slides_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="module4-slides_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
@@ -138,7 +141,7 @@
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
 <div class="quarto-title-author-name">
-Carlos C. Goller 
+Carlos C. Goller
 </div>
 </div>
 </div>
@@ -171,7 +174,7 @@ Carlos C. Goller
 <li><label><input type="checkbox">Sharpie or marker for labeling tubes</label></li>
 <li><label><input type="checkbox">Thermal cycler</label></li>
 <li><label><input type="checkbox">Vortex</label></li>
-<li><label><input type="checkbox">Centrifuge for PCR and microfuge tubes</label></li>
+<li><label><input type="checkbox">Centrifuge for <a href="glossary.qmd#gloss-pcr">PCR</a> and microfuge tubes</label></li>
 <li><label><input type="checkbox">Heat block/thermomixer for 1.5-2.0 ml microfuge tubes</label></li>
 <li><label><input type="checkbox">1.5 mL microcentrifuge tubes (Eppendorf DNA LoBind)</label></li>
 <li><label><input type="checkbox">0.2 mL PCR tubes</label></li>
@@ -181,13 +184,13 @@ Carlos C. Goller
 <li><label><input type="checkbox">MetaPolyzyme, DNA free (Millipore Sigma, MAC4LDF-5X1VL)</label></li>
 <li><label><input type="checkbox">Q5® High-Fidelity 2X Master Mix (New England BioLabs, M0492)</label></li>
 <li><label><input type="checkbox">TE Buffer</label></li>
-<li><label><input type="checkbox">CTAB solution (100 ml, Promega, MC1411)</label></li>
+<li><label><input type="checkbox"><a href="glossary.qmd#gloss-ctab">CTAB</a> solution (100 ml, Promega, MC1411)</label></li>
 <li><label><input type="checkbox">Parafilm</label></li>
 <li><label><input type="checkbox">70% ETOH</label></li>
 <li><label><input type="checkbox">1-10, 20-200, and 100-1000 µL micropipettors</label></li>
 <li><label><input type="checkbox">1-10, 20-200, and 100-1000 µL micropipette tips (preferably filtered)</label></li>
 <li><label><input type="checkbox">Kimwipes and/or paper towels</label></li>
-<li><label><input type="checkbox">PCR primers (ITS1f, ITS4, 5.8SR, fITS7) ordered from Integrated DNA Technologies (IDT) or similar supplier, normalized to 100 µM in TE buffer. The following primers are commonly used for fungal DNA barcoding:</label>
+<li><label><input type="checkbox">PCR <a href="glossary.qmd#gloss-primer">primers</a> (ITS1f, ITS4, 5.8SR, fITS7) ordered from Integrated DNA Technologies (IDT) or similar supplier, normalized to 100 µM in TE buffer. The following primers are commonly used for fungal DNA barcoding:</label>
 <ul>
 <li>ITS1f: 5’-CTTGGTCATTTAGAGGAAGTAA-3’</li>
 <li>ITS4: 5’-TCCTCCGCTTATTGATATGC-3’</li>
@@ -195,7 +198,7 @@ Carlos C. Goller
 <li><label><input type="checkbox">Q5® Hot Start High-Fidelity 2X Master Mix - 100 reactions(New England BioLabs, M0494S)</label></li>
 <li><label><input type="checkbox">PCR water (New England BioLabs, B1500S)</label></li>
 <li><label><input type="checkbox">Exo-CIP Rapid PCR Cleanup Kit - 100 reactions (New England BioLabs, E1050S)</label></li>
-<li><label><input type="checkbox">E-Gel system with 1.2% agarose gels (ThermoFisher, G4010010) or similar gel electrophoresis system</label></li>
+<li><label><input type="checkbox">E-Gel system with 1.2% agarose gels (ThermoFisher, G4010010) or similar <a href="glossary.qmd#gloss-gel">gel electrophoresis</a> system</label></li>
 <li><label><input type="checkbox">E-Gel™ 1kb Plus DNA Ladder (ThermoFisher, 10488018) or similar DNA ladder</label></li>
 <li><label><input type="checkbox">E-Gel™ Loading Dye (ThermoFisher, 10488100)</label></li>
 <li><label><input type="checkbox">DNA quantification system (for example, Qubit Fluorometer with dsDNA HS Assay Kit, ThermoFisher, Q32851)</label></li>
@@ -227,12 +230,12 @@ Carlos C. Goller
 <section id="module-4.2-its-amplification-for-sanger-sequencing" class="slide level2 scrollable">
 <h2>Module 4.2 – ITS Amplification for Sanger Sequencing</h2>
 <h3 id="purpose">Purpose</h3>
-<p>The purpose of this module is to identify fungal isolates using the Internal Transcribed Spacer <strong>(ITS)</strong> rDNA region, also known as the fungal barcode. You will extract genomic DNA (gDNA) from your isolates, amplify the ITS rDNA using polymerase chain reaction (PCR), clean the PCR product, Sanger sequence the PCR product, and use the DNA sequence to obtain a name for your isolate.</p>
+<p>The purpose of this module is to identify fungal isolates using the Internal Transcribed Spacer <strong>(ITS)</strong> rDNA region, also known as the fungal barcode. You will extract genomic DNA (gDNA) from your isolates, amplify the <a href="glossary.qmd#gloss-its">ITS</a> rDNA using polymerase chain reaction (PCR), clean the PCR product, Sanger sequence the PCR product, and use the DNA sequence to obtain a name for your isolate.</p>
 <h3 id="learning-goals">Learning Goals</h3>
 <ol type="1">
 <li>Practice extracting fungal DNA</li>
 <li>Successfully PCR amplify fungal ITS</li>
-<li>Learn to BLAST ITS sequence to identify fungal isolates</li>
+<li>Learn to <a href="glossary.qmd#gloss-blast">BLAST</a> ITS sequence to identify fungal isolates</li>
 </ol>
 <h3 id="part-i-amplification-of-the-its-rdna-region-using-pcr">Part I: Amplification of the ITS rDNA Region using PCR</h3>
 <h4 id="introduction">Introduction</h4>
@@ -425,7 +428,7 @@ Carlos C. Goller
 <p><strong>Tip</strong></p>
 </div>
 <div class="callout-content">
-<p>Watch this <a href="https://youtu.be/6_TtIGAm45w">video</a> for a demonstration of how to load a gel.</p>
+<p>Watch this <a href="https://youtu.be/6_TtIGAm45w">video demonstrating how to load a gel</a>.</p>
 </div>
 </div>
 </div>
@@ -641,7 +644,7 @@ Carlos C. Goller
 'autoAnimateDuration': 1,
 'autoAnimateUnmatched': true,
 'jumpToSlide': true,
-'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Slide menu"},
 'smaller': false,
  
         // Display controls in the bottom right corner
@@ -896,7 +899,8 @@ Carlos C. Goller
               return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
           }
           // Inspect non-navigation links and adorn them if external
-         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
           for (var i=0; i<links.length; i++) {
             const link = links[i];
             if (!isInternal(link.href)) {
@@ -905,8 +909,69 @@ Carlos C. Goller
               if (link.dataset.originalHref !== undefined) {
                 link.href = link.dataset.originalHref;
               }
+              if (!link.classList.contains('no-external-icon')) {
+              }
             }
           }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
         function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
           const config = {
             allowHTML: true,
@@ -920,6 +985,7 @@ Carlos C. Goller
             interactiveBorder: 10,
             theme: 'light-border',
             placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
           };
           if (contentFn) {
             config.content = contentFn;

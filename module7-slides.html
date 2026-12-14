@@ -6,24 +6,27 @@
 <script src="module7-slides_files/libs/quarto-html/tippy.umd.min.js"></script>
 <link href="module7-slides_files/libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="module7-slides_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="module7-slides_files/libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.9.38">
+<link href="module7-slides_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.9">
 
   <meta name="author" content="Carlos C. Goller">
   <title>Module 7: Genomic Analyses</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="module7-slides_files/libs/revealjs/dist/reset.css">
   <link rel="stylesheet" href="module7-slides_files/libs/revealjs/dist/reveal.css">
   <style>
     /* Default styles provided by pandoc.
     ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
     */
-    code{white-space: pre-wrap;}
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -32,7 +35,7 @@
       vertical-align: middle;
     }
   </style>
-  <link rel="stylesheet" href="module7-slides_files/libs/revealjs/dist/theme/quarto-2740581606dc327e82f18f789b69d8a0.css">
+  <link rel="stylesheet" href="module7-slides_files/libs/revealjs/dist/theme/quarto-00ad5a49dff614330cd349bcec985ec3.css">
   <link rel="stylesheet" href="module-slides.css">
   <link href="module7-slides_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="module7-slides_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
@@ -138,7 +141,7 @@
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
 <div class="quarto-title-author-name">
-Carlos C. Goller 
+Carlos C. Goller
 </div>
 </div>
 </div>
@@ -164,23 +167,17 @@ Carlos C. Goller
 <section id="module-7.1-sexual-reproduction-in-ascomycota-genomic-analysis" class="slide level2 scrollable">
 <h2>Module 7.1 – Sexual Reproduction in Ascomycota Genomic Analysis</h2>
 <h3 id="introduction">Introduction</h3>
-<p>Fungal sexual reproduction is complicated. Unlike animals, where usually only 2 opposite mates are observed, some fungi can have hundreds to thousands of different mates (Casselton &amp; Olesnicky, 1998)! Beyond granting the ability to mix genetic material, sexual reproduction has additional importance in fungi since reproductive structures are often more hearty and capable of overwintering, meaning their presence can seriously complicate disease management practices. Undergoing sexual reproduction also provides an important cleaning mechanism for some fungi, enabling them to treat their genomes and remove transposons using processes like Repeat Induced Point mutations, or RIP (Cambareri et al., 1991). In this exercise, we will learn how to determine mating types in Ascomycota using MycoCosm. Compared to most other fungi, Ascomycetes have a relatively simple mating system, where only two types are observed. Here, we will focus on the genus Neurospora where the mating types are simply named “A” and “a” (Metzenberg &amp; Glass, 1990).</p>
+<p>Fungal sexual reproduction is complicated. Unlike animals, where usually only 2 opposite mates are observed, some fungi can have hundreds to thousands of different mates <span class="citation" data-cites="casselton1998">[@casselton1998]</span>! Beyond granting the ability to mix genetic material, sexual reproduction has additional importance in fungi since reproductive structures are often more hearty and capable of overwintering, meaning their presence can seriously complicate disease management practices. Undergoing sexual reproduction also provides an important cleaning mechanism for some fungi, enabling them to treat their genomes and remove transposons using processes like <a href="glossary.qmd#gloss-rip">Repeat Induced Point mutations</a>, or RIP <span class="citation" data-cites="cambareri1991">[@cambareri1991]</span>. In this exercise, we will learn how to determine <a href="glossary.qmd#gloss-matingtype">mating types</a> in <a href="glossary.qmd#gloss-ascomycota">Ascomycota</a> using <a href="glossary.qmd#gloss-mycocosm">MycoCosm</a>. Compared to most other fungi, Ascomycetes have a relatively simple mating system, where only two types are observed. Here, we will focus on the genus Neurospora where the mating types are simply named “A” and “a” <span class="citation" data-cites="metzenberg1990">[@metzenberg1990]</span>.</p>
 <p>What we know for this exercise: Several mating type-related genes have already been identified. These control the initiation of sexual reproduction. They are mostly transcription factors, which you can think of as highly specialized workers: each has a unique ‘skillset’ (genes) that they control (turn on or off) to perform some task (in this case, regulate reproduction-related machinery).</p>
 <p>How are mating types determined in fungi? Are the same genes found in both mating types, but regulated differently? Or, are there genes unique to each mating type that are responsible for this? Using comparative genomic approaches, let’s try and find out!</p>
 <p>Beginning with known mating type-related genes collected from NCBI, we will use MycoCosm to branch out into related fungi, identify opposite mates, then formulate hypotheses and learn about the genetics underlying fungal sexual regulation. This approach can be directly applied to predict mating types in other fungi, or used to explore presence/absence of other types of genes!</p>
-<h3 id="references">References</h3>
-<ul>
-<li>Casselton, L.A., Olesnicky, N.S., 1998. Molecular Genetics of Mating Recognition in Basidiomycete Fungi. Microbiol Mol Biol Rev., 62(1): 55–70. doi: 10.1128/mmbr.62.1.55-70.1998</li>
-<li>Cambareri, E.B., Singer, M.J., Selker, E.U., 1991. Recurrence of repeat-induced point mutation (RIP) in Neurospora crassa. Genetics, 127(4):699-710. doi: 10.1093/genetics/127.4.699.</li>
-<li>Metzenberg, R.L., Glass, N.L., 1990. Mating type and mating strategies in Neurospora. Bioessays. 1990 Feb;12(2):53-9. doi: 10.1002/bies.950120202.</li>
-</ul>
 <h3 id="finding-mat-a">Finding mat A</h3>
 <h4 id="locate-mat-a-locus-in-the-neurospora-crassa-or74a-genome">Locate mat A locus in the Neurospora crassa OR74A genome</h4>
 <p>To guide our exploration, let’s create a testable hypothesis. Being informative and straightforward, let’s hypothesize that mating type is determined by the presence/absence of specific genes. Given what we know about mating in Neurospora, a good starting point would be the mat A locus. It is composed of 3 genes, mat A-1, mat A-2, and mat A-3.</p>
 <ol type="1">
-<li>Start by visiting NCBI (https://www.ncbi.nlm.nih.gov/) and collecting a reference sequence. Go to the nucleotide database and search for “Neurospora crassa OR74A mating-type protein A-1 (matA-1), mRNA”.</li>
+<li>Start by visiting <a href="https://www.ncbi.nlm.nih.gov/">NCBI</a> and collecting a reference sequence. Go to the nucleotide database and search for “Neurospora crassa OR74A mating-type protein A-1 (matA-1), mRNA”.</li>
 <li>Find the matching record, “Neurospora crassa OR74A mating-type protein A-1 (matA-1), mRNA” and collect the corresponding nucleotide sequence by clicking the ‘FASTA’ link (see below), then select and copy the sequence.</li>
-<li>Let’s find the location of this gene in the genome! Go to the Neucr2 MycoCosm portal (https://mycocosm.jgi.doe.gov/Neucr2) and search for it using the BLAST tool.</li>
+<li>Let’s find the location of this gene in the genome! Go to the <a href="https://mycocosm.jgi.doe.gov/Neucr2">Neucr2 MycoCosm portal</a> and search for it using the BLAST tool.</li>
 <li>Click the BLAST tab, paste your sequence into the query sequence box. Using blastn, select the filtered model transcripts set and click the ‘Run blastn’ button.</li>
 <li>You should see two hits, each shown in a separate row.
 <ul>
@@ -214,7 +211,7 @@ Carlos C. Goller
 <p>Let’s repeat this exercise with the mat a locus to confirm our suspicions, but instead of using nucleotide sequence, let’s try another approach: using protein sequence.</p>
 <ol type="1">
 <li>Start by searching the NCBI protein database for “mating-type protein Mat a-1, partial Neurospora discreta” and collect the protein sequence.</li>
-<li>Let’s find it on the mat a genome portal you found earlier for N. tetrasperma strain FGSC 2509, (https://mycocosm.jgi.doe.gov/Neute_mat_a1).</li>
+<li>Let’s find it on the mat a genome portal you found earlier for N. tetrasperma strain FGSC 2509 (<a href="https://mycocosm.jgi.doe.gov/Neute_mat_a1">Neute_mat_a1 portal</a>).</li>
 <li>Can you find the corresponding protein using blastp against the ‘Neurospora tetrasperma mat a v1.0 filtered gene models (proteins)’ set?</li>
 <li>The best hit is to N. tetrasperma protein ID 124723, can you explain why?</li>
 <li>Let’s revisit the Neucr2 mcl clustering page and search for this, again by typing portalID.proteinID (e.g.&nbsp;Neute_mat_a1.124723) in the search field.</li>
@@ -238,22 +235,14 @@ Carlos C. Goller
 <section id="module-7.2-fungal-natural-product-production-genomic-analysis" class="slide level2 scrollable">
 <h2>Module 7.2 – Fungal Natural Product Production Genomic Analysis</h2>
 <h3 id="introduction-1">Introduction</h3>
-<p>Fungi are famous producers of natural products that become new drugs, including anticancer agents (Kumar et al., 2019), cholesterol-reducing products (Seenivasan et al., 2008), and a variety of diverse antibiotics. One of the most famous examples is penicillin, the first antibiotic. Discovered by Alexander Fleming in 1929 as a fungal contaminant on his bacterial cultures, his observation that the fungus (Penicillium rubrum; reclassified later as P. chrysogenum) could kill bacteria (Fleming, 1929) led to the development of penicillin, saving countless lives during World War II and beyond. Like most of these interesting fungal products, they are secondary metabolites. Secondary metabolites are typically produced by organisms to provide a competitive advantage in a given environment (e.g., antibacterials for protection, toxins for causing disease, etc).</p>
-<p>Core to the production of any secondary metabolite is a ‘backbone’ gene. These backbone genes can be very strange, such as Non-Ribosomal Peptide Synthetases (NRPSs), which are specialized machines that enable the formation of non-standard products. This can even include amino acids outside of the standard 20 essential for life! NRPSs are large proteins that contain repeated modules, each including an Adenylation (A), Peptide Carrier Protein (PCP), and condensation (C) domain (Streiker et al., 2010). Combined, these allow the NRPS to add amino acids to a growing chain, producing unique molecules. These molecules are then tweaked by decorating enzymes (Keller, 2019) that modify whatever the backbone gene produces, allowing fungi to produce a multitude of bizarre molecules that can wreak havoc in other cells! Decorating genes are physically located next to backbone genes, allowing us to define Biosynthetic Gene Clusters (BGCs) responsible for the production of specific metabolites.</p>
+<p>Fungi are famous producers of natural products that become new drugs, including anticancer agents <span class="citation" data-cites="kumar2019">[@kumar2019]</span>, cholesterol-reducing products <span class="citation" data-cites="seenivasan2008">[@seenivasan2008]</span>, and a variety of diverse antibiotics. One of the most famous examples is penicillin, the first antibiotic. Discovered by Alexander Fleming in 1929 as a fungal contaminant on his bacterial cultures, his observation that the fungus (Penicillium rubrum; reclassified later as P. chrysogenum) could kill bacteria <span class="citation" data-cites="fleming1929">[@fleming1929]</span> led to the development of penicillin, saving countless lives during World War II and beyond. Like most of these interesting fungal products, they are <a href="glossary.qmd#gloss-secondary">secondary metabolites</a>. Secondary metabolites are typically produced by organisms to provide a competitive advantage in a given environment (e.g., antibacterials for protection, toxins for causing disease, etc).</p>
+<p>Core to the production of any secondary metabolite is a ‘backbone’ gene. These backbone genes can be very strange, such as Non-Ribosomal Peptide Synthetases (NRPSs), which are specialized machines that enable the formation of non-standard products. This can even include amino acids outside of the standard 20 essential for life! <a href="glossary.qmd#gloss-nrps">NRPSs</a> are large proteins that contain repeated modules, each including an Adenylation (A), Peptide Carrier Protein (PCP), and condensation (C) domain <span class="citation" data-cites="strieker2010">[@strieker2010]</span>. Combined, these allow the NRPS to add amino acids to a growing chain, producing unique molecules. These molecules are then tweaked by decorating enzymes <span class="citation" data-cites="keller2019">[@keller2019]</span> that modify whatever the backbone gene produces, allowing fungi to produce a multitude of bizarre molecules that can wreak havoc in other cells! Decorating genes are physically located next to backbone genes, allowing us to define <a href="glossary.qmd#gloss-bgc">Biosynthetic Gene Clusters (BGCs)</a> responsible for the production of specific metabolites.</p>
 <p>In this exercise, let’s follow up on Alexander Fleming’s discovery and find the BGC that controls penicillin production. We will then use comparative genomic approaches to discover other fungi that are likely producers of penicillin and variants thereof (which could be candidates for creating exciting new antibiotics), then apply our knowledge to characterize new, unexplored BGCs!</p>
 <p>What we know for this exercise: From Fleming’s work, we know penicillin is produced by Penicillium chrysogenum. An NRPS is responsible for penicillin production and in P. chrysogenum the penicillin BGC contains three genes: pcbAB, pcbC, and penDE. Which of these is the backbone gene? Can we find it in related Penicillium genomes? Can you identify any fungi that might produce novel penicillin variants? Using comparative genomics approaches, let’s begin by identifying the penicillin BGC in P. chrysogenum, then formulate hypotheses and learn about its distribution across fungi. The same approach can be used to characterize diversity and distribution of other BGCs, even ones where we don’t know the metabolite they produce yet!</p>
-<h3 id="references-1">References</h3>
-<ul>
-<li>Kumar, P., Singh, B., Thakur, V., Thakur, A., Thakur, N., Pandey, D., Chanda, D., 2019. Hyper-production of taxol from Aspergillus fumigatus, an endophytic fungus isolated from Taxus sp. of the Northern Himalayan region. Biotechnol Rep (Amst). doi: 10.1016/j.btre.2019.e00395</li>
-<li>Seenivasan, A., Subhagar, S., Aravindan, R., Viruthagiri, T., 2008. Microbial Production and Biomedical Applications of Lovastatin. Indian J Pharm Sci. 2008, doi: 10.4103/0250-474X.49087</li>
-<li>Fleming, A., 1929. On the Antibacterial Action of Cultures of a Penicillium, with Special Reference to their Use in the Isolation of B. influenzæ. Br J Exp Pathol. 1929 Jun; 10(3): 226–236</li>
-<li>Strieker, M., Tanovic, A., Marahiel, M.A., 2010. Nonribosomal peptide synthetases: structures and dynamics. Current Opinion in Structural Biology 2010, 20:234–240</li>
-<li>Keller, N., 2019. Fungal secondary metabolism: regulation, function and drug discovery. Nature Reviews Microbiology, 17(3): 167–180. doi: 10.1038/s41579-018-0121-1</li>
-</ul>
 <h3 id="finding-the-penicillin-biosynthetic-gene-cluster">Finding the Penicillin Biosynthetic Gene Cluster</h3>
 <h4 id="locate-the-known-cluster-in-p.-chrysogenum">Locate the known cluster in P. chrysogenum</h4>
 <ol type="1">
-<li>To start, let’s retrieve a sequence from NCBI that can help us locate the Penicillin BGC. We know there are 3 genes in this cluster: pcbAB, pcbC, and penDE. Go to NCBI (https://www.ncbi.nlm.nih.gov/) and search the ‘Nucleotide’ database for pcbAB</li>
+<li>To start, let’s retrieve a sequence from NCBI that can help us locate the Penicillin BGC. We know there are 3 genes in this cluster: pcbAB, pcbC, and penDE. Go to <a href="https://www.ncbi.nlm.nih.gov/">NCBI</a> and search the ‘Nucleotide’ database for pcbAB</li>
 <li>Select the first record, titled “Penicillium chrysogenum PcbC (pcbC) gene, partial cds; pcbC-pcbAB intergenic spacer, complete sequence; and PcbAB (pcbAB) gene, partial cds”. This corresponds mostly to the DNA in between pcbC and pcbAB, which will be a great tool for identifying very similar regions in other genomes!</li>
 <li>Click the ‘FASTA’ button to see the nucleotide sequence, then copy the sequence.</li>
 <li>Now, let’s find this region in the Penicillium chrysogenum genome in MycoCosm using BLAST. Here, we can browse the genome and conduct comparative analyses across related fungi. Go to the Penicillium chrysogenum genome portal (https://mycocosm.jgi.doe.gov/Pench1) and click on the BLAST tab.</li>
@@ -274,7 +263,7 @@ Carlos C. Goller
 <li>Paste the protein sequence you copied from the P. chrysogenum Penicillin NRPS into the query sequence box. Select the blastp alignment program and the Gene Catalog protein database. Confirm that your search criteria are correct, then click ‘Run blastp’. Note that this is a large protein and we are searching a lot of genomes, so this might take a few minutes.</li>
 <li>After a few minutes, you should see results. We get a lot of hits (1,929 of them!). The top hit should almost always be to the original backbone gene you selected. To assess quality take a look at the alignment, which shows how well the hits cover your query sequence. Also take a look at the ‘Score’. The higher the score, the better.</li>
 <li>Can you find where hit quality begins to drop off? You can see by just looking at the top 10 that quality drops off really fast!</li>
-<li>Where to define cutoffs is somewhat arbitrary and depends on your research question. For this exercise, let’s keep it simple and set this cutoff by calculating a Blast Score Ratio (BSR; Rasko et al., 2005). By dividing a given score by the score of the query against itself, we can get a feel for how good a match is compared to the best possible match.</li>
+<li>Where to define cutoffs is somewhat arbitrary and depends on your research question. For this exercise, let’s keep it simple and set this cutoff by calculating a <a href="glossary.qmd#gloss-bsr">Blast Score Ratio (BSR</a>; <span class="citation" data-cites="rasko2005">[@rasko2005]</span>). By dividing a given score by the score of the query against itself, we can get a feel for how good a match is compared to the best possible match.</li>
 <li>With this new information, let’s revisit our hypothesis. Given that we see only 7 really good matches to the penicillin NRPS out of the ~70 available genomes, it seems that our first hypothesis was incorrect, meaning not all Penicillium species produce penicillin.</li>
 <li>Let’s revise it! Maybe the Penicillium genus is too diverse and only a small subset of closely related fungi can produce this product! Perhaps a compelling new hypothesis would be that all penicillin producers are closely related evolutionarily.</li>
 <li>Record the names in the organism column from our BLAST output for the top 7 hits. We can use the precomputed phylogenetic tree from the ‘TREE’ tab to continue our exploration and test whether they are closely related or not.</li>
@@ -350,7 +339,7 @@ Carlos C. Goller
 'autoAnimateDuration': 1,
 'autoAnimateUnmatched': true,
 'jumpToSlide': true,
-'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Slide menu"},
 'smaller': false,
  
         // Display controls in the bottom right corner
@@ -605,7 +594,8 @@ Carlos C. Goller
               return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
           }
           // Inspect non-navigation links and adorn them if external
-         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
           for (var i=0; i<links.length; i++) {
             const link = links[i];
             if (!isInternal(link.href)) {
@@ -614,8 +604,69 @@ Carlos C. Goller
               if (link.dataset.originalHref !== undefined) {
                 link.href = link.dataset.originalHref;
               }
+              if (!link.classList.contains('no-external-icon')) {
+              }
             }
           }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
         function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
           const config = {
             allowHTML: true,
@@ -629,6 +680,7 @@ Carlos C. Goller
             interactiveBorder: 10,
             theme: 'light-border',
             placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
           };
           if (contentFn) {
             config.content = contentFn;

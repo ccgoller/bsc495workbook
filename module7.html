@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.11.9">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -13,10 +13,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -24,7 +27,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -39,18 +61,19 @@ ul.task-list li input[type="checkbox"] {
 <link href="./BSC495logo-transparent.png" rel="icon" type="image/png">
 <script src="site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/scrollable-regions/scrollable-regions.js" type="module"></script>
 <script src="site_libs/quarto-html/popper.min.js"></script>
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-1a0fd1505ffdd832e725678ae62d4574.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-463b8489d3e155595bba1f403396a454.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-1a0fd1505ffdd832e725678ae62d4574.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-b0f41271549f2685acc36611f5a0d3ff.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-389bd37d0d59b3dee671af37f51d053d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-b0f41271549f2685acc36611f5a0d3ff.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -81,7 +104,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-sidebar floating nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-sidebar floating nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -104,6 +127,7 @@ ul.task-list li input[type="checkbox"] {
       for (let i=0; i < toggles.length; i++) {
         const toggle = toggles[i];
         if (toggle) {
+          toggle.setAttribute("aria-checked", alternate ? "true" : "false");
           if (alternate) {
             toggle.classList.add("alternate");
           } else {
@@ -133,13 +157,19 @@ ul.task-list li input[type="checkbox"] {
       manageTransitions('#quarto-margin-sidebar .nav-link', true);
       // Switch the toggles
       setColorSchemeToggle(alternate)
-      // Hack to workaround the fact that safari doesn't
-      // properly recolor the scrollbar when toggling (#1455)
+    }
+    // Hack to workaround the fact that safari doesn't
+    // properly recolor the scrollbar when toggling (#1455).
+    // Not run on load: stylesheets are set before first paint there, and
+    // scrolling would undo the scroll to a URL fragment (#14973).
+    // The one pixel nudge keeps the reader where they were.
+    const refreshSafariScrollbar = () => {
       if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
         manageTransitions("body", false);
-        window.scrollTo(0, 1);
+        const scrollY = window.scrollY;
+        window.scrollTo(0, scrollY > 0 ? scrollY - 1 : 1);
         setTimeout(() => {
-          window.scrollTo(0, 0);
+          window.scrollTo(0, scrollY);
           manageTransitions("body", true);
         }, 40);
       }
@@ -233,6 +263,7 @@ ul.task-list li input[type="checkbox"] {
       // Read the current dark / light value
       let toAlternate = !hasAlternateSentinel();
       toggleColorMode(toAlternate);
+      refreshSafariScrollbar();
       setStyleSentinel(toAlternate);
       toggleGiscusIfUsed(toAlternate, darkModeDefault);
       window.dispatchEvent(new Event('resize'));
@@ -247,15 +278,14 @@ ul.task-list li input[type="checkbox"] {
 
 <div id="quarto-search-results"></div>
   <header id="quarto-header" class="headroom fixed-top">
-    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark" aria-label="Site">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a class="navbar-brand" href="./index.html">
     <span class="navbar-title">BSC 495: The Hidden World’s Code</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
@@ -298,17 +328,18 @@ ul.task-list li input[type="checkbox"] {
           </li>
       </ul>
     </div>
-  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <button type="button" role="switch" aria-checked="false" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode" aria-label="Toggle dark mode"><i class="bi"></i></button>
 </div>
+            <div id="quarto-search" class="" title="Search"></div>
       </div> <!-- /container-fluid -->
     </nav>
-  <nav class="quarto-secondary-nav">
+  <nav class="quarto-secondary-nav" aria-label="Toolbar">
     <div class="container-fluid d-flex">
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./module7.html">Module 7: Genomic Analyses</a></li></ol></nav>
-        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./module7.html">Module 7: Genomic Analyses</a></li></ol></nav>
+        <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
   </nav>
@@ -316,7 +347,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- content -->
 <div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
 <!-- sidebar -->
-  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto">
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Section">
     <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
       <a href="./index.html" class="sidebar-logo-link">
       <img src="./BSC495logo-transparent.png" alt="The Hidden World's Code" class="sidebar-logo light-content py-0 d-lg-inline d-none">
@@ -399,6 +430,12 @@ ul.task-list li input[type="checkbox"] {
 </li>
         <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./glossary.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Glossary</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./references.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">References</span></a>
   </div>
@@ -409,20 +446,18 @@ ul.task-list li input[type="checkbox"] {
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" class="toc-active">
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
     <h2 id="toc-title">Table of contents</h2>
    
   <ul>
   <li><a href="#module-7.1-sexual-reproduction-in-ascomycota-genomic-analysis" id="toc-module-7.1-sexual-reproduction-in-ascomycota-genomic-analysis" class="nav-link active" data-scroll-target="#module-7.1-sexual-reproduction-in-ascomycota-genomic-analysis">Module 7.1 – Sexual Reproduction in Ascomycota Genomic Analysis</a>
   <ul class="collapse">
   <li><a href="#introduction" id="toc-introduction" class="nav-link" data-scroll-target="#introduction">Introduction</a></li>
-  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references">References</a></li>
   <li><a href="#finding-mat-a" id="toc-finding-mat-a" class="nav-link" data-scroll-target="#finding-mat-a">Finding mat A</a></li>
   </ul></li>
   <li><a href="#module-7.2-fungal-natural-product-production-genomic-analysis" id="toc-module-7.2-fungal-natural-product-production-genomic-analysis" class="nav-link" data-scroll-target="#module-7.2-fungal-natural-product-production-genomic-analysis">Module 7.2 – Fungal Natural Product Production Genomic Analysis</a>
   <ul class="collapse">
   <li><a href="#introduction-1" id="toc-introduction-1" class="nav-link" data-scroll-target="#introduction-1">Introduction</a></li>
-  <li><a href="#references-1" id="toc-references-1" class="nav-link" data-scroll-target="#references-1">References</a></li>
   <li><a href="#finding-the-penicillin-biosynthetic-gene-cluster" id="toc-finding-the-penicillin-biosynthetic-gene-cluster" class="nav-link" data-scroll-target="#finding-the-penicillin-biosynthetic-gene-cluster">Finding the Penicillin Biosynthetic Gene Cluster</a></li>
   <li><a href="#characterize-myco-ed-bgcs" id="toc-characterize-myco-ed-bgcs" class="nav-link" data-scroll-target="#characterize-myco-ed-bgcs">Characterize Myco-Ed BGCs</a></li>
   </ul></li>
@@ -430,7 +465,7 @@ ul.task-list li input[type="checkbox"] {
 </nav>
     </div>
 <!-- main -->
-<main class="content" id="quarto-document-content">
+<main class="content" id="quarto-document-content" tabindex="-1">
 
 
 <header id="title-block-header" class="quarto-title-block default">
@@ -469,18 +504,10 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="module-7.1-sexual-reproduction-in-ascomycota-genomic-analysis">Module 7.1 – Sexual Reproduction in Ascomycota Genomic Analysis</h2>
 <section id="introduction" class="level3">
 <h3 class="anchored" data-anchor-id="introduction">Introduction</h3>
-<p>Fungal sexual reproduction is complicated. Unlike animals, where usually only 2 opposite mates are observed, some fungi can have hundreds to thousands of different mates (Casselton &amp; Olesnicky, 1998)! Beyond granting the ability to mix genetic material, sexual reproduction has additional importance in fungi since reproductive structures are often more hearty and capable of overwintering, meaning their presence can seriously complicate disease management practices. Undergoing sexual reproduction also provides an important cleaning mechanism for some fungi, enabling them to treat their genomes and remove transposons using processes like Repeat Induced Point mutations, or RIP (Cambareri et al., 1991). In this exercise, we will learn how to determine mating types in Ascomycota using MycoCosm. Compared to most other fungi, Ascomycetes have a relatively simple mating system, where only two types are observed. Here, we will focus on the genus Neurospora where the mating types are simply named “A” and “a” (Metzenberg &amp; Glass, 1990).</p>
+<p>Fungal sexual reproduction is complicated. Unlike animals, where usually only 2 opposite mates are observed, some fungi can have hundreds to thousands of different mates <span class="citation" data-cites="casselton1998">(<a href="references.html#ref-casselton1998" role="doc-biblioref">Casselton and Olesnicky 1998</a>)</span>! Beyond granting the ability to mix genetic material, sexual reproduction has additional importance in fungi since reproductive structures are often more hearty and capable of overwintering, meaning their presence can seriously complicate disease management practices. Undergoing sexual reproduction also provides an important cleaning mechanism for some fungi, enabling them to treat their genomes and remove transposons using processes like <a href="./glossary.html#gloss-rip">Repeat Induced Point mutations</a>, or RIP <span class="citation" data-cites="cambareri1991">(<a href="references.html#ref-cambareri1991" role="doc-biblioref">Cambareri et al. 1991</a>)</span>. In this exercise, we will learn how to determine <a href="./glossary.html#gloss-matingtype">mating types</a> in <a href="./glossary.html#gloss-ascomycota">Ascomycota</a> using <a href="./glossary.html#gloss-mycocosm">MycoCosm</a>. Compared to most other fungi, Ascomycetes have a relatively simple mating system, where only two types are observed. Here, we will focus on the genus Neurospora where the mating types are simply named “A” and “a” <span class="citation" data-cites="metzenberg1990">(<a href="references.html#ref-metzenberg1990" role="doc-biblioref">Metzenberg and Glass 1990</a>)</span>.</p>
 <p>What we know for this exercise: Several mating type-related genes have already been identified. These control the initiation of sexual reproduction. They are mostly transcription factors, which you can think of as highly specialized workers: each has a unique ‘skillset’ (genes) that they control (turn on or off) to perform some task (in this case, regulate reproduction-related machinery).</p>
 <p>How are mating types determined in fungi? Are the same genes found in both mating types, but regulated differently? Or, are there genes unique to each mating type that are responsible for this? Using comparative genomic approaches, let’s try and find out!</p>
 <p>Beginning with known mating type-related genes collected from NCBI, we will use MycoCosm to branch out into related fungi, identify opposite mates, then formulate hypotheses and learn about the genetics underlying fungal sexual regulation. This approach can be directly applied to predict mating types in other fungi, or used to explore presence/absence of other types of genes!</p>
-</section>
-<section id="references" class="level3">
-<h3 class="anchored" data-anchor-id="references">References</h3>
-<ul>
-<li>Casselton, L.A., Olesnicky, N.S., 1998. Molecular Genetics of Mating Recognition in Basidiomycete Fungi. Microbiol Mol Biol Rev., 62(1): 55–70. doi: 10.1128/mmbr.62.1.55-70.1998</li>
-<li>Cambareri, E.B., Singer, M.J., Selker, E.U., 1991. Recurrence of repeat-induced point mutation (RIP) in Neurospora crassa. Genetics, 127(4):699-710. doi: 10.1093/genetics/127.4.699.</li>
-<li>Metzenberg, R.L., Glass, N.L., 1990. Mating type and mating strategies in Neurospora. Bioessays. 1990 Feb;12(2):53-9. doi: 10.1002/bies.950120202.</li>
-</ul>
 </section>
 <section id="finding-mat-a" class="level3">
 <h3 class="anchored" data-anchor-id="finding-mat-a">Finding mat A</h3>
@@ -488,9 +515,9 @@ ul.task-list li input[type="checkbox"] {
 <h4 class="anchored" data-anchor-id="locate-mat-a-locus-in-the-neurospora-crassa-or74a-genome">Locate mat A locus in the Neurospora crassa OR74A genome</h4>
 <p>To guide our exploration, let’s create a testable hypothesis. Being informative and straightforward, let’s hypothesize that mating type is determined by the presence/absence of specific genes. Given what we know about mating in Neurospora, a good starting point would be the mat A locus. It is composed of 3 genes, mat A-1, mat A-2, and mat A-3.</p>
 <ol type="1">
-<li>Start by visiting NCBI (https://www.ncbi.nlm.nih.gov/) and collecting a reference sequence. Go to the nucleotide database and search for “Neurospora crassa OR74A mating-type protein A-1 (matA-1), mRNA”.</li>
+<li>Start by visiting <a href="https://www.ncbi.nlm.nih.gov/">NCBI</a> and collecting a reference sequence. Go to the nucleotide database and search for “Neurospora crassa OR74A mating-type protein A-1 (matA-1), mRNA”.</li>
 <li>Find the matching record, “Neurospora crassa OR74A mating-type protein A-1 (matA-1), mRNA” and collect the corresponding nucleotide sequence by clicking the ‘FASTA’ link (see below), then select and copy the sequence.</li>
-<li>Let’s find the location of this gene in the genome! Go to the Neucr2 MycoCosm portal (https://mycocosm.jgi.doe.gov/Neucr2) and search for it using the BLAST tool.</li>
+<li>Let’s find the location of this gene in the genome! Go to the <a href="https://mycocosm.jgi.doe.gov/Neucr2">Neucr2 MycoCosm portal</a> and search for it using the BLAST tool.</li>
 <li>Click the BLAST tab, paste your sequence into the query sequence box. Using blastn, select the filtered model transcripts set and click the ‘Run blastn’ button.</li>
 <li>You should see two hits, each shown in a separate row.
 <ul>
@@ -528,7 +555,7 @@ ul.task-list li input[type="checkbox"] {
 <p>Let’s repeat this exercise with the mat a locus to confirm our suspicions, but instead of using nucleotide sequence, let’s try another approach: using protein sequence.</p>
 <ol type="1">
 <li>Start by searching the NCBI protein database for “mating-type protein Mat a-1, partial Neurospora discreta” and collect the protein sequence.</li>
-<li>Let’s find it on the mat a genome portal you found earlier for N. tetrasperma strain FGSC 2509, (https://mycocosm.jgi.doe.gov/Neute_mat_a1).</li>
+<li>Let’s find it on the mat a genome portal you found earlier for N. tetrasperma strain FGSC 2509 (<a href="https://mycocosm.jgi.doe.gov/Neute_mat_a1">Neute_mat_a1 portal</a>).</li>
 <li>Can you find the corresponding protein using blastp against the ‘Neurospora tetrasperma mat a v1.0 filtered gene models (proteins)’ set?</li>
 <li>The best hit is to N. tetrasperma protein ID 124723, can you explain why?</li>
 <li>Let’s revisit the Neucr2 mcl clustering page and search for this, again by typing portalID.proteinID (e.g.&nbsp;Neute_mat_a1.124723) in the search field.</li>
@@ -557,27 +584,17 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="module-7.2-fungal-natural-product-production-genomic-analysis">Module 7.2 – Fungal Natural Product Production Genomic Analysis</h2>
 <section id="introduction-1" class="level3">
 <h3 class="anchored" data-anchor-id="introduction-1">Introduction</h3>
-<p>Fungi are famous producers of natural products that become new drugs, including anticancer agents (Kumar et al., 2019), cholesterol-reducing products (Seenivasan et al., 2008), and a variety of diverse antibiotics. One of the most famous examples is penicillin, the first antibiotic. Discovered by Alexander Fleming in 1929 as a fungal contaminant on his bacterial cultures, his observation that the fungus (Penicillium rubrum; reclassified later as P. chrysogenum) could kill bacteria (Fleming, 1929) led to the development of penicillin, saving countless lives during World War II and beyond. Like most of these interesting fungal products, they are secondary metabolites. Secondary metabolites are typically produced by organisms to provide a competitive advantage in a given environment (e.g., antibacterials for protection, toxins for causing disease, etc).</p>
-<p>Core to the production of any secondary metabolite is a ‘backbone’ gene. These backbone genes can be very strange, such as Non-Ribosomal Peptide Synthetases (NRPSs), which are specialized machines that enable the formation of non-standard products. This can even include amino acids outside of the standard 20 essential for life! NRPSs are large proteins that contain repeated modules, each including an Adenylation (A), Peptide Carrier Protein (PCP), and condensation (C) domain (Streiker et al., 2010). Combined, these allow the NRPS to add amino acids to a growing chain, producing unique molecules. These molecules are then tweaked by decorating enzymes (Keller, 2019) that modify whatever the backbone gene produces, allowing fungi to produce a multitude of bizarre molecules that can wreak havoc in other cells! Decorating genes are physically located next to backbone genes, allowing us to define Biosynthetic Gene Clusters (BGCs) responsible for the production of specific metabolites.</p>
+<p>Fungi are famous producers of natural products that become new drugs, including anticancer agents <span class="citation" data-cites="kumar2019">(<a href="references.html#ref-kumar2019" role="doc-biblioref">Kumar et al. 2019</a>)</span>, cholesterol-reducing products <span class="citation" data-cites="seenivasan2008">(<a href="references.html#ref-seenivasan2008" role="doc-biblioref">Seenivasan et al. 2008</a>)</span>, and a variety of diverse antibiotics. One of the most famous examples is penicillin, the first antibiotic. Discovered by Alexander Fleming in 1929 as a fungal contaminant on his bacterial cultures, his observation that the fungus (Penicillium rubrum; reclassified later as P. chrysogenum) could kill bacteria <span class="citation" data-cites="fleming1929">(<a href="references.html#ref-fleming1929" role="doc-biblioref">Fleming 1929</a>)</span> led to the development of penicillin, saving countless lives during World War II and beyond. Like most of these interesting fungal products, they are <a href="./glossary.html#gloss-secondary">secondary metabolites</a>. Secondary metabolites are typically produced by organisms to provide a competitive advantage in a given environment (e.g., antibacterials for protection, toxins for causing disease, etc).</p>
+<p>Core to the production of any secondary metabolite is a ‘backbone’ gene. These backbone genes can be very strange, such as Non-Ribosomal Peptide Synthetases (NRPSs), which are specialized machines that enable the formation of non-standard products. This can even include amino acids outside of the standard 20 essential for life! <a href="./glossary.html#gloss-nrps">NRPSs</a> are large proteins that contain repeated modules, each including an Adenylation (A), Peptide Carrier Protein (PCP), and condensation (C) domain <span class="citation" data-cites="strieker2010">(<a href="references.html#ref-strieker2010" role="doc-biblioref">Strieker et al. 2010</a>)</span>. Combined, these allow the NRPS to add amino acids to a growing chain, producing unique molecules. These molecules are then tweaked by decorating enzymes <span class="citation" data-cites="keller2019">(<a href="references.html#ref-keller2019" role="doc-biblioref">Keller 2019</a>)</span> that modify whatever the backbone gene produces, allowing fungi to produce a multitude of bizarre molecules that can wreak havoc in other cells! Decorating genes are physically located next to backbone genes, allowing us to define <a href="./glossary.html#gloss-bgc">Biosynthetic Gene Clusters (BGCs)</a> responsible for the production of specific metabolites.</p>
 <p>In this exercise, let’s follow up on Alexander Fleming’s discovery and find the BGC that controls penicillin production. We will then use comparative genomic approaches to discover other fungi that are likely producers of penicillin and variants thereof (which could be candidates for creating exciting new antibiotics), then apply our knowledge to characterize new, unexplored BGCs!</p>
 <p>What we know for this exercise: From Fleming’s work, we know penicillin is produced by Penicillium chrysogenum. An NRPS is responsible for penicillin production and in P. chrysogenum the penicillin BGC contains three genes: pcbAB, pcbC, and penDE. Which of these is the backbone gene? Can we find it in related Penicillium genomes? Can you identify any fungi that might produce novel penicillin variants? Using comparative genomics approaches, let’s begin by identifying the penicillin BGC in P. chrysogenum, then formulate hypotheses and learn about its distribution across fungi. The same approach can be used to characterize diversity and distribution of other BGCs, even ones where we don’t know the metabolite they produce yet!</p>
-</section>
-<section id="references-1" class="level3">
-<h3 class="anchored" data-anchor-id="references-1">References</h3>
-<ul>
-<li>Kumar, P., Singh, B., Thakur, V., Thakur, A., Thakur, N., Pandey, D., Chanda, D., 2019. Hyper-production of taxol from Aspergillus fumigatus, an endophytic fungus isolated from Taxus sp. of the Northern Himalayan region. Biotechnol Rep (Amst). doi: 10.1016/j.btre.2019.e00395</li>
-<li>Seenivasan, A., Subhagar, S., Aravindan, R., Viruthagiri, T., 2008. Microbial Production and Biomedical Applications of Lovastatin. Indian J Pharm Sci. 2008, doi: 10.4103/0250-474X.49087</li>
-<li>Fleming, A., 1929. On the Antibacterial Action of Cultures of a Penicillium, with Special Reference to their Use in the Isolation of B. influenzæ. Br J Exp Pathol. 1929 Jun; 10(3): 226–236</li>
-<li>Strieker, M., Tanovic, A., Marahiel, M.A., 2010. Nonribosomal peptide synthetases: structures and dynamics. Current Opinion in Structural Biology 2010, 20:234–240</li>
-<li>Keller, N., 2019. Fungal secondary metabolism: regulation, function and drug discovery. Nature Reviews Microbiology, 17(3): 167–180. doi: 10.1038/s41579-018-0121-1</li>
-</ul>
 </section>
 <section id="finding-the-penicillin-biosynthetic-gene-cluster" class="level3">
 <h3 class="anchored" data-anchor-id="finding-the-penicillin-biosynthetic-gene-cluster">Finding the Penicillin Biosynthetic Gene Cluster</h3>
 <section id="locate-the-known-cluster-in-p.-chrysogenum" class="level4">
 <h4 class="anchored" data-anchor-id="locate-the-known-cluster-in-p.-chrysogenum">Locate the known cluster in P. chrysogenum</h4>
 <ol type="1">
-<li>To start, let’s retrieve a sequence from NCBI that can help us locate the Penicillin BGC. We know there are 3 genes in this cluster: pcbAB, pcbC, and penDE. Go to NCBI (https://www.ncbi.nlm.nih.gov/) and search the ‘Nucleotide’ database for pcbAB</li>
+<li>To start, let’s retrieve a sequence from NCBI that can help us locate the Penicillin BGC. We know there are 3 genes in this cluster: pcbAB, pcbC, and penDE. Go to <a href="https://www.ncbi.nlm.nih.gov/">NCBI</a> and search the ‘Nucleotide’ database for pcbAB</li>
 <li>Select the first record, titled “Penicillium chrysogenum PcbC (pcbC) gene, partial cds; pcbC-pcbAB intergenic spacer, complete sequence; and PcbAB (pcbAB) gene, partial cds”. This corresponds mostly to the DNA in between pcbC and pcbAB, which will be a great tool for identifying very similar regions in other genomes!</li>
 <li>Click the ‘FASTA’ button to see the nucleotide sequence, then copy the sequence.</li>
 <li>Now, let’s find this region in the Penicillium chrysogenum genome in MycoCosm using BLAST. Here, we can browse the genome and conduct comparative analyses across related fungi. Go to the Penicillium chrysogenum genome portal (https://mycocosm.jgi.doe.gov/Pench1) and click on the BLAST tab.</li>
@@ -600,7 +617,7 @@ ul.task-list li input[type="checkbox"] {
 <li>Paste the protein sequence you copied from the P. chrysogenum Penicillin NRPS into the query sequence box. Select the blastp alignment program and the Gene Catalog protein database. Confirm that your search criteria are correct, then click ‘Run blastp’. Note that this is a large protein and we are searching a lot of genomes, so this might take a few minutes.</li>
 <li>After a few minutes, you should see results. We get a lot of hits (1,929 of them!). The top hit should almost always be to the original backbone gene you selected. To assess quality take a look at the alignment, which shows how well the hits cover your query sequence. Also take a look at the ‘Score’. The higher the score, the better.</li>
 <li>Can you find where hit quality begins to drop off? You can see by just looking at the top 10 that quality drops off really fast!</li>
-<li>Where to define cutoffs is somewhat arbitrary and depends on your research question. For this exercise, let’s keep it simple and set this cutoff by calculating a Blast Score Ratio (BSR; Rasko et al., 2005). By dividing a given score by the score of the query against itself, we can get a feel for how good a match is compared to the best possible match.</li>
+<li>Where to define cutoffs is somewhat arbitrary and depends on your research question. For this exercise, let’s keep it simple and set this cutoff by calculating a <a href="./glossary.html#gloss-bsr">Blast Score Ratio (BSR</a>; <span class="citation" data-cites="rasko2005">(<a href="references.html#ref-rasko2005" role="doc-biblioref">Rasko et al. 2005</a>)</span>). By dividing a given score by the score of the query against itself, we can get a feel for how good a match is compared to the best possible match.</li>
 <li>With this new information, let’s revisit our hypothesis. Given that we see only 7 really good matches to the penicillin NRPS out of the ~70 available genomes, it seems that our first hypothesis was incorrect, meaning not all Penicillium species produce penicillin.</li>
 <li>Let’s revise it! Maybe the Penicillium genus is too diverse and only a small subset of closely related fungi can produce this product! Perhaps a compelling new hypothesis would be that all penicillin producers are closely related evolutionarily.</li>
 <li>Record the names in the organism column from our BLAST output for the top 7 hits. We can use the precomputed phylogenetic tree from the ‘TREE’ tab to continue our exploration and test whether they are closely related or not.</li>
@@ -642,6 +659,35 @@ ul.task-list li input[type="checkbox"] {
 </ol>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-cambareri1991" class="csl-entry" role="listitem">
+Cambareri, E. B., M. J. Singer, and E. U. Selker. 1991. <span>“Recurrence of Repeat-Induced Point Mutation (<span>RIP</span>) in <span class="nocase">Neurospora crassa</span>.”</span> <em>Genetics</em> 127 (4): 699–710. <a href="https://doi.org/10.1093/genetics/127.4.699">https://doi.org/10.1093/genetics/127.4.699</a>.
+</div>
+<div id="ref-casselton1998" class="csl-entry" role="listitem">
+Casselton, L. A., and N. S. Olesnicky. 1998. <span>“Molecular Genetics of Mating Recognition in Basidiomycete Fungi.”</span> <em>Microbiology and Molecular Biology Reviews</em> 62 (1): 55–70. <a href="https://doi.org/10.1128/mmbr.62.1.55-70.1998">https://doi.org/10.1128/mmbr.62.1.55-70.1998</a>.
+</div>
+<div id="ref-fleming1929" class="csl-entry" role="listitem">
+Fleming, Alexander. 1929. <span>“On the Antibacterial Action of Cultures of a <span>Penicillium</span>, with Special Reference to Their Use in the Isolation of <span class="nocase">B. influenzae</span>.”</span> <em>British Journal of Experimental Pathology</em> 10 (3): 226–36.
+</div>
+<div id="ref-keller2019" class="csl-entry" role="listitem">
+Keller, N. 2019. <span>“Fungal Secondary Metabolism: Regulation, Function and Drug Discovery.”</span> <em>Nature Reviews Microbiology</em> 17 (3): 167–80. <a href="https://doi.org/10.1038/s41579-018-0121-1">https://doi.org/10.1038/s41579-018-0121-1</a>.
+</div>
+<div id="ref-kumar2019" class="csl-entry" role="listitem">
+Kumar, P., B. Singh, V. Thakur, et al. 2019. <span>“Hyper-Production of Taxol from <span class="nocase">Aspergillus fumigatus</span>, an Endophytic Fungus Isolated from <span>Taxus</span> Sp. Of the Northern Himalayan Region.”</span> <em>Biotechnology Reports</em> 24: e00395. <a href="https://doi.org/10.1016/j.btre.2019.e00395">https://doi.org/10.1016/j.btre.2019.e00395</a>.
+</div>
+<div id="ref-metzenberg1990" class="csl-entry" role="listitem">
+Metzenberg, R. L., and N. L. Glass. 1990. <span>“Mating Type and Mating Strategies in <span>Neurospora</span>.”</span> <em>BioEssays</em> 12 (2): 53–59. <a href="https://doi.org/10.1002/bies.950120202">https://doi.org/10.1002/bies.950120202</a>.
+</div>
+<div id="ref-rasko2005" class="csl-entry" role="listitem">
+Rasko, D. A., G. S. A. Myers, and J. Ravel. 2005. <span>“Visualization of Comparative Genomic Analyses by <span>BLAST</span> Score Ratio.”</span> <em>BMC Bioinformatics</em> 6: 2. <a href="https://doi.org/10.1186/1471-2105-6-2">https://doi.org/10.1186/1471-2105-6-2</a>.
+</div>
+<div id="ref-seenivasan2008" class="csl-entry" role="listitem">
+Seenivasan, A., S. Subhagar, R. Aravindan, and T. Viruthagiri. 2008. <span>“Microbial Production and Biomedical Applications of Lovastatin.”</span> <em>Indian Journal of Pharmaceutical Sciences</em>, ahead of print. <a href="https://doi.org/10.4103/0250-474X.49087">https://doi.org/10.4103/0250-474X.49087</a>.
+</div>
+<div id="ref-strieker2010" class="csl-entry" role="listitem">
+Strieker, M., A. Tanovic, and M. A. Marahiel. 2010. <span>“Nonribosomal Peptide Synthetases: Structures and Dynamics.”</span> <em>Current Opinion in Structural Biology</em> 20 (2): 234–40.
+</div>
+</div>
 </section>
 </section>
 </section>
@@ -800,15 +846,50 @@ ul.task-list li input[type="checkbox"] {
   window.document.addEventListener("DOMContentLoaded", function (event) {
     // Ensure there is a toggle, if there isn't float one in the top right
     if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
-      const a = window.document.createElement('a');
-      a.classList.add('top-right');
-      a.classList.add('quarto-color-scheme-toggle');
-      a.href = "";
-      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const toggle = window.document.createElement('button');
+      toggle.type = "button";
+      toggle.setAttribute("role", "switch");
+      toggle.setAttribute("aria-checked", "false");
+      toggle.classList.add('top-right');
+      toggle.classList.add('quarto-color-scheme-toggle');
+      toggle.setAttribute("aria-label", "Toggle dark mode");
+      toggle.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
       const i = window.document.createElement("i");
       i.classList.add('bi');
-      a.appendChild(i);
-      window.document.body.appendChild(a);
+      toggle.appendChild(i);
+      // Put the toggle in a landmark of its own, so that landmark navigation
+      // can reach it.
+      //
+      // The container is always a fresh direct child of body, and the toggle is
+      // never moved into page furniture that the theme or the author controls.
+      // The toggle is positioned against the page, so any ancestor that
+      // establishes a containing block captures it: a positioned element or a
+      // grid for position: absolute, and transform, filter, will-change or
+      // contain for position: fixed. A direct child of body has none of these
+      // to inherit, and the shift when one appears is silent and visual.
+      //
+      // ARIA says a document should have at most one banner, and axe reports a
+      // duplicate whether or not the banners carry distinct labels. So use a
+      // header when the page has no banner yet, and a named region otherwise.
+      //
+      // A header is a banner wherever it sits, unless it is inside sectioning
+      // content, so this cannot just look at the children of body: a custom
+      // page layout wraps the title block header in a plain div. An explicit
+      // role="banner" always counts.
+      const sectioning = 'article, aside, main, nav, section, [role="article"], [role="complementary"], [role="main"], [role="navigation"], [role="region"]';
+      const hasBanner = Array.from(
+        window.document.querySelectorAll('header:not([role]), [role="banner"]')
+      ).some(function(el) {
+        return el.hasAttribute("role") || el.closest(sectioning) === null;
+      });
+      const container = window.document.createElement(hasBanner ? "div" : "header");
+      if (hasBanner) {
+        container.setAttribute("role", "region");
+        container.setAttribute("aria-label", "Toggle dark mode");
+      }
+      container.classList.add('quarto-color-scheme-toggle-container');
+      container.appendChild(toggle);
+      window.document.body.appendChild(container);
     }
     setColorSchemeToggle(hasAlternateSentinel())
     const icon = "";
@@ -887,7 +968,8 @@ ul.task-list li input[type="checkbox"] {
           return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
       }
       // Inspect non-navigation links and adorn them if external
-     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      window.quartoDecorateExternalLinks = function (root) {
+     var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
       for (var i=0; i<links.length; i++) {
         const link = links[i];
         if (!isInternal(link.href)) {
@@ -896,8 +978,69 @@ ul.task-list li input[type="checkbox"] {
           if (link.dataset.originalHref !== undefined) {
             link.href = link.dataset.originalHref;
           }
+          if (!link.classList.contains('no-external-icon')) {
+          }
         }
       }
+      };
+      window.quartoDecorateExternalLinks(window.document);
+    // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+    // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+    const hideOnEscAndFocusOut = {
+      name: 'hideOnEscAndFocusOut',
+      defaultValue: true,
+      fn(instance) {
+        const dismiss = () => {
+          // A show scheduled by the trigger delay would otherwise reopen it
+          instance.clearDelayTimeouts();
+          instance.hide();
+        };
+        const onKeyDown = (event) => {
+          if (event.key !== 'Escape') {
+            return;
+          }
+          // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+          // except an open reveal.js slide menu, which Esc should close too.
+          // The menu handles keys only when its keyboard option is on.
+          const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+            window.Reveal.getConfig().menu?.keyboard !== false;
+          if (!menuHandlesEsc) {
+            event.stopPropagation();
+          }
+          if (instance.popper.contains(window.document.activeElement)) {
+            // Disabled while refocusing so the focus trigger does not reopen it
+            instance.disable();
+            instance.reference.focus();
+            instance.enable();
+          }
+          dismiss();
+        };
+        const onFocusOut = (event) => {
+          const target = event.relatedTarget;
+          if (target && !instance.reference.contains(target) &&
+              !instance.popper.contains(target)) {
+            dismiss();
+          }
+        };
+        // On the trigger too: a click trigger (code-annotations: select) has no
+        // blur handling. Attached for the instance's lifetime so leaving the
+        // trigger also cancels a show still pending on the trigger delay.
+        instance.reference.addEventListener('focusout', onFocusOut);
+        return {
+          onShow() {
+            window.document.addEventListener('keydown', onKeyDown, true);
+            instance.popper.addEventListener('focusout', onFocusOut);
+          },
+          onHide() {
+            window.document.removeEventListener('keydown', onKeyDown, true);
+            instance.popper.removeEventListener('focusout', onFocusOut);
+          },
+          onDestroy() {
+            instance.reference.removeEventListener('focusout', onFocusOut);
+          },
+        };
+      },
+    };
     function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
       const config = {
         allowHTML: true,
@@ -911,6 +1054,7 @@ ul.task-list li input[type="checkbox"] {
         interactiveBorder: 10,
         theme: 'quarto',
         placement: 'bottom-start',
+        plugins: [hideOnEscAndFocusOut],
       };
       if (contentFn) {
         config.content = contentFn;
@@ -1073,44 +1217,54 @@ ul.task-list li input[type="checkbox"] {
           const lineIds = lines.map((line) => {
             return targetCell + "-" + line;
           })
-          let top = null;
-          let height = null;
-          let parent = null;
+          // Each band is positioned against its own containing block, which is
+          // not the offsetParent of the lines, so place it from client rects.
+          const placeBand = (band, firstEl, lastEl, codeBlock) => {
+            const container = band.offsetParent;
+            if (container === null) {
+              return;
+            }
+            const containerRect = container.getBoundingClientRect();
+            // Reveal.js scales slides with a transform, so convert client
+            // pixels back to the CSS pixels of the container.
+            const scale = containerRect.height / container.offsetHeight || 1;
+            const firstRect = firstEl.getBoundingClientRect();
+            const lastRect = lastEl.getBoundingClientRect();
+            const top = (firstRect.top - containerRect.top) / scale - container.clientTop + container.scrollTop;
+            const height = (lastRect.bottom - firstRect.top) / scale;
+            band.style.top = top - 2 + "px";
+            band.style.height = height + 4 + "px";
+            if (codeBlock) {
+              // Without the copy button wrapper, the containing block is wider
+              // than the code block, so span the code block explicitly.
+              const blockRect = codeBlock.getBoundingClientRect();
+              band.style.left = (blockRect.left - containerRect.left) / scale - container.clientLeft + container.scrollLeft + "px";
+              band.style.width = blockRect.width / scale + "px";
+            }
+          };
           if (lineIds.length > 0) {
-              //compute the position of the single el (top and bottom and make a div)
-              const el = window.document.getElementById(lineIds[0]);
-              top = el.offsetTop;
-              height = el.offsetHeight;
-              parent = el.parentElement.parentElement;
-            if (lineIds.length > 1) {
-              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
-              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
-              height = bottom - top;
+            const el = window.document.getElementById(lineIds[0]);
+            const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+            const parent = el.parentElement.parentElement;
+            // cook up a div (if necessary) and position it
+            let div = window.document.getElementById("code-annotation-line-highlight");
+            if (div === null) {
+              div = window.document.createElement("div");
+              div.setAttribute("id", "code-annotation-line-highlight");
+              div.style.position = 'absolute';
+              parent.appendChild(div);
             }
-            if (top !== null && height !== null && parent !== null) {
-              // cook up a div (if necessary) and position it 
-              let div = window.document.getElementById("code-annotation-line-highlight");
-              if (div === null) {
-                div = window.document.createElement("div");
-                div.setAttribute("id", "code-annotation-line-highlight");
-                div.style.position = 'absolute';
-                parent.appendChild(div);
-              }
-              div.style.top = top - 2 + "px";
-              div.style.height = height + 4 + "px";
-              div.style.left = 0;
-              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
-              if (gutterDiv === null) {
-                gutterDiv = window.document.createElement("div");
-                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
-                gutterDiv.style.position = 'absolute';
-                const codeCell = window.document.getElementById(targetCell);
-                const gutter = codeCell.querySelector('.code-annotation-gutter');
-                gutter.appendChild(gutterDiv);
-              }
-              gutterDiv.style.top = top - 2 + "px";
-              gutterDiv.style.height = height + 4 + "px";
+            placeBand(div, el, lastEl, parent.closest("div.sourceCode") || parent);
+            let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+            if (gutterDiv === null) {
+              gutterDiv = window.document.createElement("div");
+              gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+              gutterDiv.style.position = 'absolute';
+              const codeCell = window.document.getElementById(targetCell);
+              const gutter = codeCell.querySelector('.code-annotation-gutter');
+              gutter.appendChild(gutterDiv);
             }
+            placeBand(gutterDiv, el, lastEl);
             selectedAnnoteEl = annoteEl;
           }
         };
@@ -1209,7 +1363,10 @@ ul.task-list li input[type="checkbox"] {
     }
   });
   </script>
-<nav class="page-navigation">
+  <script type="application/javascript">
+  window.quartoScrollableRegionsLabels = {"code":"Scrollable code","output":"Scrollable output"};
+  </script>
+<nav class="page-navigation" aria-label="Page">
   <div class="nav-page nav-page-previous">
       <a href="./module6.html" class="pagination-link" aria-label="Module 6: Sample Submission">
         <i class="bi bi-arrow-left-short"></i> <span class="nav-page-text">Module 6: Sample Submission</span>
