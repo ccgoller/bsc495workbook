@@ -16,7 +16,7 @@ This list may vary depending on your preferred extraction, amplification, and se
 - [ ] Sharpie or marker for labeling tubes
 - [ ] Thermal cycler
 - [ ] Vortex
-- [ ] Centrifuge for PCR and microfuge tubes
+- [ ] Centrifuge for [PCR](glossary.qmd#gloss-pcr) and microfuge tubes
 - [ ] Heat block/thermomixer for 1.5-2.0 ml microfuge tubes
 - [ ] 1.5 mL microcentrifuge tubes (Eppendorf DNA LoBind)
 - [ ] 0.2 mL PCR tubes
@@ -26,19 +26,19 @@ This list may vary depending on your preferred extraction, amplification, and se
 - [ ] MetaPolyzyme, DNA free (Millipore Sigma, MAC4LDF-5X1VL)
 - [ ] Q5® High-Fidelity 2X Master Mix (New England BioLabs, M0492)
 - [ ] TE Buffer
-- [ ] CTAB solution (100 ml, Promega, MC1411)
+- [ ] [CTAB](glossary.qmd#gloss-ctab) solution (100 ml, Promega, MC1411)
 - [ ] Parafilm
 - [ ] 70% ETOH
 - [ ] 1-10, 20-200, and 100-1000 µL micropipettors
 - [ ] 1-10, 20-200, and 100-1000 µL micropipette tips (preferably filtered)
 - [ ] Kimwipes and/or paper towels
-- [ ] PCR primers (ITS1f, ITS4, 5.8SR, fITS7) ordered from Integrated DNA Technologies (IDT) or similar supplier, normalized to 100 µM in TE buffer. The following primers are commonly used for fungal DNA barcoding:
+- [ ] PCR [primers](glossary.qmd#gloss-primer) (ITS1f, ITS4, 5.8SR, fITS7) ordered from Integrated DNA Technologies (IDT) or similar supplier, normalized to 100 µM in TE buffer. The following primers are commonly used for fungal DNA barcoding:
    + ITS1f: 5’-CTTGGTCATTTAGAGGAAGTAA-3’
    + ITS4: 5’-TCCTCCGCTTATTGATATGC-3’
 - [ ] Q5® Hot Start High-Fidelity 2X Master Mix - 100 reactions(New England BioLabs, M0494S)
 - [ ] PCR water (New England BioLabs, B1500S)
 - [ ] Exo-CIP Rapid PCR Cleanup Kit - 100 reactions (New England BioLabs, E1050S)
-- [ ] E-Gel system with 1.2% agarose gels (ThermoFisher, G4010010) or similar gel electrophoresis system
+- [ ] E-Gel system with 1.2% agarose gels (ThermoFisher, G4010010) or similar [gel electrophoresis](glossary.qmd#gloss-gel) system
 - [ ] E-Gel™ 1kb Plus DNA Ladder (ThermoFisher, 10488018) or similar DNA ladder
 - [ ] E-Gel™ Loading Dye (ThermoFisher, 10488100)
 - [ ] DNA quantification system (for example, Qubit Fluorometer with dsDNA HS Assay Kit, ThermoFisher, Q32851)
@@ -69,12 +69,12 @@ This list may vary depending on your preferred extraction, amplification, and se
 ## Module 4.2 – ITS Amplification for Sanger Sequencing
 
 ### Purpose
-The purpose of this module is to identify fungal isolates using the Internal Transcribed Spacer **(ITS)** rDNA region, also known as the fungal barcode. You will extract genomic DNA (gDNA) from your isolates, amplify the ITS rDNA using polymerase chain reaction (PCR), clean the PCR product, Sanger sequence the PCR product, and use the DNA sequence to obtain a name for your isolate.
+The purpose of this module is to identify fungal isolates using the Internal Transcribed Spacer **(ITS)** rDNA region, also known as the fungal barcode. You will extract genomic DNA (gDNA) from your isolates, amplify the [ITS](glossary.qmd#gloss-its) rDNA using polymerase chain reaction (PCR), clean the PCR product, Sanger sequence the PCR product, and use the DNA sequence to obtain a name for your isolate.
 
 ### Learning Goals
 1. Practice extracting fungal DNA
 2. Successfully PCR amplify fungal ITS
-3. Learn to BLAST ITS sequence to identify fungal isolates
+3. Learn to [BLAST](glossary.qmd#gloss-blast) ITS sequence to identify fungal isolates
 
 ### Part I: Amplification of the ITS rDNA Region using PCR
 
@@ -179,7 +179,7 @@ Today, we will use gel electrophoresis to verify the success of our PCR reaction
 
 #### Gel Loading
 ::: callout-tip
-Watch this [video](https://youtu.be/6_TtIGAm45w) for a demonstration of how to load a gel.
+Watch this [video demonstrating how to load a gel](https://youtu.be/6_TtIGAm45w).
 :::
 1. In clean PCR strip tubes, combine 5 μL of your PCR product with 15 μL of loading dye. Mix by pipetting up and down. Be sure to use a new pipette tip for each sample to avoid cross-contamination.
 2. Label your tubes and make a map of your samples in your gel.

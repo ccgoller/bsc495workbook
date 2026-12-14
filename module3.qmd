@@ -36,7 +36,7 @@ We will be working at the bench and without Bunsen burners. **Be very careful an
 We are working with *unknown* fungi, which are generally not harmful to humans, but can cause allergic reactions in some individuals. Always practice good sterile technique and handle all materials with care. If you have any concerns about allergies or sensitivities, please consult with your instructor before beginning the lab.
 **Work carefully and do not leave plates open for long periods of time, and seal them properly.**
 :::
-**Potato Dextrose Agar (PDA) with Zn Plates for Zn Stress Assay:**
+**Potato Dextrose Agar (PDA) with Zn Plates for [Zn Stress Assay](glossary.qmd#gloss-zn):**
 Suspend 39 grams Potato Dextrose Agar in 1000 ml (1 L) distilled water (or follow the directions on the bottle label). Add the appropriate amount of Zn sulfate to obtain concentrations of 1 mM Zn and 10 mM Zn in the media bottle. Heat to boiling to dissolve the medium completely (in most cases, this step can be skipped as autoclaving will dissolve media). Sterilize by autoclaving at 15 lbs pressure (121°C) for 15 minutes.
 
 **(PDA) Plates for Temperature Assay:**
@@ -44,7 +44,7 @@ Suspend 39 grams Potato Dextrose Agar in 1000 ml (1 L) distilled water (or follo
 
 When the media is cool enough to handle with autoclave gloves, pour 60x15 mm plates in a sterile environment. Do not let it cool too long before pouring as the media will solidify. Each 60x15 mm plate holds approximately 8 mL of media. If plates will be used immediately smaller amounts of media can be poured into plates. If plates will be stored, use larger amounts. Store plates in original Petri dish sleeve in refrigerator (~4 °C) until use.
 
-Working in your sterile environment, place one cellophane disc onto cooled PDA agar in 60x15mm plates. Use sterile forceps to transfer each cellophane disc onto the PDA plate. If you can't easily remove single discs, try the "slide" technique. Dip your forceps into the container with the discs until you touch a disc. Using the forceps as a probe (not pinched) slide the disc to the side of the container and up the side of the container. Often, you'll pull out one disc. Sometimes more than one disc will slide up, but it's usually easy to see the individual discs at this point. You can then use your forceps to pull out one disc. If you grasp one disc with your forceps, you can swirl it in the water in the container to dislodge any other discs that might be attached. Open the lid of the Petri dish and lay the cellophane onto the solid agar.
+Working in your sterile environment, place one cellophane disc onto cooled [PDA](glossary.qmd#gloss-pda) agar in 60x15mm plates. Use sterile forceps to transfer each cellophane disc onto the PDA plate. If you can't easily remove single discs, try the "slide" technique. Dip your forceps into the container with the discs until you touch a disc. Using the forceps as a probe (not pinched) slide the disc to the side of the container and up the side of the container. Often, you'll pull out one disc. Sometimes more than one disc will slide up, but it's usually easy to see the individual discs at this point. You can then use your forceps to pull out one disc. If you grasp one disc with your forceps, you can swirl it in the water in the container to dislodge any other discs that might be attached. Open the lid of the Petri dish and lay the cellophane onto the solid agar.
 
 ## Module 3.2 – Phenotypic Assays
 
@@ -129,7 +129,7 @@ We will prepare slides of our fungal isolates and use a compound microscope to o
 - [ ] Pure fungal cultures
 - [ ] Microscope slides and cover slips
 - [ ] Staining reagents (e.g., lactophenol cotton blue)
-- [ ] Hardy Diagnostics BlueMount, Permanent Fungal Stain, Lactophenol Cotton Blue with PVA (Cat.#Z137)
+- [ ] Hardy Diagnostics BlueMount, Permanent Fungal Stain, [Lactophenol Cotton Blue](glossary.qmd#gloss-lpcb) with PVA (Cat.#Z137)
 - [ ] Compound microscope with appropriate magnification
 - [ ] Fine tip Sharpie or marker
 - [ ] Agar cutting tool and whole punch
@@ -138,7 +138,7 @@ We will prepare slides of our fungal isolates and use a compound microscope to o
 - [ ] Sterile tip or forceps for handling fungal samples
 
 **Procedure:**
-Adapted from Hardy Diagnostics Fungal Stain Protocol: BlueMount™, Permanent Fungal Stain, Lactophenol Cotton Blue with PVA, Hardy Diagnostics [BlueMount Permanent Fungal Stain](https://www.hardydiagnostics.com/assets/pdf/BlueMount_Permanent_Fungal_Stain_Lactophenol_Cotton_Blue_with_PVA.pdf).
+Adapted from Hardy Diagnostics Fungal Stain Protocol: BlueMount™, Permanent Fungal Stain, Lactophenol Cotton Blue with PVA, Hardy Diagnostics [@hardybluemount2026].
 
 1.  Place one drop of BlueMount™ in the center of a clean slide.
 2. Remove a fragment of the fungus colony 2-3 mm from the colony edge using an innoculating loop or p1000 tip.

@@ -26,6 +26,7 @@ book:
     - module7.qmd
     - summary.qmd
     - about.qmd
+    - glossary.qmd
     - references.qmd
   page-footer: 
     left: "CC BY, Carlos C. Goller" 
@@ -50,6 +51,8 @@ book:
     logo-alt: "The Hidden World's Code"
 
 bibliography: references.bib
+
+lang: en
 
 format:
   html:

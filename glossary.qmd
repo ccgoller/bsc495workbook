@@ -1,0 +1,118 @@
+# Glossary {.unnumbered}
+
+Key terms used throughout this workbook, in alphabetical order. Linked terms in the chapters point here; use your browser's back button to return to where you were. Sources are listed on the [References](references.qmd) page.
+
+## A
+
+#### Aseptic technique {#gloss-aseptic}
+Laboratory practices that prevent contamination of cultures, samples, and yourself by unwanted microbes.
+
+#### Ascomycota {#gloss-ascomycota}
+The sac fungi, the largest fungal phylum. Most fungal endophytes described to date are Ascomycetes. See [Module 7](module7.qmd).
+
+## B
+
+#### BLAST {#gloss-blast}
+Basic Local Alignment Search Tool. Compares a query DNA or protein sequence against a database to find similar sequences. Used in [Module 4](module4.qmd) and [Module 7](module7.qmd).
+
+#### BLAST Score Ratio (BSR) {#gloss-bsr}
+A hit's alignment score divided by the score of the query aligned to itself. Values near 1 indicate a near-perfect match [@rasko2005].
+
+#### Biosynthetic gene cluster (BGC) {#gloss-bgc}
+A group of neighboring genes that together produce a secondary metabolite, such as the penicillin cluster *pcbAB*, *pcbC*, and *penDE* [@keller2019].
+
+## C
+
+#### CTAB {#gloss-ctab}
+Cetyltrimethylammonium bromide, a detergent used in buffers to extract DNA from fungal tissue [@doyle1987].
+
+#### CURE {#gloss-cure}
+Course-Based Undergraduate Research Experience: a course in which students take part in authentic research. See the [Introduction](intro.qmd).
+
+## E
+
+#### Endophyte {#gloss-endophyte}
+An organism that lives inside plant tissue without causing obvious disease. See [Module 1](module1.qmd).
+
+## G
+
+#### Gel electrophoresis {#gloss-gel}
+A method that separates DNA fragments by size as they move through a gel in an electric field. Compare against a DNA ladder. See [Module 4](module4.qmd).
+
+## H
+
+#### Hyphae {#gloss-hyphae}
+The thread-like filaments that make up a fungal body. A mass of hyphae is a mycelium.
+
+## I
+
+#### iNaturalist {#gloss-inaturalist}
+An online community and app for recording and sharing observations of organisms. Used to document isolates. See [Module 0](module0.qmd).
+
+#### Isolate {#gloss-isolate}
+A fungal culture obtained from a single sample and grown separately from other organisms.
+
+#### ITS (internal transcribed spacer) {#gloss-its}
+A region of ribosomal DNA used as the standard barcode for identifying fungi.
+
+## L
+
+#### Lactophenol cotton blue {#gloss-lpcb}
+A stain that colors fungal structures blue for viewing under a microscope [@hardybluemount2026]. See [Module 3](module3.qmd).
+
+## M
+
+#### Mating type {#gloss-matingtype}
+A genetic identity that controls which individuals can mate. *Neurospora* has two types, "A" and "a" [@metzenberg1990]; some fungi have hundreds [@casselton1998].
+
+#### Metadata {#gloss-metadata}
+Descriptive data about a sample, such as location, date, host plant, and collector.
+
+#### Mycelium {#gloss-mycelium}
+The network of [hyphae](#gloss-hyphae) forming the vegetative body of a fungus.
+
+#### MycoCosm {#gloss-mycocosm}
+The Joint Genome Institute's portal for fungal genomes, used for comparative genomics in [Module 7](module7.qmd).
+
+#### Myco-Ed {#gloss-mycoed}
+The Mycological Curriculum for Education and Discovery, the CURE this workbook is adapted from [@mycoed2025].
+
+## N
+
+#### NRPS (non-ribosomal peptide synthetase) {#gloss-nrps}
+A large enzyme that builds peptide products without a ribosome. Often the backbone gene of a [BGC](#gloss-bgc) [@strieker2010].
+
+## P
+
+#### PCR (polymerase chain reaction) {#gloss-pcr}
+A technique that copies a chosen stretch of DNA many times using primers. See [Module 4](module4.qmd).
+
+#### PDA (potato dextrose agar) {#gloss-pda}
+A nutrient-rich growth medium commonly used to culture fungi.
+
+#### Primer {#gloss-primer}
+A short DNA sequence that marks the start of the region copied in PCR or sequencing.
+
+#### Pure culture {#gloss-pureculture}
+A culture containing only one organism.
+
+## R
+
+#### RIP (repeat-induced point mutation) {#gloss-rip}
+A fungal genome defense that mutates repeated sequences such as transposons [@cambareri1991].
+
+## S
+
+#### Secondary metabolite {#gloss-secondary}
+A compound not needed for basic growth that gives an advantage in the environment, such as an antibiotic or toxin [@keller2019].
+
+#### Surface sterilization {#gloss-surfacesterilization}
+Treating the outside of a leaf so that only fungi living inside (endophytes) grow on the plate.
+
+## W
+
+#### Water agar {#gloss-wateragar}
+A nutrient-poor agar used for initial plating of leaf samples.
+
+#### Zn stress assay {#gloss-zn}
+A phenotypic test comparing fungal growth on plates with different zinc concentrations. See [Module 3](module3.qmd).
