@@ -1,13 +1,15 @@
 # Module 0: Getting Started and Data Management {.unnumbered}
 
-::: {.callout-tip}
-### 📽️ Open Slides
-[Open Module 0 Slides](module0-slides.html)
+::: {.module-resource-bar role="region" aria-label="Module 0 slides and PDF downloads"}
+[Module 0 Resources:]{.module-resource-label}
+[Open Slides (HTML)](module0-slides.html){.resource-pill .resource-pill-primary}
+[Slides PDF](pdf/module0-slides.pdf){.resource-pill}
+[Module PDF](pdf/module0.pdf){.resource-pill .resource-pill-green}
 :::
 
 ## Module 0.1 – Lab Materials and Equipment Overview
 
-This table lists all materials and equipment required across Myco-Ed modules. The table is organized by module and includes the type of item, a description, and company/catalog information when available.
+This table lists all materials and equipment required across [Myco-Ed](glossary.qmd#gloss-mycoed) modules [@mycoed2025; @branco2025]. The table is organized by module and includes the type of item, a description, and company/catalog information when available.
 
 ::: {.callout-note}
 ### Download Table
@@ -65,14 +67,15 @@ This table lists all materials and equipment required across Myco-Ed modules. Th
 | Module 6 – Sample Submission | Supply | MycoEd metadata printout | Completed metadata form included with shipment |  |  |
 | Module 7 – Genomic Analyses | Platform | MycoCosm (JGI portal) | Web-based genomic analysis portal | DOE Joint Genome Institute |  |
 | Module 7 – Genomic Analyses | Equipment | Computer with internet access | Required for web-based genomic analyses |  |  |
+: Lab materials and equipment required across Myco-Ed modules. {#tbl-materials}
 
-For the full source list and raw fields, see `_materials.csv`.
+For the full source list and raw fields, see [`_materials.csv`](_materials.csv).
 
 
 ## Module 0.2 – Create iNaturalist Traditional Project Instructions
 
 ### iNaturalist Introduction
-[iNaturalist](https://www.inaturalist.org/) is a tool that we can use to document the fungal isolates in Myco-Ed courses. This tool allows instructors and students to record the **metadata** associated with the fungal isolates. Metadata will include plant species, geographic location, elevation, fungal DNA sequences, growth assays, and any other data relevant for this project. iNaturalist will also enable us to track growth of the MycoEd project. The goal of this long-term research project is to develop annotated fungal genomes to better understand fungal biology.
+[iNaturalist](https://www.inaturalist.org/) is a tool used to document the fungal [isolates](glossary.qmd#gloss-isolate) in [Myco-Ed](glossary.qmd#gloss-mycoed) courses [@branco2025]. This tool allows instructors and students to record the **[metadata](glossary.qmd#gloss-metadata)** associated with the fungal isolates. Metadata will include plant species, geographic location, elevation, fungal [ITS](glossary.qmd#gloss-its) DNA sequences, growth assays, and any other data relevant for this project. iNaturalist will also enable us to track growth of the Myco-Ed project. The goal of this long-term research project is to develop annotated fungal genomes to better understand fungal biology.
 
 To begin, make sure that you have an iNaturalist account.
 

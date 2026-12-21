@@ -1,5 +1,8 @@
 project:
   type: book
+  resources:
+    - _materials.csv
+    - pdf/**
 
 book:
   title: "BSC 495: The Hidden World's Code"
@@ -8,7 +11,6 @@ book:
   date: "5/07/2026"
   cover-image: BSC495logo-transparent.png
   image: BSC495logo-transparent.png
-  # sharing: [twitter, facebook]
   page-navigation: true
   description: "This lab-based course is a high-impact experience based on The Mycological Curriculum for Education and Discovery (Myco-Ed), a Course-Based Undergraduate Research Experience (CURE) that features team-based, hands-on experiments in fungal biology and genomics. You will learn new laboratory techniques and data analysis by starting with sample collection, fungal isolation, and the characterization of the resulting data to improve fungal genomic resources. Genomic DNA will be extracted from samples for genome sequencing, assembly, and annotation. By isolating and sequencing new fungal species, your team will help produce high-quality fungal reference genomes. This course will prepare you with workforce training in fungal biology and genomics and empower you to be a contributor to fungal genomics! Importantly, you will practice lab and bioinformatics skills that are broadly applicable!"
 
@@ -16,39 +18,71 @@ book:
   chapters:
     - index.qmd
     - intro.qmd
-    - module0.qmd
-    - module1.qmd
-    - module2.qmd
-    - module3.qmd
-    - module4.qmd
-    - module5.qmd
-    - module6.qmd
-    - module7.qmd
-    - summary.qmd
-    - about.qmd
-    - glossary.qmd
-    - references.qmd
-  page-footer: 
-    left: "CC BY, Carlos C. Goller" 
-  downloads: [pdf, epub, docx]
+    - part: "Laboratory Modules"
+      chapters:
+        - module0.qmd
+        - module1.qmd
+        - module2.qmd
+        - module3.qmd
+        - module4.qmd
+        - module5.qmd
+        - module6.qmd
+        - module7.qmd
+    - part: "Course Resources"
+      chapters:
+        - summary.qmd
+        - about.qmd
+        - glossary.qmd
+        - references.qmd
+  page-footer:
+    left: "CC BY, Carlos C. Goller | NC State University — BSC 495"
+    right:
+      - text: "Glossary"
+        href: glossary.qmd
+      - text: "References"
+        href: references.qmd
+  downloads: [pdf, docx]
   search:
     location: navbar
     type: overlay
- 
+
   navbar:
     left:
       - icon: book
         href: index.qmd
         text: "Home"
+      - text: "Modules"
+        menu:
+          - text: "Module 0: Getting Started"
+            href: module0.qmd
+          - text: "Module 1: Fungal Sampling"
+            href: module1.qmd
+          - text: "Module 2: Fungal Isolation"
+            href: module2.qmd
+          - text: "Module 3: Phenotypic Assays"
+            href: module3.qmd
+          - text: "Module 4: DNA Sequencing"
+            href: module4.qmd
+          - text: "Module 5: Tissue Preparation"
+            href: module5.qmd
+          - text: "Module 6: Sample Submission"
+            href: module6.qmd
+          - text: "Module 7: Genomic Analyses"
+            href: module7.qmd
+      - text: "Glossary"
+        href: glossary.qmd
+      - text: "References"
+        href: references.qmd
     right:
       - icon: github
         href: https://github.com/BSC495-HWC
-        aria-label: GitHub
+        aria-label: "BSC 495 GitHub Organization"
 
   sidebar:
     background: light
     logo: BSC495logo-transparent.png
-    logo-alt: "The Hidden World's Code"
+    logo-alt: "BSC 495: The Hidden World's Code course logo"
+    collapse-level: 2
 
 bibliography: references.bib
 
@@ -59,6 +93,10 @@ format:
     theme:
       light: [cosmo, ncstate-light.scss]
       dark: [darkly, ncstate-dark.scss]
+    toc: true
+    toc-depth: 3
+    toc-title: "On this page"
+    include-in-header: custom-head.html
     include-after-body: custom-scripts.html
   pdf:
     documentclass: scrreprt

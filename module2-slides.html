@@ -6,24 +6,27 @@
 <script src="module2-slides_files/libs/quarto-html/tippy.umd.min.js"></script>
 <link href="module2-slides_files/libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="module2-slides_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="module2-slides_files/libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.9.36">
+<link href="module2-slides_files/libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.10">
 
   <meta name="author" content="Carlos C. Goller">
   <title>Module 2: Fungal Isolation</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="module2-slides_files/libs/revealjs/dist/reset.css">
   <link rel="stylesheet" href="module2-slides_files/libs/revealjs/dist/reveal.css">
   <style>
     /* Default styles provided by pandoc.
     ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
     */
-    code{white-space: pre-wrap;}
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -31,8 +34,27 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
-  </style>
-  <link rel="stylesheet" href="module2-slides_files/libs/revealjs/dist/theme/quarto-2740581606dc327e82f18f789b69d8a0.css">
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+  <link rel="stylesheet" href="module2-slides_files/libs/revealjs/dist/theme/quarto-00ad5a49dff614330cd349bcec985ec3.css">
   <link rel="stylesheet" href="module-slides.css">
   <link href="module2-slides_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="module2-slides_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
@@ -130,99 +152,62 @@
   <div class="reveal">
     <div class="slides">
 
-<section id="title-slide" class="quarto-title-block center">
+<section id="title-slide" data-background-color="#4156A1" class="quarto-title-block center">
   <h1 class="title">Module 2: Fungal Isolation</h1>
   <p class="subtitle">BSC 495 — The Hidden World’s Code</p>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
 <div class="quarto-title-author-name">
-Carlos C. Goller 
+Carlos C. Goller
 </div>
 </div>
 </div>
 
 </section>
-<section>
-<section id="overview" class="title-slide slide level2 center">
+<section id="overview" class="slide level2">
 <h2>Overview</h2>
 <p>Module 2 builds on Module 1 and covers:</p>
 <ol type="1">
-<li><strong>Lab Prep</strong> — preparing PDA and cellophane plates</li>
-<li><strong>Fungal Isolation</strong> — transferring endophytes to nutrient agar</li>
-<li><strong>Growth Rate Measurement</strong> — tracking and plotting fungal growth</li>
+<li><strong>Module 2.1</strong> — Preparing PDA and cellophane overlay plates</li>
+<li><strong>Module 2.2 (Part I)</strong> — Subculturing endophytes to pure PDA isolates</li>
+<li><strong>Module 2.2 (Part II)</strong> — Measuring and plotting 7-day radial growth rates</li>
 </ol>
 </section>
-<section class="slide level3">
-
-</section></section>
 <section>
 <section id="module-2.1" class="title-slide slide level1 center" data-background-color="#4156A1">
 <h1>Module 2.1</h1>
-
+<p><span class="divider-subtitle">Instructor Lab Prep</span></p>
 </section>
-<section id="instructor-lab-prep" class="title-slide slide level2 center">
-<h2>Instructor Lab Prep</h2>
-
-</section>
-<section class="slide level3">
-
-</section>
-
-<section id="materials" class="title-slide slide level2 center">
-<h2>Materials</h2>
+<section id="materials-equipment" class="slide level2">
+<h2>Materials &amp; Equipment</h2>
 <div class="columns">
 <div class="column" style="width:50%;">
 <p><strong>Consumables</strong></p>
 <ul>
-<li>Cellophane</li>
-<li>100×15 mm Petri dishes</li>
-<li>60×15 mm Petri dishes</li>
+<li>Cellophane discs (rinsed &amp; autoclaved)</li>
+<li>100×15 mm and 60×15 mm Petri dishes</li>
 <li>Bacteriological agar</li>
-<li>Potato Dextrose Agar (PDA)</li>
+<li>Potato Dextrose Agar (PDA) powder</li>
+<li>70% ethanol &amp; Parafilm</li>
 </ul>
 </div><div class="column" style="width:50%;">
 <p><strong>Equipment</strong></p>
 <ul>
-<li>Alcohol lamp or Bunsen burner</li>
-<li>Forceps</li>
-<li>Scalpel <em>(metal handle — plastic melts)</em></li>
+<li>Autoclave &amp; refrigerator (~4 °C)</li>
+<li>Incubators (4 °C, ~20 °C, 28 °C)</li>
+<li>Forceps &amp; scalpel <em>(metal handle)</em></li>
+<li>Ruler &amp; fine-tip Sharpie</li>
 </ul>
 </div></div>
 </section>
-<section class="slide level3">
-
-</section>
-
-<section id="creating-a-sterile-environment" class="title-slide slide level2 center">
-<h2>Creating a Sterile Environment</h2>
-<ul>
-<li>Clean work area with <strong>bleach</strong> and/or <strong>ethanol</strong></li>
-<li>Set 2 torches facing each other over your workspace</li>
-<li>Pour media under the flames (upward airflow blocks contaminants)</li>
-<li>Use a laminar flow hood when available</li>
-</ul>
-<div class="callout callout-warning callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Warning</strong></p>
-</div>
-<div class="callout-content">
-<p>Fungi may cause <strong>allergic reactions</strong>. Always practice sterile technique and consult your instructor if you have concerns.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="slide level3">
-
-</section>
-
-<section id="pda-plates-recipe" class="title-slide slide level2 center">
+<section id="pda-plates-recipe" class="slide level2">
 <h2>PDA Plates Recipe</h2>
 <table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Step</th>
@@ -232,196 +217,85 @@ Carlos C. Goller
 <tbody>
 <tr class="odd">
 <td>Suspend</td>
-<td>39 g bacteriological agar in 1 L distilled water</td>
+<td><strong>39 g Potato Dextrose Agar (PDA) powder</strong> in 1 L distilled water</td>
 </tr>
 <tr class="even">
 <td>Dissolve</td>
-<td>Heat to boiling</td>
+<td>Heat to boiling (or follow bottle label directions)</td>
 </tr>
 <tr class="odd">
 <td>Sterilize</td>
-<td>Autoclave at 121 °C / 15 lbs for 15 min</td>
+<td>Autoclave at <strong>121 °C / 15 psi for 15 min</strong></td>
 </tr>
 <tr class="even">
-<td>Pour</td>
-<td>~8 mL per 60×15 mm plate in sterile environment</td>
+<td>Optional</td>
+<td>Cool media, then add <strong>streptomycin sulfate (50 mg/L)</strong></td>
 </tr>
 <tr class="odd">
+<td>Pour</td>
+<td><strong>~8 mL per 60×15 mm plate</strong> under sterile conditions</td>
+</tr>
+<tr class="even">
 <td>Store</td>
-<td>Refrigerate (~4 °C) until use</td>
+<td>Refrigerate in sleeve at <strong>~4 °C</strong> until use</td>
 </tr>
 </tbody>
 </table>
 </section>
-<section class="slide level3">
-
-</section>
-
-<section id="optional-adding-antibiotics" class="title-slide slide level2 center">
-<h2>Optional: Adding Antibiotics</h2>
-<ul>
-<li><strong>Streptomycin sulfate</strong> is commonly used at <strong>50 mg/L</strong> in agar</li>
-<li>Add after media has cooled but <strong>before pouring plates</strong></li>
-<li>Reduces bacterial contamination in isolate cultures</li>
-</ul>
-</section>
-<section class="slide level3">
-
-</section>
-
-<section id="cellophane-plates" class="title-slide slide level2 center">
-<h2>Cellophane Plates</h2>
+<section id="cellophane-plates-safe-disposal" class="slide level2">
+<h2>Cellophane Plates &amp; Safe Disposal</h2>
+<div class="columns">
+<div class="column" style="width:55%;">
+<p><strong>Cellophane Overlays <span class="citation" data-cites="mycoed2025">(<a href="#/references" role="doc-biblioref" onclick="">Honan et al. 2025</a>)</span></strong></p>
 <ol type="1">
-<li>Trace the petri dish bottom onto cellophane; cut <strong>inside</strong> the line</li>
-<li>Stagger discs individually in an autoclavable container with water</li>
-<li>Cover with foil and <strong>autoclave</strong> (121 °C / 15 lbs for 15 min)</li>
-<li>Use sterile forceps to place one cellophane disc on cooled PDA</li>
+<li>Cut cellophane slightly smaller than 60×15 mm dish</li>
+<li>Stagger discs in water inside foil-covered container</li>
+<li>Autoclave (<strong>121 °C / 15 psi, 15 min</strong>)</li>
+<li>Use forceps as a probe (<strong>slide technique</strong>) to place one disc onto cooled PDA</li>
 </ol>
-<div class="callout callout-note callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Note</strong></p>
-</div>
-<div class="callout-content">
-<p><strong>Slide technique:</strong> Use forceps as a probe (not pinched) to slide individual discs up the container wall — avoids pulling out multiple discs at once.</p>
-</div>
-</div>
-</div>
-</section>
-<section class="slide level3">
-
-</section>
-
-<section id="disposal" class="title-slide slide level2 center">
-<h2>Disposal</h2>
+</div><div class="column" style="width:45%;">
 <div class="callout callout-important callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
-<p><strong>Important</strong></p>
+<p><strong>Biohazard Disposal</strong></p>
 </div>
 <div class="callout-content">
-<p>Use <strong>red biohazard bags</strong> for all petri dishes and materials that contacted fungi — including gloves, paper towels, and kimwipes. Do NOT put in regular trash or recycling.</p>
+<p>Place all used plates, gloves, and Kimwipes in <strong>red biohazard bags</strong>. Autoclave at <strong>121 °C / 15 psi for 15 min</strong> before disposal.</p>
 </div>
 </div>
 </div>
-<ol type="1">
-<li>Place materials in autoclavable biohazard bag</li>
-<li>Sterilize at 121 °C / 15 lbs for 15 minutes</li>
-<li>Follow institutional protocol for post-sterilization disposal</li>
-</ol>
-</section>
-<section class="slide level3">
-
-</section>
-</section>
+</div></div>
+</section></section>
 <section>
 <section id="module-2.2" class="title-slide slide level1 center" data-background-color="#4156A1">
 <h1>Module 2.2</h1>
-
+<p><span class="divider-subtitle">Fungal Isolation &amp; Growth Rates</span></p>
 </section>
-<section id="fungal-isolation" class="title-slide slide level2 center">
-<h2>Fungal Isolation</h2>
-
-<img data-src="images/FungalHyphae.png" class="quarto-figure quarto-figure-center r-stretch" data-lightbox="true" alt="Fungal hyphae emerging from green leaf tissue." id="fig-fungalhyphae"><p class="caption">
-Figure&nbsp;1: Fungal Hyphae Emerging from Green Leaf Tissue. Leaves have different shapes and sizes. Leaf pathologies and diseases can be identified by inspection of leaves. Figure created with BioRender.com.
-</p></section>
-<section class="slide level3">
-
-</section>
-
-<section id="where-we-left-off" class="title-slide slide level2 center">
-<h2>Where We Left Off</h2>
-<p>In Module 1 we:</p>
-<ul>
-<li>Documented host plants on <strong>iNaturalist</strong></li>
-<li>Collected foliar tissue samples</li>
-<li>Surface sterilized to remove external contaminants</li>
-<li>Plated dissected tissue on <strong>water agar plates</strong></li>
-</ul>
-<p>Today we will <strong>subculture</strong> those fungi onto nutrient-rich <strong>PDA agar</strong> to promote growth and create pure isolate cultures.</p>
-</section>
-<section class="slide level3">
-
-</section>
-
-<section id="learning-goals" class="title-slide slide level2 center">
+<section id="learning-goals" class="slide level2">
 <h2>Learning Goals</h2>
 <ol type="1">
-<li>Practice sterile technique</li>
-<li>Culture and isolate fungi</li>
-<li>Investigate fungal endophytes</li>
-<li>Characterize morphology of fungal cultures</li>
-<li>Create data spreadsheets</li>
-<li>Isolate fungi for molecular extraction and analysis</li>
-<li>Create growth curves</li>
+<li>Practice aseptic technique to avoid contamination</li>
+<li>Culture and isolate <strong>pure fungal endophyte</strong> strains <span class="citation" data-cites="arnold2007">(<a href="#/references" role="doc-biblioref" onclick="">Arnold and Lutzoni 2007</a>)</span></li>
+<li>Characterize colony morphology across media</li>
+<li>Build structured spreadsheets and growth curves</li>
+<li>Prepare pure isolates for phenotypic assays and DNA extraction <span class="citation" data-cites="branco2025">(<a href="#/references" role="doc-biblioref" onclick="">Branco et al. 2025</a>)</span></li>
 </ol>
 </section>
-<section class="slide level3">
-
+<section id="emerging-fungal-hyphae" class="slide level2">
+<h2>Emerging Fungal Hyphae</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="images/FungalHyphae.png" alt="Illustration showing pigmented brown and blue filamentous fungal hyphae growing outward from the cut edges of green leaf tissue placed on water agar." height="420"></p>
+<figcaption>Illustration showing pigmented brown and blue filamentous fungal hyphae growing outward from the cut edges of green leaf tissue placed on water agar.</figcaption>
+</figure>
+</div>
+<p>Transfer emerging hyphae within <strong>1–3 days</strong> onto nutrient-rich <strong>PDA</strong> (one isolate per plate).</p>
 </section>
-
-<section id="materials-1" class="title-slide slide level2 center">
-<h2>Materials</h2>
-<div class="columns">
-<div class="column" style="width:50%;">
-<ul>
-<li>Fungal endophyte sample plates</li>
-<li>PDA plates (60×15 mm)</li>
-<li>70% ethanol</li>
-<li>Kimwipes and paper towels</li>
-<li>Parafilm</li>
-</ul>
-</div><div class="column" style="width:50%;">
-<ul>
-<li>Fine-tip Sharpie</li>
-<li>Flame source for sterilization</li>
-<li>Scalpel</li>
-<li>Ruler</li>
-<li>Forceps</li>
-</ul>
-</div></div>
-</section>
-<section class="slide level3">
-
-</section>
-
-<section id="part-i-why-transfer-to-pda" class="title-slide slide level2 center">
-<h2>Part I — Why Transfer to PDA?</h2>
-<ul>
-<li>Fungal hyphae emerge as white fuzz (or pigmented — brown, greenish)</li>
-<li>Water agar has <strong>no nutrients</strong> — fungi use nutrients from leaf tissue</li>
-<li><strong>PDA (Potato Dextrose Agar)</strong> provides nutrients for robust growth</li>
-<li>Transfer also enables <strong>separation</strong> of each isolate → pure cultures</li>
-<li>Transfer within <strong>1–3 days</strong> of emergence for best results</li>
-</ul>
-</section>
-<section class="slide level3">
-
-</section>
-
-<section id="recognizing-fungal-growth" class="title-slide slide level2 center">
-<h2>Recognizing Fungal Growth</h2>
-<blockquote>
-<p>Look for hyphae emerging from leaf disc edges — they may be <strong>white, brown, or greenish</strong>.</p>
-</blockquote>
-<ul>
-<li>Transfer as soon as growth is visible</li>
-<li>Each new PDA plate = <strong>one fungal isolate</strong></li>
-<li>Do NOT mix isolates on the same plate</li>
-</ul>
-</section>
-<section class="slide level3">
-
-</section>
-
-<section id="part-i-isolation-protocol" class="title-slide slide level2 center">
-<h2>Part I — Isolation Protocol</h2>
+<section id="part-i-subculturing-protocol" class="slide level2">
+<h2>Part I — Subculturing Protocol</h2>
 <table class="caption-top">
 <thead>
 <tr class="header">
@@ -432,116 +306,58 @@ Figure&nbsp;1: Fungal Hyphae Emerging from Green Leaf Tissue. Leaves have differ
 <tbody>
 <tr class="odd">
 <td>1</td>
-<td>Set up sterile workspace; wear gloves</td>
+<td>Disinfect bench with 70% ethanol; minimize airflow</td>
 </tr>
 <tr class="even">
 <td>2</td>
-<td>Label PDA plate with sample ID and date (bottom edge)</td>
+<td>Label <strong>bottom edge</strong> of PDA plate with isolate ID &amp; date</td>
 </tr>
 <tr class="odd">
 <td>3</td>
-<td>Sterilize scalpel with flame; let cool on agar</td>
+<td>Flame-sterilize scalpel/punch and allow to cool</td>
 </tr>
 <tr class="even">
 <td>4</td>
-<td>Cut a small “plug” of water agar containing hyphae</td>
+<td>Cut a small water agar <strong>plug</strong> containing target hyphae</td>
 </tr>
 <tr class="odd">
 <td>5</td>
-<td>Transfer plug to center of PDA plate</td>
+<td>Keep lids hovering; place plug at center of PDA plate</td>
 </tr>
 <tr class="even">
 <td>6</td>
-<td>Close lid immediately; seal with Parafilm</td>
+<td>Close immediately and seal edge with <strong>Parafilm</strong></td>
 </tr>
 </tbody>
 </table>
 </section>
-<section class="slide level3">
-
-</section>
-
-<section id="labeling-plates" class="title-slide slide level2 center">
-<h2>Labeling Plates</h2>
-<ul>
-<li>Always label along the <strong>bottom edge</strong> of the plate</li>
-<li>This keeps the label with the fungus even if the lid falls off</li>
-<li>Label at the edge — <strong>don’t obscure</strong> light transmission through the plate</li>
-<li>Mark lines on the plate bottom for growth rate tracking</li>
-</ul>
-</section>
-<section class="slide level3">
-
-</section>
-
-<section id="transferring-the-plug-tips" class="title-slide slide level2 center">
-<h2>Transferring the Plug — Tips</h2>
-<ul>
-<li>Tilt or lift the lid <strong>as little as possible</strong></li>
-<li>Keep lid <strong>hovering</strong> over plate during transfer</li>
-<li>Work <strong>under flames</strong> if using a torch setup</li>
-<li>Agar will likely stick to scalpel — work quickly and cleanly</li>
-</ul>
-</section>
-<section class="slide level3">
-
-</section>
-
-<section id="part-ii-measuring-growth-rates" class="title-slide slide level2 center">
-<h2>Part II — Measuring Growth Rates</h2>
-<ol type="1">
-<li>Design a data sheet to record daily measurements</li>
-<li>Trace the edge of the fungal culture with a <strong>fine-tip Sharpie</strong></li>
-<li>Measure new growth (mm) at <strong>8 marked edges</strong> around the colony</li>
-<li>Average the 8 measurements → <strong>daily average growth</strong></li>
-<li>Repeat for <strong>7 days</strong> from plating</li>
-</ol>
-</section>
-<section class="slide level3">
-
-</section>
-
-<section id="example-growth-data" class="title-slide slide level2 center">
-<h2>Example Growth Data</h2>
+<section id="part-ii-measuring-7-day-growth-rates" class="slide level2">
+<h2>Part II — Measuring 7-Day Growth Rates</h2>
+<div class="columns">
+<div class="column" style="width:55%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="images/MeasureGrowthPDA.png" alt="Diagram of a PDA Petri dish divided by four intersecting lines into eight equal radial segments, showing ruler measurements in millimeters from the edge of the central agar plug to the advancing fungal colony margin." height="390"></p>
+<figcaption>Diagram of a PDA Petri dish divided by four intersecting lines into eight equal radial segments, showing ruler measurements in millimeters from the edge of the central agar plug to the advancing fungal colony margin.</figcaption>
+</figure>
+</div>
+</div><div class="column" style="width:45%;">
+<p><strong>Example Daily Measurements</strong></p>
 <table class="caption-top">
 <thead>
 <tr class="header">
-<th>Measurement</th>
+<th>Segment</th>
 <th>Value</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>1</td>
-<td>3.0 mm</td>
+<td>1–4</td>
+<td>3.0, 2.5, 2.7, 1.8 mm</td>
 </tr>
 <tr class="even">
-<td>2</td>
-<td>2.5 mm</td>
-</tr>
-<tr class="odd">
-<td>3</td>
-<td>2.7 mm</td>
-</tr>
-<tr class="even">
-<td>4</td>
-<td>1.8 mm</td>
-</tr>
-<tr class="odd">
-<td>5</td>
-<td>3.1 mm</td>
-</tr>
-<tr class="even">
-<td>6</td>
-<td>2.2 mm</td>
-</tr>
-<tr class="odd">
-<td>7</td>
-<td>2.6 mm</td>
-</tr>
-<tr class="even">
-<td>8</td>
-<td>2.1 mm</td>
+<td>5–8</td>
+<td>3.1, 2.2, 2.6, 2.1 mm</td>
 </tr>
 <tr class="odd">
 <td><strong>Average</strong></td>
@@ -549,48 +365,43 @@ Figure&nbsp;1: Fungal Hyphae Emerging from Green Leaf Tissue. Leaves have differ
 </tr>
 </tbody>
 </table>
-</section>
-<section class="slide level3">
-
-</section>
-
-<section id="completing-the-analysis" class="title-slide slide level2 center">
-<h2>Completing the Analysis</h2>
-<ol start="6" type="1">
-<li>Calculate <strong>average growth rate</strong> (distance ÷ time)</li>
-<li>Plot a <strong>graph</strong> of growth rate over 7 days</li>
-<li>Submit images, data sheet, and growth rate graph in your <strong>lab blog post</strong>
 <ul>
-<li>Include photographs of your isolates</li>
-</ul></li>
-</ol>
+<li>Measure daily for <strong>7 days</strong></li>
+<li>Plot growth rate (<strong>distance ÷ time</strong>)</li>
+<li>Photograph top &amp; bottom of plates</li>
+</ul>
+</div></div>
 </section>
-<section class="slide level3">
-
-</section>
-
-<section id="summary-module-2" class="title-slide slide level2 center">
+<section id="summary-module-2" class="slide level2">
 <h2>Summary — Module 2</h2>
 <ul>
-<li class="fragment">Prepare PDA plates (and optional cellophane plates) for subculturing</li>
-<li class="fragment">Watch water agar plates for hyphal growth from leaf discs</li>
-<li class="fragment">Transfer plugs within 1–3 days of emergence using sterile technique</li>
-<li class="fragment">One isolate per PDA plate — maintain pure cultures</li>
-<li class="fragment">Measure colony growth at 8 points daily for 7 days</li>
-<li class="fragment">Calculate growth rate and plot a graph</li>
-<li class="fragment">Document everything in iNaturalist and your lab blog</li>
+<li>Prepare PDA plates (39 g PDA powder/L) and optional cellophane overlays</li>
+<li>Transfer water agar plugs within <strong>1–3 days</strong> of hyphal emergence</li>
+<li>Keep <strong>one pure isolate per PDA plate</strong> and label along the bottom edge</li>
+<li>Measure colony growth across <strong>8 radial segments</strong> daily for 7 days</li>
+<li>Document images, data tables, and growth curves in your lab notebook</li>
 </ul>
 </section>
-<section class="slide level3">
-
+<section id="references" class="slide level2 smaller scrollable">
+<h2>References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-arnold2007" class="csl-entry" role="listitem">
+Arnold, A. E., and F. Lutzoni. 2007. <span>“Diversity and Host Range of Foliar Fungal Endophytes: Are Tropical Leaves Biodiversity Hotspots?”</span> <em>Ecology</em> 88 (3): 541–49. <a href="https://doi.org/10.1890/05-1459">https://doi.org/10.1890/05-1459</a>.
+</div>
+<div id="ref-branco2025" class="csl-entry" role="listitem">
+Branco, S., P. G. Avis, K. Barry, et al. 2025. <span>“<span>Myco-Ed</span>: Mycological Curriculum for Education and Discovery.”</span> <em>PLOS Pathogens</em> 21 (7): e1013303. <a href="https://doi.org/10.1371/journal.ppat.1013303">https://doi.org/10.1371/journal.ppat.1013303</a>.
+</div>
+<div id="ref-mycoed2025" class="csl-entry" role="listitem">
+Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Booklet</em>. Protocols.io. <a href="https://doi.org/10.17504/protocols.io.rm7vzqd5xvx1/v1">https://doi.org/10.17504/protocols.io.rm7vzqd5xvx1/v1</a>.
+</div>
+</div>
 </section>
-
-<section id="continue-in-workbook" class="title-slide slide level2 center">
+<section id="continue-in-workbook" class="slide level2 center">
 <h2>Continue in Workbook</h2>
-<p><a href="module2.html" class="back-to-module">Back to Module 2 Workbook</a></p>
+<p>Review detailed subculturing instructions and growth table formatting in the workbook.</p>
+<p><a href="module2.html" class="back-to-module">Back to Module 2 Workbook</a> <a href="pdf/module2-slides.pdf" class="back-to-module pdf-btn">Download Slides PDF</a></p>
 
-</section>
-</section>
+</section></section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <p><img src="BSC495logo-transparent.png" class="slide-logo"></p>
@@ -627,7 +438,7 @@ Figure&nbsp;1: Fungal Hyphae Emerging from Green Leaf Tissue. Leaves have differ
 'autoAnimateDuration': 1,
 'autoAnimateUnmatched': true,
 'jumpToSlide': true,
-'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Slide menu"},
 'smaller': false,
  
         // Display controls in the bottom right corner
@@ -773,9 +584,9 @@ Figure&nbsp;1: Fungal Hyphae Emerging from Green Leaf Tissue. Leaves have differ
         // The "normal" size of the presentation, aspect ratio will be preserved
         // when the presentation is scaled to fit different resolutions. Can be
         // specified using percentage units.
-        width: 1050,
+        width: 1280,
 
-        height: 700,
+        height: 720,
 
         // Factor of the display size that should remain empty around the content
         margin: 0.1,
@@ -806,6 +617,124 @@ Figure&nbsp;1: Fungal Hyphae Emerging from Green Leaf Tissue. Leaves have differ
           RevealZoom
         ]
       });
+    </script>
+    <script>
+      (function () {
+        function cloneLogosIntoPdfPages() {
+          if (!window.location.search.includes('print-pdf')) return;
+          var origLogo = document.querySelector('img.slide-logo');
+          if (!origLogo) return;
+          var src = origLogo.getAttribute('src');
+          document.querySelectorAll('.reveal .pdf-page').forEach(function (pdfPage) {
+            if (pdfPage.querySelector('img.slide-logo')) return;
+            var clone = document.createElement('img');
+            clone.src = src;
+            clone.className = 'slide-logo pdf-page-logo';
+            clone.setAttribute('alt', "BSC 495: The Hidden World's Code logo");
+            pdfPage.appendChild(clone);
+          });
+        }
+
+        function enhanceSlidesAccessibility() {
+          // Ensure brand logo has meaningful alternative text
+          document.querySelectorAll('img.slide-logo').forEach(function (img) {
+            img.setAttribute('alt', "BSC 495: The Hidden World's Code logo");
+          });
+
+          // Fix RevealJS slide menu plugin accessible name and focusable scrollable panel
+          document.querySelectorAll('.slide-menu-button a').forEach(function (a) {
+            a.setAttribute('role', 'button');
+            if (!a.getAttribute('aria-label')) {
+              a.setAttribute('aria-label', 'Open slide menu');
+            }
+          });
+
+          document.querySelectorAll('.slide-menu-panel').forEach(function (panel) {
+            if (!panel.hasAttribute('tabindex')) {
+              panel.setAttribute('tabindex', '0');
+            }
+            if (!panel.getAttribute('aria-label')) {
+              panel.setAttribute('aria-label', 'Slide navigation menu');
+            }
+          });
+
+          // Ensure table headers declare column scope
+          document.querySelectorAll('.reveal table thead th').forEach(function (th) {
+            if (!th.hasAttribute('scope')) {
+              th.setAttribute('scope', 'col');
+            }
+          });
+
+          // Ensure external links open safely and announce new tab behavior
+          document.querySelectorAll('.reveal a[href^="http"]').forEach(function (link) {
+            try {
+              var url = new URL(link.href, window.location.href);
+              if (url.origin !== window.location.origin) {
+                link.setAttribute('target', '_blank');
+                link.setAttribute('rel', 'noopener noreferrer');
+                if (!link.querySelector('.sr-new-tab-note')) {
+                  var note = document.createElement('span');
+                  note.className = 'visually-hidden sr-new-tab-note';
+                  note.textContent = ' (opens in new tab)';
+                  link.appendChild(note);
+                }
+              }
+            } catch (_err) {
+              // Ignore malformed URLs
+            }
+          });
+
+          // Label RevealJS navigation controls and slide container if present
+          var revealEl = document.querySelector('.reveal');
+          if (revealEl && !revealEl.hasAttribute('aria-label')) {
+            revealEl.setAttribute('aria-label', document.title || 'Module presentation slides');
+          }
+
+          document.querySelectorAll('.reveal .slide-number a').forEach(function (a) {
+            if (!a.hasAttribute('aria-label')) {
+              a.setAttribute('aria-label', 'Slide number');
+            }
+          });
+
+          // Ensure print-pdf mode disables animations and clones logo onto each page
+          if (window.location.search.includes('print-pdf') && revealEl) {
+            revealEl.classList.add('pdf-export');
+            cloneLogosIntoPdfPages();
+          }
+
+          // Label each slide section clearly for assistive technologies
+          document.querySelectorAll('.reveal .slides section').forEach(function (sec, idx) {
+            if (!sec.hasAttribute('aria-label')) {
+              var heading = sec.querySelector('h1, h2, h3, h4');
+              var label = heading
+                ? heading.textContent.replace(/\s+/g, ' ').trim()
+                : 'Slide ' + (idx + 1);
+              if (label) {
+                sec.setAttribute('aria-label', label);
+              }
+            }
+          });
+        }
+
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', enhanceSlidesAccessibility);
+        } else {
+          enhanceSlidesAccessibility();
+        }
+
+        window.addEventListener('load', function () {
+          enhanceSlidesAccessibility();
+          if (window.Reveal && typeof window.Reveal.on === 'function') {
+            window.Reveal.on('ready', function () {
+              enhanceSlidesAccessibility();
+              setTimeout(cloneLogosIntoPdfPages, 150);
+            });
+            window.Reveal.on('pdf-ready', cloneLogosIntoPdfPages);
+            window.Reveal.on('slidechanged', enhanceSlidesAccessibility);
+          }
+          setTimeout(cloneLogosIntoPdfPages, 500);
+        });
+      })();
     </script>
     <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -882,7 +811,8 @@ Figure&nbsp;1: Fungal Hyphae Emerging from Green Leaf Tissue. Leaves have differ
               return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
           }
           // Inspect non-navigation links and adorn them if external
-         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
           for (var i=0; i<links.length; i++) {
             const link = links[i];
             if (!isInternal(link.href)) {
@@ -891,8 +821,69 @@ Figure&nbsp;1: Fungal Hyphae Emerging from Green Leaf Tissue. Leaves have differ
               if (link.dataset.originalHref !== undefined) {
                 link.href = link.dataset.originalHref;
               }
+              if (!link.classList.contains('no-external-icon')) {
+              }
             }
           }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
         function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
           const config = {
             allowHTML: true,
@@ -906,6 +897,7 @@ Figure&nbsp;1: Fungal Hyphae Emerging from Green Leaf Tissue. Leaves have differ
             interactiveBorder: 10,
             theme: 'light-border',
             placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
           };
           if (contentFn) {
             config.content = contentFn;

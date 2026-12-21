@@ -1,0 +1,118 @@
+<script>
+  (function () {
+    function cloneLogosIntoPdfPages() {
+      if (!window.location.search.includes('print-pdf')) return;
+      var origLogo = document.querySelector('img.slide-logo');
+      if (!origLogo) return;
+      var src = origLogo.getAttribute('src');
+      document.querySelectorAll('.reveal .pdf-page').forEach(function (pdfPage) {
+        if (pdfPage.querySelector('img.slide-logo')) return;
+        var clone = document.createElement('img');
+        clone.src = src;
+        clone.className = 'slide-logo pdf-page-logo';
+        clone.setAttribute('alt', "BSC 495: The Hidden World's Code logo");
+        pdfPage.appendChild(clone);
+      });
+    }
+
+    function enhanceSlidesAccessibility() {
+      // Ensure brand logo has meaningful alternative text
+      document.querySelectorAll('img.slide-logo').forEach(function (img) {
+        img.setAttribute('alt', "BSC 495: The Hidden World's Code logo");
+      });
+
+      // Fix RevealJS slide menu plugin accessible name and focusable scrollable panel
+      document.querySelectorAll('.slide-menu-button a').forEach(function (a) {
+        a.setAttribute('role', 'button');
+        if (!a.getAttribute('aria-label')) {
+          a.setAttribute('aria-label', 'Open slide menu');
+        }
+      });
+
+      document.querySelectorAll('.slide-menu-panel').forEach(function (panel) {
+        if (!panel.hasAttribute('tabindex')) {
+          panel.setAttribute('tabindex', '0');
+        }
+        if (!panel.getAttribute('aria-label')) {
+          panel.setAttribute('aria-label', 'Slide navigation menu');
+        }
+      });
+
+      // Ensure table headers declare column scope
+      document.querySelectorAll('.reveal table thead th').forEach(function (th) {
+        if (!th.hasAttribute('scope')) {
+          th.setAttribute('scope', 'col');
+        }
+      });
+
+      // Ensure external links open safely and announce new tab behavior
+      document.querySelectorAll('.reveal a[href^="http"]').forEach(function (link) {
+        try {
+          var url = new URL(link.href, window.location.href);
+          if (url.origin !== window.location.origin) {
+            link.setAttribute('target', '_blank');
+            link.setAttribute('rel', 'noopener noreferrer');
+            if (!link.querySelector('.sr-new-tab-note')) {
+              var note = document.createElement('span');
+              note.className = 'visually-hidden sr-new-tab-note';
+              note.textContent = ' (opens in new tab)';
+              link.appendChild(note);
+            }
+          }
+        } catch (_err) {
+          // Ignore malformed URLs
+        }
+      });
+
+      // Label RevealJS navigation controls and slide container if present
+      var revealEl = document.querySelector('.reveal');
+      if (revealEl && !revealEl.hasAttribute('aria-label')) {
+        revealEl.setAttribute('aria-label', document.title || 'Module presentation slides');
+      }
+
+      document.querySelectorAll('.reveal .slide-number a').forEach(function (a) {
+        if (!a.hasAttribute('aria-label')) {
+          a.setAttribute('aria-label', 'Slide number');
+        }
+      });
+
+      // Ensure print-pdf mode disables animations and clones logo onto each page
+      if (window.location.search.includes('print-pdf') && revealEl) {
+        revealEl.classList.add('pdf-export');
+        cloneLogosIntoPdfPages();
+      }
+
+      // Label each slide section clearly for assistive technologies
+      document.querySelectorAll('.reveal .slides section').forEach(function (sec, idx) {
+        if (!sec.hasAttribute('aria-label')) {
+          var heading = sec.querySelector('h1, h2, h3, h4');
+          var label = heading
+            ? heading.textContent.replace(/\s+/g, ' ').trim()
+            : 'Slide ' + (idx + 1);
+          if (label) {
+            sec.setAttribute('aria-label', label);
+          }
+        }
+      });
+    }
+
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', enhanceSlidesAccessibility);
+    } else {
+      enhanceSlidesAccessibility();
+    }
+
+    window.addEventListener('load', function () {
+      enhanceSlidesAccessibility();
+      if (window.Reveal && typeof window.Reveal.on === 'function') {
+        window.Reveal.on('ready', function () {
+          enhanceSlidesAccessibility();
+          setTimeout(cloneLogosIntoPdfPages, 150);
+        });
+        window.Reveal.on('pdf-ready', cloneLogosIntoPdfPages);
+        window.Reveal.on('slidechanged', enhanceSlidesAccessibility);
+      }
+      setTimeout(cloneLogosIntoPdfPages, 500);
+    });
+  })();
+</script>

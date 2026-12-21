@@ -5,6 +5,9 @@ author: "Carlos C. Goller"
 format:
   revealjs:
     theme: default
+    width: 1280
+    height: 720
+    slide-level: 2
     slide-number: true
     logo: BSC495logo-transparent.png
     footer: "BSC 495 | Module 6: Sample Submission | CC BY Carlos C. Goller"
@@ -12,14 +15,91 @@ format:
     transition: slide
     background-transition: fade
     incremental: false
-    scrollable: true
+    scrollable: false
     css: module-slides.css
+    include-after-body: slides-a11y.html
+    title-slide-attributes:
+      data-background-color: "#4156A1"
+bibliography: references.bib
 ---
 
-{{< include module6.qmd >}}
+## Overview
 
----
+Module 6 outlines the **Myco-Ed Sample Submission SOP** [@branco2025; @mycoed2025] for shipping dried fungal biomass to:
+
+- **AGI** — Arizona Genomics Institute (University of Arizona) for **HMW DNA extraction**
+- **JGI** — DOE Joint Genome Institute for **whole-genome sequencing** (Proposal **`DS 509937`**)
+
+
+# Module 6.1 {background-color="#4156A1"}
+
+[Submission SOP & DNA Extraction]{.divider-subtitle}
+
+
+## Pre-Submission Checklist (Steps 1–5)
+
+1. Create a **JGI Single Sign-On** account
+2. Email **live-tissue photos** before collection to `JTALAG@email.arizona.edu` and `kwbarry@lbl.gov`
+3. Make a copy of the **Myco-Ed Metadata Form** → rename `[University][Instructor][MycoEd Metadata][Date]`
+4. Fill in course header: instructor, institution, ship date, proposal **`DS 509937`**
+5. Complete **one row per tube** — use naming convention:
+   `[University][Plant][Plant tissue] Metagenome [Sample ID]`
+
+::: {.callout-note}
+Leave **gray columns (`B`, `D`)** for JGI and **yellow columns (`X`–`AF`)** for AGI post-extraction QC data.
+:::
+
+
+## Approval & Shipping (Steps 6–7)
+
+:::: {.columns}
+
+::: {.column width="52%"}
+**Email Approval**
+
+- Export completed sheet as **Excel (`.xlsx`)**
+- Email to `jtalag@ag.arizona.edu` & `kwbarry@lbl.gov`
+- Subject: `MyCoEd 509937 [Professor][University] Sample Submission`
+- Wait for confirmation before shipping
+- Send **FedEx tracking #** upon pickup
+:::
+
+::: {.column width="48%"}
+**Shipping Packet**
+
+- Include **landscape printout** of metadata form inside box
+- Ship to:
+  > Jayson Talag  
+  > 1657 E. Helen St.  
+  > University of Arizona  
+  > Tucson, AZ 85721, USA  
+  > Ph: 520-626-9596
+:::
+
+::::
+
+
+## AGI High-Molecular-Weight DNA Extraction
+
+Modified **CTAB** extraction method [@doyle1987] performed at AGI [@mycoed2025]:
+
+1. Grind flash-frozen biomass in liquid nitrogen with frozen mortar
+2. Extract gently in **2% CTAB buffer** (proteinase K, PVP-40, β-mercaptoethanol), **50 °C for 30–60 min**
+3. Treat supernatant with **200 µL 50 mM PMSF** (10 min, room temp)
+4. Extract twice with **24:1 chloroform : isoamyl alcohol**
+5. Precipitate with **1/10 vol 3 M NaOAc + isopropanol**; wash **70% EtOH**; RNase-treat
+6. QC via **NanoDrop** (purity), **Qubit HS** (concentration), and **Femto Pulse** (fragment size)
+
+
+## References
+
+::: {#refs}
+:::
+
 
 ## Continue in Workbook {.center}
 
+Copy exact email links, column definitions, and shipping instructions from the workbook.
+
 [Back to Module 6 Workbook](module6.html){.back-to-module}
+[Download Slides PDF](pdf/module6-slides.pdf){.back-to-module .pdf-btn}

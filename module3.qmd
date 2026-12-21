@@ -1,8 +1,10 @@
 # Module 3: Phenotypic Assays {.unnumbered}
 
-::: {.callout-tip}
-### 📽️ Open Slides
-[Open Module 3 Slides](module3-slides.html)
+::: {.module-resource-bar role="region" aria-label="Module 3 slides and PDF downloads"}
+[Module 3 Resources:]{.module-resource-label}
+[Open Slides (HTML)](module3-slides.html){.resource-pill .resource-pill-primary}
+[Slides PDF](pdf/module3-slides.pdf){.resource-pill}
+[Module PDF](pdf/module3.pdf){.resource-pill .resource-pill-green}
 :::
 
 ## Module 3.1 – Lab Prep Overview
@@ -53,13 +55,13 @@ This lab will introduce you to sterile technique, culturing fungi, isolating cul
 
 ### Learning Goals
 1. Determine how fungal isolates react to environmental stressors
-2. Practice sterile technique
+2. Practice [aseptic technique](glossary.qmd#gloss-aseptic)
 3. Culture and isolate fungi
-4. Investigate fungal endophytes
+4. Investigate fungal [endophytes](glossary.qmd#gloss-endophyte)
 5. Characterize morphology of fungal cultures
 6. Collect image data to document fungal growth and morphology
 7. Isolate fungi for molecular extraction and analysis
-7. Record data to create growth curves and determine growth rates
+8. Record data to create growth curves and determine growth rates
 
 ### Instructions
 
@@ -68,22 +70,22 @@ This lab will introduce you to sterile technique, culturing fungi, isolating cul
 - [ ] PDA with antibiotics (3 per student)
 - [ ] PDA with antibiotics and Zn (3 per student)
 - [ ] Fine tip Sharpie or marker
-- [ ] Agar cutting tool and whole punch
+- [ ] Agar cutting tool and hole punch
 - [ ] Ethanol jar for sterilization
 - [ ] Incubators set to 4 °C, room temperature (~20 °C), and 28 °C
 
 **Procedures**
 
-1.  Observe your fungal cultures and determine if they are pure cultures. Record your observations and take images of your cultures as noted @fig-continuemeasuregrowthpda. If you have a pure culture, you can use it to set up the Zn stress assay and temperature assay. If you do not have a pure culture, you will need to isolate your fungus by subculturing it onto new plates. To do this, use a sterile scalpel or agar cutting tool to cut out a small piece of the fungal growth (approximately 0.5 cm²) from the edge of the colony (where growth is most active). Place this piece in the center of a new PDA plate with antibiotics and incubate it at room temperature. You may need to repeat this process several times to obtain a pure culture. Once you have a pure culture, you can use it to set up the Zn stress assay and temperature assay.
+1. Observe your fungal cultures and determine if they are [pure cultures](glossary.qmd#gloss-pureculture). Record your observations and take images of your cultures as noted in @fig-continuemeasuregrowthpda. If you have a pure culture, you can use it to set up the Zn stress assay and temperature assay. If you do not have a pure culture, you will need to isolate your fungus by [subculturing](glossary.qmd#gloss-subculture) it onto new plates. To do this, use a sterile scalpel or agar cutting tool to cut out a small piece of the fungal growth (approximately 0.5 cm²) from the edge of the colony (where growth is most active). Place this piece in the center of a new PDA plate with antibiotics and incubate it at room temperature. You may need to repeat this process several times to obtain a pure culture. Once you have a pure culture, you can use it to set up the Zn stress assay and temperature assay.
 
-![Measure Growth on Your PDA Plates. Measure new growth at each segment starting at the end of the water agar plug and ending at the edge of the growth. Image the plate from top and bottom. Record measurements and images in your lab notebook. Figure created with BioRender.com.](images/ContinueMeasuringGrowthPDA.png){#fig-continuemeasuregrowthpda fig-alt="Continue measure growth on PDA plates divided into eight segments and measuring from the agar plug to new edge of growth." fig-align="center" lightbox="true"}
+![Measure Growth on Your PDA Plates. Measure new growth at each segment starting at the end of the water agar plug and ending at the edge of the growth. Image the plate from top and bottom. Record measurements and images in your lab notebook. Figure created with BioRender.com.](images/ContinueMeasuringGrowthPDA.png){#fig-continuemeasuregrowthpda fig-alt="Illustration showing follow-up colony growth measurements on a PDA Petri dish divided into eight radial segments from the central plug outward to the new colony perimeter." fig-align="center" lightbox="true"}
 
-2.  We will use these cultures to set up stress tests (Zn assay and temperature assay) and for molecular identification.
+2. We will use these cultures to set up stress tests (Zn assay and temperature assay) and for molecular identification.
 
-#### Part I: Zn Stress Assay
-In this lab, we will be investigating the tolerance and growth response of foliar fungal endophytes to varying concentrations of zinc (Zn). Zinc is an essential trace element for many biological processes, but in elevated concentrations, it can become toxic to fungi and other microorganisms. To understand how these fungi cope with different levels of Zn, we will isolate fungal endophytes from plant leaves and subject them to media containing 0 mM, 1 mM, and 10 mM of Zn. By measuring their growth rates over several weeks, we aim to determine the impact of Zn on their growth and survival.
+### Part I: Zn Stress Assay
+In this lab, we will be investigating the tolerance and growth response of foliar fungal endophytes to varying concentrations of zinc (Zn). Zinc is an essential trace element for many biological processes, but in elevated concentrations, it can become toxic to fungi and other microorganisms [@gadd2010]. To understand how these fungi cope with different levels of Zn, we will isolate fungal endophytes from plant leaves and subject them to media containing 0 mM, 1 mM, and 10 mM of Zn. By measuring their growth rates over several weeks, we aim to determine the impact of Zn on their growth and survival.
 
-Testing foliar fungal endophytes for **Zn tolerance** is particularly relevant as these fungi play crucial roles in plant health and ecosystem functioning. Endophytes can enhance plant growth, provide resistance to pathogens, and contribute to nutrient cycling. Understanding their tolerance to heavy metals like Zn is important for ecological studies, especially in areas affected by pollution or where plants are used in phytoremediation efforts. By assessing their ability to thrive in environments with varying Zn concentrations, we can gain insights into their resilience and potential applications in sustainable agriculture and environmental management.
+Testing foliar fungal endophytes for **Zn tolerance** is particularly relevant as these fungi play crucial roles in plant health and ecosystem functioning [@rodriguez2009]. Endophytes can enhance plant growth, provide resistance to pathogens, and contribute to nutrient cycling. Understanding their tolerance to heavy metals like Zn is important for ecological studies, especially in areas affected by pollution or where plants are used in [phytoremediation](glossary.qmd#gloss-phytoremediation) efforts [@gadd2010]. By assessing their ability to thrive in environments with varying Zn concentrations, we can gain insights into their resilience and potential applications in sustainable agriculture and environmental management.
 
 #### Objectives
 1. Determine if the fungal isolates are tolerant of Zn.
@@ -95,29 +97,29 @@ Testing foliar fungal endophytes for **Zn tolerance** is particularly relevant a
 - [ ] PDA 1 mM Zn + antibiotics
 - [ ] PDA 10 mM Zn + antibiotics
 - [ ] Fine tip Sharpie or marker
-- [ ] Agar cutting tool or whole punch
+- [ ] Agar cutting tool or hole punch
 - [ ] Ethanol jar for sterilization
 - [ ] Parafilm
 - [ ] Incubators set to 28 °C or room temperature (~20 °C)
 
 
-**Procedure:**
+#### Procedure
 
-1. Label your plates with identifying information
-2. On the bottom of each plate, draw four lines that intersect in the center of the plate
-3. Punch (agar punch or p1000 tip)and extract three equally sized pieces of growth from the edge of your pure culture and place one in the center of each of the zinc plates. Refer to @fig-ZincToleranceAssay for an example of how to set up your plates.
+1. Label your plates with identifying information.
+2. On the bottom of each plate, draw four lines that intersect in the center of the plate.
+3. Punch (agar punch or p1000 tip) and extract three equally sized pieces of growth from the edge of your pure culture and place one in the center of each of the zinc plates. Refer to @fig-ZincToleranceAssay for an example of how to set up your plates.
 
-![Transfer Fungal Growth for Zinc Stress Assay. Label three PDA plates with identifying information and the concentration of zinc. Use a sterile tip or agar punch to extract three equally sized pieces of growth from your pure culture (PDA plate for growth assay). Transfer the pieces to the zinc plates and position in the center of the plate Repeat the procedure for a second pure culture. Figure created with BioRender.com.](images/ZnStressAssay.png){#fig-ZincToleranceAssay fig-alt="Transfer fungal growth for zinc stress assay by using an agar punch or tip to extract three pieces from the edge of a pure culture." fig-align="center" lightbox="true"}
+![Transfer Fungal Growth for Zinc Stress Assay. Label three PDA plates with identifying information and the concentration of zinc. Use a sterile tip or agar punch to extract three equally sized pieces of growth from your pure culture (PDA plate for growth assay). Transfer the pieces to the zinc plates and position in the center of the plate. Repeat the procedure for a second pure culture. Figure created with BioRender.com.](images/ZnStressAssay.png){#fig-ZincToleranceAssay fig-alt="Illustration showing extraction of three equal agar plugs from the margin of a pure fungal culture and transfer to the centers of 0 mM, 1 mM, and 10 mM zinc-supplemented PDA plates." fig-align="center" lightbox="true"}
 
-4. Close and Parafilm your plates
-5. Carefully, flip the plates over and trace the cube using a fine tip Sharpie
+4. Close and Parafilm your plates.
+5. Carefully, flip the plates over and trace the cube using a fine tip Sharpie.
 6. Place the plate (unflipped) at room temperature in the dark and observe growth over the next days.
 7. Repeat the procedure for a second pure culture if you have one available. This will allow you to compare the growth responses of different isolates to Zn stress.
 
-#### Part II: Fungal Microscopy
+### Part II: Fungal Microscopy
 In this lab session, we will perform microscopic examinations of the fungal cultures to analyze their **morphology and cellular characteristics**.
 
-We will prepare slides of our fungal isolates and use a compound microscope to observe their structures. This will allow us to identify key features such as hyphal structure, spore formation, and other morphological traits that can help in the identification and characterization of the fungi. By comparing these microscopic observations with known fungal characteristics, we can gain insights into the diversity and taxonomy of our isolates.
+We will prepare slides of our fungal isolates and use a compound microscope to observe their structures. This will allow us to identify key features such as hyphal structure, spore ([conidia](glossary.qmd#gloss-conidia)) formation, and other morphological traits that can help in the identification and characterization of the fungi. By comparing these microscopic observations with known fungal characteristics, we can gain insights into the diversity and taxonomy of our isolates.
 
 #### Objectives
 
@@ -128,45 +130,44 @@ We will prepare slides of our fungal isolates and use a compound microscope to o
 
 - [ ] Pure fungal cultures
 - [ ] Microscope slides and cover slips
-- [ ] Staining reagents (e.g., lactophenol cotton blue)
+- [ ] Staining reagents (e.g., lactophenol cotton blue) [@leck1999]
 - [ ] Hardy Diagnostics BlueMount, Permanent Fungal Stain, [Lactophenol Cotton Blue](glossary.qmd#gloss-lpcb) with PVA (Cat.#Z137)
 - [ ] Compound microscope with appropriate magnification
 - [ ] Fine tip Sharpie or marker
-- [ ] Agar cutting tool and whole punch
+- [ ] Agar cutting tool and hole punch
 - [ ] Ethanol jar
 - [ ] Parafilm
 - [ ] Sterile tip or forceps for handling fungal samples
 
-**Procedure:**
-Adapted from Hardy Diagnostics Fungal Stain Protocol: BlueMount™, Permanent Fungal Stain, Lactophenol Cotton Blue with PVA, Hardy Diagnostics [@hardybluemount2026].
+#### Procedure
+Adapted from standard lactophenol cotton blue mounting methods [@leck1999] and the Hardy Diagnostics BlueMount™ Permanent Fungal Stain protocol [@hardybluemount2026].
 
-1.  Place one drop of BlueMount™ in the center of a clean slide.
-2. Remove a fragment of the fungus colony 2-3 mm from the colony edge using an innoculating loop or p1000 tip.
-3. Place the fragment in the drop of stain and tease gently as indicated in @fig-FungalMicroscopy. The stain will help to highlight the fungal structures for better visualization under the microscope. Be careful not to dislodge the conidia from the conidiophores while teasing the sample.
-4. Place the fragment in the drop of stain and tease gently.
-5. Apply a coverslip.
+1. Place one drop of BlueMount™ in the center of a clean slide.
+2. Remove a fragment of the fungus colony 2-3 mm from the colony edge using an inoculating loop or p1000 tip.
+3. Place the fragment in the drop of stain and tease gently as indicated in @fig-FungalMicroscopy. The stain will help to highlight the fungal structures for better visualization under the microscope. Be careful not to dislodge the [conidia](glossary.qmd#gloss-conidia) from the conidiophores while teasing the sample.
+4. Apply a coverslip gently at an angle to avoid trapping air bubbles.
 
 ::: {.callout-warning}
 Do not push down or tap the cover slip as this may dislodge the conidia from the conidiophores.
 :::
 
-6. Examine the preparation under low and high, dry magnification for the presence of characteristic mycelia and fruiting structures. Consult appropriate references for diagnostic features of fungi isolated in clinical and non-clinical specimens.
-7. Document your observations by drawing the structures you see and taking notes on their characteristics (e.g., shape, size, color, arrangement).
-8. Compare your observations with known fungal characteristics to help identify and classify your isolates.
+5. Examine the preparation under low and high, dry magnification for the presence of characteristic mycelia and fruiting structures. Consult appropriate references for diagnostic features of fungi isolated in clinical and non-clinical specimens.
+6. Document your observations by drawing the structures you see and taking notes on their characteristics (e.g., shape, size, color, arrangement).
+7. Compare your observations with known fungal characteristics to help identify and classify your isolates.
 
-![Fungal Microscopy. Use a sterile tip or needle to transfer fungal growth 2-3 mm from the edge to a clean slide with a drop of BlueMount™ in the center. Gently apply a coverslip. Figure created with BioRender.com.](images/FungalMicroscopy.png){#fig-FungalMicroscopy fig-alt="Transfer fungal growth for microscopy with BlueMount™ stain." fig-align="center" lightbox="true"}
+![Fungal Microscopy. Use a sterile tip or needle to transfer fungal growth 2-3 mm from the edge to a clean slide with a drop of BlueMount™ in the center. Gently apply a coverslip. Figure created with BioRender.com.](images/FungalMicroscopy.png){#fig-FungalMicroscopy fig-alt="Illustration showing transfer of a small mycelial fragment taken 2 to 3 millimeters from the colony edge into a drop of BlueMount lactophenol cotton blue stain on a glass microscope slide, followed by gentle placement of a coverslip." fig-align="center" lightbox="true"}
 
 
 
 ### Part III: Temperature Assays (optional)
 Another approach to studying fungal physiology is to examine the effects of temperature on the growth and survival of foliar fungal endophytes. Temperature is a critical environmental factor that influences fungal physiology and ecological dynamics. To investigate how these fungi respond to different thermal conditions, we will isolate fungal endophytes from plant leaves and cultivate them at three distinct temperatures: 4°C, room temperature (approximately 20°C), and 28°C. By measuring their growth rates over several weeks, we will better understand their tolerance to different temperatures.
 
-**Objectives:**
+#### Objectives
 
 1. Determine optimal growth temperature.
 2. Measure how different temperatures influence fungal growth rates.
 
-**Materials:**
+#### Materials
 
 - [ ] Pure cultures (2 per student)
 - [ ] PDA with antibiotics (6 per student)
@@ -174,31 +175,31 @@ Another approach to studying fungal physiology is to examine the effects of temp
 - [ ] Culture cutting tool
 - [ ] Ethanol jar
 
-**Procedure:**
+#### Procedure
 
-1. Label your plates with identifying information and growth temperatures (two per temperature)
+1. Label your plates with identifying information and growth temperatures (two per temperature).
 2. On the bottom of each plate, draw four lines that intersect in the center of the plate.
-3. Cut out three 0.5 cm chunks from the edge of your pure culture and place one in the center of each of the temperature plates
-4. Close and parafilm your plates
-5. Carefully, flip the plates over and trace the cube using a fine-tip marker
-6. Bring your plates to the front of the class and place them (unflipped) in the correct box for incubation
+3. Cut out three 0.5 cm chunks from the edge of your pure culture and place one in the center of each of the temperature plates.
+4. Close and parafilm your plates.
+5. Carefully, flip the plates over and trace the cube using a fine-tip marker.
+6. Bring your plates to the front of the class and place them (unflipped) in the correct box for incubation.
 
 ### Measuring Fungal Growth
 
-**Objectives:**
+#### Objectives
 
-1. Measure growth for Zn stress assay as indicated in @fig-ZincToleranceAssay
-2. Measure growth for temperature assay
+1. Measure growth for Zn stress assay as indicated in @fig-ZincToleranceAssay.
+2. Measure growth for temperature assay.
 
-**Materials:**
+#### Materials
 
 - [ ] Fine tip Sharpie
 - [ ] Three Zn culture plates
 - [ ] Three temperature culture plates
 - [ ] Ruler to measure growth in mm (mm ruler)
 
-**Procedure:**
+#### Procedure
 
-1. On the bottom of the plate, trace the edge of your fungal culture
-2. Measure, in mm, new growth at each of the four edges along the lines
-3. Average the eight measurements to get the average growth and determine the average growth rate (distance/time)
+1. On the bottom of the plate, trace the edge of your fungal culture.
+2. Measure, in mm, new growth at each of the eight radial segments along the intersecting lines.
+3. Average the eight measurements to get the average growth and determine the average growth rate (distance/time).

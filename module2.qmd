@@ -1,8 +1,10 @@
 # Module 2: Fungal Isolation {.unnumbered}
 
-::: {.callout-tip}
-### 📽️ Open Slides
-[Open Module 2 Slides](module2-slides.html)
+::: {.module-resource-bar role="region" aria-label="Module 2 slides and PDF downloads"}
+[Module 2 Resources:]{.module-resource-label}
+[Open Slides (HTML)](module2-slides.html){.resource-pill .resource-pill-primary}
+[Slides PDF](pdf/module2-slides.pdf){.resource-pill}
+[Module PDF](pdf/module2.pdf){.resource-pill .resource-pill-green}
 :::
 
 ## Module 2.1 – Lab Prep Overview
@@ -35,10 +37,10 @@ Read all directions and gather all supplies before beginning. Carefully clean yo
 :::
 
 **Potato Dextrose Agar (PDA) Plates:**
-Fungi cultured from leaves on water agar is transferred to nutrient Potato Dextrose Agar (PDA) plates. **We use one 60x15 mm Petri dish for each fungal [isolate](glossary.qmd#gloss-isolate).**
+Fungi cultured from leaves on water agar is transferred to nutrient [Potato Dextrose Agar (PDA)](glossary.qmd#gloss-pda) plates. **We use one 60x15 mm Petri dish for each fungal [isolate](glossary.qmd#gloss-isolate).**
 
 **Potato Dextrose Agar Recipe:**
-Suspend 39 grams Agar, Bacteriological in 1000 ml (1 L) distilled water. Heat to boiling to dissolve the medium completely (in most cases, this step can be skipped as autoclaving will dissolve media). Sterilize by autoclaving at 15 lbs pressure (121°C) for 15 minutes.
+Suspend 39 grams Potato Dextrose Agar (PDA) powder in 1000 ml (1 L) distilled water (or follow the directions on the bottle label). Heat to boiling to dissolve the medium completely (in most cases, this step can be skipped as autoclaving will dissolve media). Sterilize by autoclaving at 15 lbs pressure (121 °C) for 15 minutes.
 
 When the media is cool enough to handle with autoclave gloves, pour 60x15mm plates in a sterile environment. Do not let it cool too long as the media will solidify. Each 60x15mm plate holds approximately 8 ml media. If plates will be used immediately smaller amounts of media can be poured into plates. If plates will be stored, use larger amounts. Store plates in the original Petri dish sleeve in the refrigerator (~4 °C) until use.
 
@@ -49,7 +51,7 @@ Once your PDA has cooled, you may choose to add antibiotics to the media. Strept
 
 
 **Cellophane Plates:**
-Fungal tissue can be harvested from cellophane plates. Cut cellophane discs slightly smaller than the petri dish so that they lay flat on the PDA media. Using the bottom of the Petri dish as a template, draw a circle on the cellophane and cut out discs on the inside of the line.
+Fungal tissue can be harvested cleanly from [cellophane overlay](glossary.qmd#gloss-cellophane) plates [@mycoed2025]. Cut cellophane discs slightly smaller than the petri dish so that they lay flat on the PDA media. Using the bottom of the Petri dish as a template, draw a circle on the cellophane and cut out discs on the inside of the line.
 
 Place cellophane discs into an autoclavable container with water. Place each cellophane disc individually into the water and try to stagger them in the water. This staggering step ensures that you can more easily remove the discs from the water. Cover your container with foil and sterilize by autoclaving at 15 lbs. pressure at 121 °C for 15 minutes.
 
@@ -75,11 +77,11 @@ Additionally, we may not be able to work in a laminar flow hood, which increases
 
 
 ### Introduction
-In the previous lab, we started the process of sampling fungal endophytes. We documented the host plant using iNaturalist and then sampled foliar tissues from the plants. These foliar tissues were transported to the lab, surface sterilized to remove any external contaminants, and dissected. The dissected tissues were plated onto water agar plates, sealed, and labeled.
+In the previous lab, we started the process of sampling fungal [endophytes](glossary.qmd#gloss-endophyte) [@arnold2007]. We documented the host plant using [iNaturalist](glossary.qmd#gloss-inaturalist) and then sampled foliar tissues from the plants. These foliar tissues were transported to the lab, [surface sterilized](glossary.qmd#gloss-surfacesterilization) to remove any external contaminants, and dissected. The dissected tissues were plated onto [water agar](glossary.qmd#gloss-wateragar) plates, sealed, and labeled.
 
-Today, we will isolate, or subculture, these fungi onto PDA agar (Potato Dextrose Agar). This nutrient agar will allow for fungal growth. We will then measure the growth rate of each individual fungal isolate.
+Today, we will isolate, or [subculture](glossary.qmd#gloss-subculture), these fungi onto PDA agar (Potato Dextrose Agar). This nutrient agar will allow for fungal growth. We will then measure the growth rate of each individual fungal isolate.
 
-This project is part of the [Myco-Ed Fungal Genomics Education Project](https://mycocosm.jgi.doe.gov/mycocosm/home/myco-ed). The goal of this long-term research project is to develop annotated genomes of fungal endophytes to better understand their ecology and how they impact their host plants.
+This project is part of the [Myco-Ed Fungal Genomics Education Project](https://mycocosm.jgi.doe.gov/mycocosm/home/myco-ed) [@branco2025; @mycoed2025]. The goal of this long-term research project is to develop annotated genomes of fungal endophytes to better understand their ecology and how they impact their host plants.
 
 ### Learning Goals
 1. **Practice** sterile technique
@@ -104,18 +106,18 @@ This project is part of the [Myco-Ed Fungal Genomics Education Project](https://
 - [ ] Scalpel
 - [ ] Ruler
 - [ ] Forceps
-- [ ] Autclave
+- [ ] [Autoclave](glossary.qmd#gloss-autoclave)
 
 #### Part I - Subculturing Fungal Endophytes into Fungal Isolates
-Fungal cultures usually emerge as white fuzz from your leaf discs, however, the [hyphae](glossary.qmd#gloss-hyphae) might be pigmented, such as a brown or greenish color. @fig-fungalhyphae depicts the fungal hyphae in brown and blue emerging from the green leaf tissue. The fungi are utilizing the nutrients available in the leaf tissue for growth as water agar does not contain nutrients. To promote the growth necessary for downstream analyses, it is essential to transfer the fungi to a growth medium that contains nutrients. For our exercise we are using Potato Dextrose Agar (PDA) as nutrient media. These are smaller Petri dishes and the media has a yellowish tint (compared to the larger Petri dishes containing the clear, or whitish, water agar from your initial isolation). This transfer step also allows for the separation of each fungal isolate to ensure pure cultures.
+Fungal cultures usually emerge as white fuzz from your leaf discs, however, the [hyphae](glossary.qmd#gloss-hyphae) might be pigmented, such as a brown or greenish color. @fig-fungalhyphae depicts the fungal hyphae in brown and blue emerging from the green leaf tissue. The fungi are utilizing the nutrients available in the leaf tissue for growth as water agar does not contain nutrients. To promote the growth necessary for downstream analyses, it is essential to transfer the fungi to a growth medium that contains nutrients. For our exercise we are using Potato Dextrose Agar (PDA) as nutrient media. These are smaller Petri dishes and the media has a yellowish tint (compared to the larger Petri dishes containing the clear, or whitish, water agar from your initial isolation). This transfer step also allows for the separation of each fungal isolate to ensure [pure cultures](glossary.qmd#gloss-pureculture).
 
-![Fungal Hyphae Emerging from Green Leaf Tissue. Leaves have different shapes and sizes. Leaf pathologies and diseases can be identified by inspection of leaves. Figure created with BioRender.com.](images/FungalHyphae.png){#fig-fungalhyphae fig-alt="Fungal hyphae emerging from green leaf tissue." fig-align="center" lightbox="true"}
+![Fungal Hyphae Emerging from Green Leaf Tissue. Figure created with BioRender.com.](images/FungalHyphae.png){#fig-fungalhyphae fig-alt="Illustration showing pigmented brown and blue filamentous fungal hyphae growing outward from the cut edges of green leaf tissue placed on water agar." fig-align="center" lightbox="true"}
 
 Fungal growth from the leaf cuttings may occur over the span of a few weeks, so you may have to transfer several times. Your fungal cultures will be most successful if you transfer them within a few days (1-3) from emergence or detection.
 
 
 1. **Practice Sterile Technique.** Wear gloves. Clean work surface with disinfectant. If available, wipe surfaces with 70% ethanol. Choose a working location with the least amount of airflow to prevent contamination. Decrease the potential of airborne contaminants falling onto your workspace or into your Petri dishes.
-2. **Label a PDA Petri dish with the sample number and date for each isolate** (described in Module 1.1 - Metadata). Always label along the bottom edge. This ensures the label stays with the fungus, even if the top lid falls off. Label the edge of the plate because you don't want to obscure light transmission through the plate. Also, mark lines on the bottom of the plate to record the growth rate. Be sure to transfer only one fungal isolate to each PDA Petri dish.
+2. **Label a PDA Petri dish with the sample number and date for each isolate** (described in Module 1.2 - Metadata Directions). Always label along the bottom edge. This ensures the label stays with the fungus, even if the top lid falls off. Label the edge of the plate because you don't want to obscure light transmission through the plate. Also, mark lines on the bottom of the plate to record the growth rate. Be sure to transfer only one fungal isolate to each PDA Petri dish.
 3. Use a sterilized scalpel, forceps, and agar punch. 
 4. Make a "plug". Cut a small chunk of water agar containing hyphae of target isolate using a sterilized scalpel or agar punch. Transfer this plug of agar and hyphae to the PDA plate. Ideally, you will have the least amount of agar transferred to the new Petri dish.
    a. Work quickly and cleanly and consider your technique to prevent contamination. Remove Parafilm from the water agar plate.
@@ -129,7 +131,7 @@ Fungal growth from the leaf cuttings may occur over the span of a few weeks, so 
 1. Design a data sheet to record growth as indicated in @fig-measuregrowth.
 2. On the bottom of the plate, trace the edge of your fungal culture using a fine-tip Sharpie or marker.
 
-![Measure Growth on PDA Plates. Divide the plate into eight segments using a ruler and marker. Then measure the growth at each segment starting at the end of the water agar plug and ending at the edge of the growth. Image the plate from top and bottom. Record measurements and images in your lab notebook. Figure created with BioRender.com.](images/MeasureGrowthPDA.png){#fig-measuregrowth fig-alt="Measure Growth on PDA Plates by Dividing Plate into Eight Segments and Measuring from Agar Plug to Edge of Growth." fig-align="center" lightbox="true"}
+![Measure Growth on PDA Plates. Divide the plate into eight segments using a ruler and marker. Then measure the growth at each segment starting at the end of the water agar plug and ending at the edge of the growth. Image the plate from top and bottom. Record measurements and images in your lab notebook. Figure created with BioRender.com.](images/MeasureGrowthPDA.png){#fig-measuregrowth fig-alt="Diagram of a PDA Petri dish divided by four intersecting lines into eight equal radial segments, showing ruler measurements in millimeters from the edge of the central agar plug to the advancing fungal colony margin." fig-align="center" lightbox="true"}
 
 3. Measure, in mm, new growth at each of the eight edges along the lines (Figures 3 and 4)
 4. Average the eight measurements to get the average growth (Table 1).

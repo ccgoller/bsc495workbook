@@ -1,34 +1,41 @@
 # Overview {.unnumbered}
-The Mycological Curriculum for Education and Discovery [MycoEd](https://mycocosm.jgi.doe.gov/mycocosm/home/myco-ed) is a **Course-Based Undergraduate Research Experience (CURE)** that features team-based, hands-on experiments in fungal biology and genomics. You will learn new laboratory techniques and data analysis by starting with sample collection, fungal isolation, and the characterization of the resulting isolates to improve fungal genomic resources. Genomic DNA will be extracted from samples for genome sequencing, assembly, and annotation. By isolating and sequencing fungal species, your team will help produce high-quality fungal reference genomes. This course will prepare you with workforce training in fungal biology and genomics and empower you to be a contributor to fungal genomics! Importantly, you will practice lab and bioinformatics skills that are broadly applicable!
 
-To learn more about Quarto books visit [Quarto Books](https://quarto.org/docs/books).
-To learn more about the MycoEd curriculum visit the [MycoEd](https://mycocosm.jgi.doe.gov/mycocosm/home/myco-ed).
+The Mycological Curriculum for Education and Discovery ([Myco-Ed](https://mycocosm.jgi.doe.gov/mycocosm/home/myco-ed)) is a **Course-Based Undergraduate Research Experience ([CURE](glossary.qmd#gloss-cure))** that features team-based, hands-on experiments in fungal biology and genomics [@branco2025; @auchincloss2014]. You will learn new laboratory techniques and data analysis by starting with sample collection, fungal isolation, and the characterization of the resulting isolates to improve fungal genomic resources. Genomic DNA will be extracted from samples for genome sequencing, assembly, and annotation. By isolating and sequencing fungal species, your team will help produce high-quality fungal reference genomes. This course will prepare you with workforce training in fungal biology and genomics and empower you to be a contributor to fungal genomics! Importantly, you will practice lab and bioinformatics skills that are broadly applicable.
+
+To learn more about the Myco-Ed curriculum, visit the [Myco-Ed portal on MycoCosm](https://mycocosm.jgi.doe.gov/mycocosm/home/myco-ed) or read the curriculum article by Branco et al. (2025) [@branco2025]. To learn more about Quarto books, visit [Quarto Books documentation](https://quarto.org/docs/books).
+
+::: {.callout-tip}
+## Accessibility & Reading Options
+- Use the **Listen** toolbar at the top of every page to have the chapter read aloud with speed and voice controls.
+- Toggle **Light / Dark mode** or **Deep Reader Mode** from the top navigation bar.
+- Unfamiliar term? Look it up in the searchable [Glossary](glossary.qmd) or explore peer-reviewed sources on the [References](references.qmd) page.
+:::
 
 ## Course Outcomes
-* **CO1**: **Isolate** fungal endophytes,
-* **CO2**: **Characterize** the morphology of fungal cultures through phenotypic and genomic assays,
-* **CO3**: **Practice** extracting fungal DNA,
-* **CO4**: **Describe** the process to PCR amplify fungal ITS,
-* **CO5**: **Formulate** meaningful and testable scientific questions/hypotheses,
-* **CO6**: **Collect** and critically **interpret** experimental data (including metadata),
-* **CO7**: **Maintain** an appropriate laboratory notebook,
-* **CO8**: **Summarize** their work and **describe** their findings in written and oral presentations.
+
+* **CO1**: **Isolate** fungal [endophytes](glossary.qmd#gloss-endophyte).
+* **CO2**: **Characterize** the morphology of fungal cultures through phenotypic and genomic assays.
+* **CO3**: **Practice** extracting fungal [genomic DNA](glossary.qmd#gloss-gdna).
+* **CO4**: **Describe** the process to [PCR](glossary.qmd#gloss-pcr) amplify fungal [ITS](glossary.qmd#gloss-its).
+* **CO5**: **Formulate** meaningful and testable scientific questions/hypotheses.
+* **CO6**: **Collect** and critically **interpret** experimental data (including [metadata](glossary.qmd#gloss-metadata)).
+* **CO7**: **Maintain** an appropriate laboratory notebook.
+* **CO8**: **Summarize** your work and **describe** your findings in written and oral presentations.
 * **CO9**: **Apply** evidence-based strategies to improve scientific collaboration and teamwork skills.
 * **CO10**: **Reflect** on your development as a scientist and team member through structured prompts and reflections.
 
+## Module Slides & PDF Exports
 
-## Module Slides
-The links below open the RevealJS slide decks for each module. Please note the slides can be advanced using the arrow keys on your keyboard, and you can also use the menu in the bottom right corner to navigate between slides. The slide decks are designed to be used in conjunction with the corresponding module content in this book, so feel free to refer back to them as needed while working through the modules.    
+The table below links directly to each workbook chapter, its interactive RevealJS slide deck, its landscape slide deck PDF, and its branded module workbook PDF. Slides can be advanced with the arrow keys, and the menu button in the bottom-left corner provides slide-by-slide navigation.
 
-::: {.callout-tip}
-Links to RevealJS slide decks for each module are listed below.
-
-* [Open Module 0 RevealJS Slides](module0-slides.html)
-* [Open Module 1 RevealJS Slides](module1-slides.html)
-* [Open Module 2 RevealJS Slides](module2-slides.html)
-* [Open Module 3 RevealJS Slides](module3-slides.html)
-* [Open Module 4 RevealJS Slides](module4-slides.html)
-* [Open Module 5 RevealJS Slides](module5-slides.html)
-* [Open Module 6 RevealJS Slides](module6-slides.html)
-* [Open Module 7 RevealJS Slides](module7-slides.html)
-:::
+| Module | Workbook Chapter | Web Slides (HTML) | Slides PDF | Workbook PDF |
+|---|---|---|---|---|
+| **Module 0** | [Getting Started & Data Management](module0.qmd) | [Module 0 Slides](module0-slides.html) | [Module 0 Slides PDF](pdf/module0-slides.pdf) | [Module 0 PDF](pdf/module0.pdf) |
+| **Module 1** | [Fungal Sampling](module1.qmd) | [Module 1 Slides](module1-slides.html) | [Module 1 Slides PDF](pdf/module1-slides.pdf) | [Module 1 PDF](pdf/module1.pdf) |
+| **Module 2** | [Fungal Isolation](module2.qmd) | [Module 2 Slides](module2-slides.html) | [Module 2 Slides PDF](pdf/module2-slides.pdf) | [Module 2 PDF](pdf/module2.pdf) |
+| **Module 3** | [Phenotypic Assays](module3.qmd) | [Module 3 Slides](module3-slides.html) | [Module 3 Slides PDF](pdf/module3-slides.pdf) | [Module 3 PDF](pdf/module3.pdf) |
+| **Module 4** | [DNA Sequencing](module4.qmd) | [Module 4 Slides](module4-slides.html) | [Module 4 Slides PDF](pdf/module4-slides.pdf) | [Module 4 PDF](pdf/module4.pdf) |
+| **Module 5** | [Tissue Preparation](module5.qmd) | [Module 5 Slides](module5-slides.html) | [Module 5 Slides PDF](pdf/module5-slides.pdf) | [Module 5 PDF](pdf/module5.pdf) |
+| **Module 6** | [Sample Submission](module6.qmd) | [Module 6 Slides](module6-slides.html) | [Module 6 Slides PDF](pdf/module6-slides.pdf) | [Module 6 PDF](pdf/module6.pdf) |
+| **Module 7** | [Genomic Analyses](module7.qmd) | [Module 7 Slides](module7-slides.html) | [Module 7 Slides PDF](pdf/module7-slides.pdf) | [Module 7 PDF](pdf/module7.pdf) |
+: Summary of workbook chapters, interactive RevealJS slides, and downloadable PDF exports for Modules 0–7. {#tbl-module-resources}

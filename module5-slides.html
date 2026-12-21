@@ -6,24 +6,27 @@
 <script src="module5-slides_files/libs/quarto-html/tippy.umd.min.js"></script>
 <link href="module5-slides_files/libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="module5-slides_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="module5-slides_files/libs/quarto-html/quarto-syntax-highlighting-845c23b38eaddc0f92fda52bfe77a8c8.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.9.36">
+<link href="module5-slides_files/libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.10">
 
   <meta name="author" content="Carlos C. Goller">
   <title>Module 5: Tissue Preparation</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, minimal-ui">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <link rel="stylesheet" href="module5-slides_files/libs/revealjs/dist/reset.css">
   <link rel="stylesheet" href="module5-slides_files/libs/revealjs/dist/reveal.css">
   <style>
     /* Default styles provided by pandoc.
     ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
     */
-    code{white-space: pre-wrap;}
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -31,8 +34,27 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
-  </style>
-  <link rel="stylesheet" href="module5-slides_files/libs/revealjs/dist/theme/quarto-2740581606dc327e82f18f789b69d8a0.css">
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+  <link rel="stylesheet" href="module5-slides_files/libs/revealjs/dist/theme/quarto-00ad5a49dff614330cd349bcec985ec3.css">
   <link rel="stylesheet" href="module-slides.css">
   <link href="module5-slides_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="module5-slides_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
@@ -49,7 +71,6 @@
     }
     .reveal .slide:not(.center) {
       height: 100%;
-      overflow-y: auto;
     }
     .reveal .slide.scrollable {
       overflow-y: auto;
@@ -131,123 +152,155 @@
   <div class="reveal">
     <div class="slides">
 
-<section id="title-slide" class="quarto-title-block center">
+<section id="title-slide" data-background-color="#4156A1" class="quarto-title-block center">
   <h1 class="title">Module 5: Tissue Preparation</h1>
   <p class="subtitle">BSC 495 — The Hidden World’s Code</p>
 
 <div class="quarto-title-authors">
 <div class="quarto-title-author">
 <div class="quarto-title-author-name">
-Carlos C. Goller 
+Carlos C. Goller
 </div>
 </div>
 </div>
 
 </section>
+<section id="overview" class="slide level2">
+<h2>Overview</h2>
+<p>Module 5 prepares pure, dry fungal mycelium suitable for whole-genome sequencing through <strong>Myco-Ed</strong> and the <strong>Joint Genome Institute (JGI)</strong> <span class="citation" data-cites="branco2025 mycoed2025">(<a href="#/references" role="doc-biblioref" onclick="">Branco et al. 2025</a>; <a href="#/references" role="doc-biblioref" onclick="">Honan et al. 2025</a>)</span>:</p>
+<ol type="1">
+<li><strong>Module 5.1</strong> — Preparing PDA &amp; sterile cellophane overlay plates</li>
+<li><strong>Module 5.2 (Sub-culturing)</strong> — Growing fungi on cellophane without agar carryover</li>
+<li><strong>Module 5.2 (Harvesting)</strong> — Scraping and desiccating tissue with silica gel</li>
+</ol>
+</section>
 <section>
-<section id="module-5-tissue-preparation" class="title-slide slide level1 unnumbered center">
-<h1>Module 5: Tissue Preparation</h1>
+<section id="module-5.1" class="title-slide slide level1 center" data-background-color="#4156A1">
+<h1>Module 5.1</h1>
+<p><span class="divider-subtitle">Cellophane Overlay Plate Prep</span></p>
+</section>
+<section id="why-use-cellophane-overlays" class="slide level2">
+<h2>Why Use Cellophane Overlays?</h2>
+<ul>
+<li>Whole-genome sequencing requires <strong>clean, agar-free fungal biomass</strong></li>
+<li>Sterile cellophane lets nutrients diffuse upward from <strong>PDA</strong> while keeping mycelium <strong>physically separated</strong> from the agar <span class="citation" data-cites="mycoed2025">(<a href="#/references" role="doc-biblioref" onclick="">Honan et al. 2025</a>)</span></li>
+<li>Prepared genomes are released openly on <strong>MycoCosm</strong> <span class="citation" data-cites="grigoriev2014">(<a href="#/references" role="doc-biblioref" onclick="">Grigoriev et al. 2014</a>)</span> after <strong>ITS</strong> selection <span class="citation" data-cites="schoch2012">(<a href="#/references" role="doc-biblioref" onclick="">Schoch et al. 2012</a>)</span></li>
+</ul>
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Note</strong></p>
+</div>
+<div class="callout-content">
+<p>Use <strong>39 g Potato Dextrose Agar (PDA) powder</strong> per 1 L distilled water, autoclave at <strong>121 °C / 15 psi for 15 min</strong>, and pour ~8 mL per 60×15 mm dish.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="preparing-sterile-cellophane-discs" class="slide level2">
+<h2>Preparing Sterile Cellophane Discs</h2>
+<ol type="1">
+<li>Trace bottom of a 60×15 mm Petri dish onto cellophane; cut <strong>inside the line</strong> so discs lie flat</li>
+<li>Stagger discs individually in an autoclavable container filled with water</li>
+<li>Cover with foil and autoclave at <strong>121 °C / 15 psi for 15 min</strong></li>
+<li>Use sterile forceps as a probe (<strong>slide technique</strong>) to lift one disc at a time onto cooled PDA</li>
+<li>Swirl gently in water if multiple discs cling together</li>
+</ol>
+</section></section>
+<section>
+<section id="module-5.2" class="title-slide slide level1 center" data-background-color="#4156A1">
+<h1>Module 5.2</h1>
+<p><span class="divider-subtitle">Sub-Culturing &amp; Harvesting Tissue</span></p>
+</section>
+<section id="sub-culturing-onto-cellophane" class="slide level2">
+<h2>Sub-Culturing onto Cellophane</h2>
+<ol type="1">
+<li>Clean workspace with bleach/ethanol; work under a hood or flames</li>
+<li>Label the cellophane-lined PDA dish clearly</li>
+<li>Sterilize forceps and scalpel (alcohol + air dry / flame &amp; cool)</li>
+<li>Scrape mycelium from pure PDA culture — <strong>minimize agar transfer</strong></li>
+<li>Deposit mycelium gently onto the <strong>center of the cellophane disc</strong></li>
+<li>Seal with <strong>Parafilm</strong> and incubate in the dark at <strong>26 °C</strong> until covered</li>
+</ol>
+</section>
+<section id="harvesting-desiccation-workflow" class="slide level2">
+<h2>Harvesting &amp; Desiccation Workflow</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Step</th>
+<th>Action</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>1. Weigh empty tube</strong></td>
+<td>Record initial mass of labeled 1.5 mL Eppendorf tube</td>
+</tr>
+<tr class="even">
+<td><strong>2. Sterilize tools</strong></td>
+<td>Dip scalpel, forceps, and/or probe in alcohol, flame &amp; cool</td>
+</tr>
+<tr class="odd">
+<td><strong>3. Harvest mycelium</strong></td>
+<td>Peel or scrape fungal mat off cellophane <em>(avoid tearing disc)</em></td>
+</tr>
+<tr class="even">
+<td><strong>4. Load &amp; open lid</strong></td>
+<td>Place tissue in Eppendorf tube; leave <strong>lid open</strong></td>
+</tr>
+<tr class="odd">
+<td><strong>5. Dry on silica gel</strong></td>
+<td>Stand open tubes upright in sealed jar with silica desiccant (<strong>4–10 days</strong>)</td>
+</tr>
+<tr class="even">
+<td><strong>6. Final mass &amp; store</strong></td>
+<td>Close lids, record dry weight (~1–2 g target), ready for <strong>Module 6</strong></td>
+</tr>
+</tbody>
+</table>
 <div class="callout callout-tip callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
-<p><strong>📽️ Open Slides</strong></p>
+<p><strong>Tip</strong></p>
 </div>
 <div class="callout-content">
-<p><a href="module5-slides.html">Open Module 5 Slides</a></p>
+<p>For peeling demonstrations on stubborn mycelia, consult Figs. 1–3 and Videos 1–2 in the Myco-Ed Protocols Booklet <span class="citation" data-cites="mycoed2025">(<a href="#/references" role="doc-biblioref" onclick="">Honan et al. 2025</a>)</span>.</p>
 </div>
 </div>
 </div>
 </section>
-<section id="module-5.1-tissue-preparation-for-genome-sequencing" class="slide level2">
-<h2>Module 5.1 – Tissue Preparation for Genome Sequencing</h2>
-<h3 id="instructor-laboratory-preparation-instructions">Instructor Laboratory Preparation Instructions</h3>
-<h4 id="materials-and-equipment">Materials and Equipment</h4>
-<ul class="task-list">
-<li><label><input type="checkbox">Autoclave</label></li>
-<li><label><input type="checkbox">Laminar Flow Hood (if available)</label></li>
-<li><label><input type="checkbox">Cellophane</label></li>
-<li><label><input type="checkbox">100x15mm Petri Dishes</label></li>
-<li><label><input type="checkbox">60x15mm Petri Dishes</label></li>
-<li><label><input type="checkbox">Agar, Bacteriological</label></li>
-<li><label><input type="checkbox">Potato Dextrose Agar (PDA) media</label></li>
-<li><label><input type="checkbox">Alcohol for sterilization</label></li>
-<li><label><input type="checkbox">Forceps</label></li>
-<li><label><input type="checkbox">Scalpel</label></li>
-</ul>
-<p><strong>Sterility:</strong> First, clean your work area with bleach, and/or ethanol. Work carefully to maintain prevent contamination of your samples. Always sterilize your implements (forceps and scalpel) by dipping them in alcohol and allow time to air dry.</p>
-<p><strong>Potato Dextrose Agar (PDA) Plates</strong> Fungi cultured from leaves on water agar are transferred to nutrient Potato Dextrose Agar (PDA) plates. We use one 60x15 mm Petri dish for each fungal isolate.</p>
-<p><strong>Potato Dextrose Agar Recipe</strong> Suspend 39 grams Agar, Bacteriological in 1000 ml (1 L) distilled water. Heat to boiling to dissolve the medium completely (in most cases, this step can be skipped as autoclaving will dissolve media). Sterilize by autoclaving at 15 lbs pressure (121°C) for 15 minutes.</p>
-<p>When the media is cool enough to handle with autoclave gloves, pour 60x15mm plates in a sterile environment. Do not let it cool too long as the media will solidify. Each 60x15mm plate holds approximately 8 ml media. If plates will be used immediately smaller amounts of media can be poured into plates. If plates will be stored, use larger amounts. Store plates in the original Petri dish sleeve in the refrigerator (~4 °C) until use.</p>
-<p><strong>Cellophane Plates</strong> Fungal tissue can be harvested from cellophane plates. Cut cellophane discs slightly smaller than the Petri dish so that they lay flat on the PDA media. Using the bottom of the Petri dish as a template, draw a circle on the cellophane and the cut out discs on the inside of the line.</p>
-<p>Place cellophane discs into an autoclavable container with water. Place each cellophane disc individually into the water and try to stagger them in the water. This staggering step ensures that you can more easily remove the discs from the water. Cover your container with foil and sterilize by autoclaving at 15 lbs pressure (121°C) for 15 minutes.</p>
-<p>Working in your sterile environment, place one cellophane disc onto cooled PDA agar in 60x15mm plates. Use sterile forceps to transfer each cellophane disc onto the PDA plate. If you can’t easily remove single discs, try the “slide” technique. Dip your forceps into the container with the discs until you touch a disc. Using the forceps as a probe (not pinched) slide the disc to the side of the container and up the side of the container. Often, you’ll pull out one disc. Sometimes more than one disc will slide up, but it’s usually easy to see the individual discs at this point. You can then use your forceps to pull out one disc. If you grasp one disc with your forceps, you can swirl it in the water in the container to dislodge any other discs that might be attached. Open the lid of the Petri dish and lay the cellophane onto the solid agar.</p>
-</section>
-<section id="module-5.2-tissue-preparation-for-genome-sequencing" class="slide level2 scrollable">
-<h2>Module 5.2 – Tissue Preparation for Genome Sequencing</h2>
-<h3 id="purpose">Purpose</h3>
-<p>This protocol guides you through the culturing and harvesting of fungal tissue for molecular applications.</p>
-<h3 id="introduction">Introduction</h3>
-<p>The long-term goal of this endophyte isolation project is to develop a robust dataset of fungal genomes. We are piloting this project in our course to determine if whole genome extractions are possible using home laboratory techniques. If successful, the project will be expanded in several directions. Any data generated from this project will be made available on the Mycocosm Web Portal. These data can then be used by students and researchers to analyze fungal genomes. Beyond phylogenetic inferences and evolutionary reconstructions, a variety of research questions can be addressed using fungal genomic data. Genomic data can elucidate the functions of these fungi and contribute to an understanding of their biology. In addition, if this pilot project is successful, future studies will incorporate stress factors, such as salts, metals, or temperatures, to understand the morphological, physiological and genetic responses of fungi to environmental stressors.</p>
-<p>This pilot project is being conducted in collaboration with mycologists and mycology students across North America. In addition to Oregon State University, students from the University of Colorado, both Denver and Boulder, Denver Botanic Gardens, Colorado State University, and Duke University, are collecting tissue and isolating fungal endophytes from plant hosts. Genomic data will be generated by the Joint Genome Institute. This is the first project of its kind and the most comprehensive project investigating endophytes on a large geographic and taxonomic scale.</p>
-<p>To prepare your fungal tissue for full genome sequencing, you will transfer some mycelia to a Petri dish with cellophane.</p>
-<p>Once fungal endophytes have been cultured from host plants, these fungal cultures will be identified using ITS (the fungal barcode region) sequencing. The ITS sequence will provide some level of taxonomic placement of your isolate, perhaps even to species. This ITS identification step also allows the determination of which fungal cultures to submit for full genome sequencing.</p>
-<h3 id="sub-culturing-on-cellophane">Sub-Culturing on Cellophane</h3>
-<ol type="1">
-<li>Clean your workspace as described previously. Work under flames or in a laminar flow hood if available.</li>
-<li>Label your Cellophane lined Petri Dish appropriately.</li>
-<li>Sterilize implements (forceps and scalpel).</li>
-<li>Scrape mycelia from PDA plates that you have been growing. Be sure to avoid transferring any media as much as possible.
-<ol type="a">
-<li>Leaving the assay plate on the bench space, remove the parafilm of the inoculation plate and slightly crack open the lid using your non-dominant hand.</li>
-<li>Insert your forceps into the crack of the Petri dish and attempt to sample some mycelium.
-<ol type="i">
-<li>If you are unable to remove mycelia with your forceps, use your scalpel to remove mycelia with the least amount of agar possible.</li>
-</ol></li>
-</ol></li>
-<li>Transfer the mycelia to a Petri dish with cellophane.
-<ol type="a">
-<li>Carefully remove the chunk of agar. Replace the lid. Slide the sample plate away. Slide a cellophane plate towards you.</li>
-<li>Crack open the cellophane plate using your non-dominant hand, and carefully insert the forceps with the agar and mycelium.</li>
-<li>To deposit the agar onto the PDA agar, submerge the forceps into the agar on the plate. This should force the agar and mycelium from your forceps, onto the PDA agar.</li>
-<li>Pull your forceps straight out to leave the agar and mycelium on the plate.</li>
-<li>The mycelia will be sticky, so you might need to scrape it off using sterile implements. If you’re using forceps to transfer, use the sterilized scalpel to scrape mycelia off the forceps onto cellophane in the Petri dish.</li>
-</ol></li>
-<li>Seal Petri dish with parafilm.</li>
-<li>Allow fungi to fill the cellophane.</li>
-<li>Repeat this process with all fungal isolates that will be sent for genome sequencing.</li>
-</ol>
-<h3 id="harvesting-mycelia-for-genome-sequencing-instructions">Harvesting Mycelia for Genome Sequencing Instructions</h3>
-<p>Full genome sequencing requires large amounts of tissue to be successful. The tissue grown on the cellophane plates will be harvested, dried, and sent for genome sequencing.</p>
-<h3 id="student-lab-supplies">Student Lab Supplies</h3>
-<ul class="task-list">
-<li><label><input type="checkbox">1.5 ml Eppendorf tubes</label></li>
-<li><label><input type="checkbox">Sharpie</label></li>
-<li><label><input type="checkbox">Scalpel</label></li>
-<li><label><input type="checkbox">Forceps</label></li>
-<li><label><input type="checkbox">Silica</label></li>
-<li><label><input type="checkbox">Probe</label></li>
-</ul>
-<h3 id="overview">Overview</h3>
-<p>The goal of this supplement is to prepare fungal tissue for DNA extraction and sequencing. The cellophane overlay method was implemented to obtain pure tissue conducive to clean DNA extractions (Fig. 1).</p>
-<p>Figure 1 - Using aseptic techniques (step 1), prepare agar plates and arrange a sterile location for transfer. Add one disk of sterile cellophane to each plate (step 2) and inoculate with the fungal isolate, avoiding the transfer of residual agar, in the center of the disk (step 3). Allow the fungus to grow on top of the cellophane in a dark incubator at 26°C(step 4). Take the initial weight of the empty Eppendorf tube. After the cellophane disk is covered, peel the tissue to remove it and place it in the empty Eppendorf tube. Place the open tube in a jar with silica gel in the bottom. Cover the jar. Allow the tissue to dry for 4-7 days (step 5). Once the tissue is dry, close the tube and take the final weight. 1-2 grams of tissue should be recovered. Store the sample in a clean place. It is now ready for in-house DNA extraction or shipping. Figure created in BioRender. Knight, C. (2025) https://BioRender.com/s61a377</p>
-<h3 id="instructions">Instructions</h3>
-<ol type="1">
-<li>You will be harvesting fungal tissue from the cellophane PDA petri dishes.</li>
-<li>Use a laminar flow hood or set up flames to create a sterile environment. Clean your sterile area.</li>
-<li>Light your flame source. Dip your harvesting implement(s) (scalpel, forceps, and/or probe) into alcohol. Flame your implements and let it cool.</li>
-<li>Once cool, open your petri dish lid, and lay this facing upward on your workspace. Remove fungal tissue by scraping from cellophane. In some cases, the entire fungal tissue will easily peel from the cellophane. In some cases, the mycelia will be stuck to the cellophane. In this case, you will need to use some combination of instruments to remove the fungi from the cellophane (Figs 2 and 3, Videos 1 and 2).</li>
-<li>Place Eppendorf tubes into a jar filled with silica. The silica will allow you to stand up the tubes in the jar. Keep the lids of the Eppendorf tubes open to allow the tissue to dry.</li>
-<li>Seal silica-filled jar with the lid. Allow the tissue to dry for 5-10 days.</li>
-<li>Once the tissue is dry, remove the Eppendorf tubes from the silica jar and close the lids.</li>
-<li>Proceed to the Sample submission module.</li>
-</ol>
+<section id="references" class="slide level2 smaller scrollable">
+<h2>References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-branco2025" class="csl-entry" role="listitem">
+Branco, S., P. G. Avis, K. Barry, et al. 2025. <span>“<span>Myco-Ed</span>: Mycological Curriculum for Education and Discovery.”</span> <em>PLOS Pathogens</em> 21 (7): e1013303. <a href="https://doi.org/10.1371/journal.ppat.1013303">https://doi.org/10.1371/journal.ppat.1013303</a>.
+</div>
+<div id="ref-grigoriev2014" class="csl-entry" role="listitem">
+Grigoriev, I. V., R. Nikitin, S. Haridas, et al. 2014. <span>“<span>MycoCosm</span> Portal: Gearing up for 1000 Fungal Genomes.”</span> <em>Nucleic Acids Research</em> 42 (D1): D699–704. <a href="https://doi.org/10.1093/nar/gkt1183">https://doi.org/10.1093/nar/gkt1183</a>.
+</div>
+<div id="ref-mycoed2025" class="csl-entry" role="listitem">
+Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Booklet</em>. Protocols.io. <a href="https://doi.org/10.17504/protocols.io.rm7vzqd5xvx1/v1">https://doi.org/10.17504/protocols.io.rm7vzqd5xvx1/v1</a>.
+</div>
+<div id="ref-schoch2012" class="csl-entry" role="listitem">
+Schoch, C. L., K. A. Seifert, S. Huhndorf, et al. 2012. <span>“Nuclear Ribosomal Internal Transcribed Spacer (<span>ITS</span>) Region as a Universal <span>DNA</span> Barcode Marker for <span>Fungi</span>.”</span> <em>Proceedings of the National Academy of Sciences</em> 109 (16): 6241–46. <a href="https://doi.org/10.1073/pnas.1117018109">https://doi.org/10.1073/pnas.1117018109</a>.
+</div>
+</div>
 </section>
 <section id="continue-in-workbook" class="slide level2 center">
 <h2>Continue in Workbook</h2>
-<p><a href="module5.html" class="back-to-module">Back to Module 5 Workbook</a></p>
+<p>Review detailed aseptic handling steps and proceed to sample submission.</p>
+<p><a href="module5.html" class="back-to-module">Back to Module 5 Workbook</a> <a href="pdf/module5-slides.pdf" class="back-to-module pdf-btn">Download Slides PDF</a></p>
 
 </section></section>
     </div>
@@ -286,7 +339,7 @@ Carlos C. Goller
 'autoAnimateDuration': 1,
 'autoAnimateUnmatched': true,
 'jumpToSlide': true,
-'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"<i class=\"fas fa-gear\"></i>","content":"<ul class=\"slide-menu-items\">\n<li class=\"slide-tool-item active\" data-item=\"0\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\"><kbd>f</kbd> Fullscreen</a></li>\n<li class=\"slide-tool-item\" data-item=\"1\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\"><kbd>s</kbd> Speaker View</a></li>\n<li class=\"slide-tool-item\" data-item=\"2\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\"><kbd>o</kbd> Slide Overview</a></li>\n<li class=\"slide-tool-item\" data-item=\"3\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\"><kbd>e</kbd> PDF Export Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"4\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\"><kbd>r</kbd> Scroll View Mode</a></li>\n<li class=\"slide-tool-item\" data-item=\"5\"><a href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\"><kbd>?</kbd> Keyboard Help</a></li>\n</ul>"}],"openButton":true},
+'menu': {"side":"left","useTextContentForMissingTitles":true,"markers":false,"loadIcons":false,"custom":[{"title":"Tools","icon":"\u003ci class=\"fas fa-gear\">\u003c/i>","content":"\u003cul class=\"slide-menu-items\">\n\u003cli class=\"slide-tool-item active\" data-item=\"0\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.fullscreen(event)\">\u003ckbd>f\u003c/kbd> Fullscreen\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"1\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.speakerMode(event)\">\u003ckbd>s\u003c/kbd> Speaker View\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"2\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.overview(event)\">\u003ckbd>o\u003c/kbd> Slide Overview\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"3\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.togglePdfExport(event)\">\u003ckbd>e\u003c/kbd> PDF Export Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"4\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.toggleScrollView(event)\">\u003ckbd>r\u003c/kbd> Scroll View Mode\u003c/a>\u003c/li>\n\u003cli class=\"slide-tool-item\" data-item=\"5\">\u003ca href=\"#\" onclick=\"RevealMenuToolHandlers.keyboardHelp(event)\">\u003ckbd>?\u003c/kbd> Keyboard Help\u003c/a>\u003c/li>\n\u003c/ul>"}],"openButton":true,"openButtonLabel":"Slide menu"},
 'smaller': false,
  
         // Display controls in the bottom right corner
@@ -432,9 +485,9 @@ Carlos C. Goller
         // The "normal" size of the presentation, aspect ratio will be preserved
         // when the presentation is scaled to fit different resolutions. Can be
         // specified using percentage units.
-        width: 1050,
+        width: 1280,
 
-        height: 700,
+        height: 720,
 
         // Factor of the display size that should remain empty around the content
         margin: 0.1,
@@ -465,6 +518,124 @@ Carlos C. Goller
           RevealZoom
         ]
       });
+    </script>
+    <script>
+      (function () {
+        function cloneLogosIntoPdfPages() {
+          if (!window.location.search.includes('print-pdf')) return;
+          var origLogo = document.querySelector('img.slide-logo');
+          if (!origLogo) return;
+          var src = origLogo.getAttribute('src');
+          document.querySelectorAll('.reveal .pdf-page').forEach(function (pdfPage) {
+            if (pdfPage.querySelector('img.slide-logo')) return;
+            var clone = document.createElement('img');
+            clone.src = src;
+            clone.className = 'slide-logo pdf-page-logo';
+            clone.setAttribute('alt', "BSC 495: The Hidden World's Code logo");
+            pdfPage.appendChild(clone);
+          });
+        }
+
+        function enhanceSlidesAccessibility() {
+          // Ensure brand logo has meaningful alternative text
+          document.querySelectorAll('img.slide-logo').forEach(function (img) {
+            img.setAttribute('alt', "BSC 495: The Hidden World's Code logo");
+          });
+
+          // Fix RevealJS slide menu plugin accessible name and focusable scrollable panel
+          document.querySelectorAll('.slide-menu-button a').forEach(function (a) {
+            a.setAttribute('role', 'button');
+            if (!a.getAttribute('aria-label')) {
+              a.setAttribute('aria-label', 'Open slide menu');
+            }
+          });
+
+          document.querySelectorAll('.slide-menu-panel').forEach(function (panel) {
+            if (!panel.hasAttribute('tabindex')) {
+              panel.setAttribute('tabindex', '0');
+            }
+            if (!panel.getAttribute('aria-label')) {
+              panel.setAttribute('aria-label', 'Slide navigation menu');
+            }
+          });
+
+          // Ensure table headers declare column scope
+          document.querySelectorAll('.reveal table thead th').forEach(function (th) {
+            if (!th.hasAttribute('scope')) {
+              th.setAttribute('scope', 'col');
+            }
+          });
+
+          // Ensure external links open safely and announce new tab behavior
+          document.querySelectorAll('.reveal a[href^="http"]').forEach(function (link) {
+            try {
+              var url = new URL(link.href, window.location.href);
+              if (url.origin !== window.location.origin) {
+                link.setAttribute('target', '_blank');
+                link.setAttribute('rel', 'noopener noreferrer');
+                if (!link.querySelector('.sr-new-tab-note')) {
+                  var note = document.createElement('span');
+                  note.className = 'visually-hidden sr-new-tab-note';
+                  note.textContent = ' (opens in new tab)';
+                  link.appendChild(note);
+                }
+              }
+            } catch (_err) {
+              // Ignore malformed URLs
+            }
+          });
+
+          // Label RevealJS navigation controls and slide container if present
+          var revealEl = document.querySelector('.reveal');
+          if (revealEl && !revealEl.hasAttribute('aria-label')) {
+            revealEl.setAttribute('aria-label', document.title || 'Module presentation slides');
+          }
+
+          document.querySelectorAll('.reveal .slide-number a').forEach(function (a) {
+            if (!a.hasAttribute('aria-label')) {
+              a.setAttribute('aria-label', 'Slide number');
+            }
+          });
+
+          // Ensure print-pdf mode disables animations and clones logo onto each page
+          if (window.location.search.includes('print-pdf') && revealEl) {
+            revealEl.classList.add('pdf-export');
+            cloneLogosIntoPdfPages();
+          }
+
+          // Label each slide section clearly for assistive technologies
+          document.querySelectorAll('.reveal .slides section').forEach(function (sec, idx) {
+            if (!sec.hasAttribute('aria-label')) {
+              var heading = sec.querySelector('h1, h2, h3, h4');
+              var label = heading
+                ? heading.textContent.replace(/\s+/g, ' ').trim()
+                : 'Slide ' + (idx + 1);
+              if (label) {
+                sec.setAttribute('aria-label', label);
+              }
+            }
+          });
+        }
+
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', enhanceSlidesAccessibility);
+        } else {
+          enhanceSlidesAccessibility();
+        }
+
+        window.addEventListener('load', function () {
+          enhanceSlidesAccessibility();
+          if (window.Reveal && typeof window.Reveal.on === 'function') {
+            window.Reveal.on('ready', function () {
+              enhanceSlidesAccessibility();
+              setTimeout(cloneLogosIntoPdfPages, 150);
+            });
+            window.Reveal.on('pdf-ready', cloneLogosIntoPdfPages);
+            window.Reveal.on('slidechanged', enhanceSlidesAccessibility);
+          }
+          setTimeout(cloneLogosIntoPdfPages, 500);
+        });
+      })();
     </script>
     <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {
@@ -541,7 +712,8 @@ Carlos C. Goller
               return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
           }
           // Inspect non-navigation links and adorn them if external
-         var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+          window.quartoDecorateExternalLinks = function (root) {
+         var links = (root || window.document).querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
           for (var i=0; i<links.length; i++) {
             const link = links[i];
             if (!isInternal(link.href)) {
@@ -550,8 +722,69 @@ Carlos C. Goller
               if (link.dataset.originalHref !== undefined) {
                 link.href = link.dataset.originalHref;
               }
+              if (!link.classList.contains('no-external-icon')) {
+              }
             }
           }
+          };
+          window.quartoDecorateExternalLinks(window.document);
+        // Esc closes the popup (WCAG 1.4.13) and focus leaving both trigger and
+        // popup closes it (WCAG 2.4.11); tippy handles neither for interactive popups.
+        const hideOnEscAndFocusOut = {
+          name: 'hideOnEscAndFocusOut',
+          defaultValue: true,
+          fn(instance) {
+            const dismiss = () => {
+              // A show scheduled by the trigger delay would otherwise reopen it
+              instance.clearDelayTimeouts();
+              instance.hide();
+            };
+            const onKeyDown = (event) => {
+              if (event.key !== 'Escape') {
+                return;
+              }
+              // Keep Esc from also reaching page handlers (e.g. reveal.js overview),
+              // except an open reveal.js slide menu, which Esc should close too.
+              // The menu handles keys only when its keyboard option is on.
+              const menuHandlesEsc = window.Reveal?.getPlugin?.('menu')?.isOpen() &&
+                window.Reveal.getConfig().menu?.keyboard !== false;
+              if (!menuHandlesEsc) {
+                event.stopPropagation();
+              }
+              if (instance.popper.contains(window.document.activeElement)) {
+                // Disabled while refocusing so the focus trigger does not reopen it
+                instance.disable();
+                instance.reference.focus();
+                instance.enable();
+              }
+              dismiss();
+            };
+            const onFocusOut = (event) => {
+              const target = event.relatedTarget;
+              if (target && !instance.reference.contains(target) &&
+                  !instance.popper.contains(target)) {
+                dismiss();
+              }
+            };
+            // On the trigger too: a click trigger (code-annotations: select) has no
+            // blur handling. Attached for the instance's lifetime so leaving the
+            // trigger also cancels a show still pending on the trigger delay.
+            instance.reference.addEventListener('focusout', onFocusOut);
+            return {
+              onShow() {
+                window.document.addEventListener('keydown', onKeyDown, true);
+                instance.popper.addEventListener('focusout', onFocusOut);
+              },
+              onHide() {
+                window.document.removeEventListener('keydown', onKeyDown, true);
+                instance.popper.removeEventListener('focusout', onFocusOut);
+              },
+              onDestroy() {
+                instance.reference.removeEventListener('focusout', onFocusOut);
+              },
+            };
+          },
+        };
         function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
           const config = {
             allowHTML: true,
@@ -565,6 +798,7 @@ Carlos C. Goller
             interactiveBorder: 10,
             theme: 'light-border',
             placement: 'bottom-start',
+            plugins: [hideOnEscAndFocusOut],
           };
           if (contentFn) {
             config.content = contentFn;

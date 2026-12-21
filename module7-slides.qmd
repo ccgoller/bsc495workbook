@@ -5,6 +5,9 @@ author: "Carlos C. Goller"
 format:
   revealjs:
     theme: default
+    width: 1280
+    height: 720
+    slide-level: 2
     slide-number: true
     logo: BSC495logo-transparent.png
     footer: "BSC 495 | Module 7: Genomic Analyses | CC BY Carlos C. Goller"
@@ -12,14 +15,110 @@ format:
     transition: slide
     background-transition: fade
     incremental: false
-    scrollable: true
+    scrollable: false
     css: module-slides.css
+    include-after-body: slides-a11y.html
+    title-slide-attributes:
+      data-background-color: "#4156A1"
+bibliography: references.bib
 ---
 
-{{< include module7.qmd >}}
+## Overview
 
----
+Module 7 transitions from wet-lab sequencing to comparative fungal genomics in **MycoCosm** [@grigoriev2014]:
+
+1. **Module 7.1** — Sexual reproduction & mating-type **idiomorphs** (*mat A* / *mat a*) in Ascomycota
+2. **Module 7.2** — Secondary metabolism & **Biosynthetic Gene Clusters (BGCs)** (penicillin case study + Myco-Ed discovery)
+
+
+# Module 7.1 {background-color="#4156A1"}
+
+[Mating-Type Loci in Ascomycota]{.divider-subtitle}
+
+
+## Fungal Sexual Biology & Hypothesis
+
+- Some fungi possess **hundreds to thousands** of mating types [@casselton1998], while *Neurospora* uses two: ***mat A*** and ***mat a*** [@metzenberg1990]
+- Sexual cycles enable genome defense like **Repeat Induced Point mutations (RIP)** [@cambareri1991]
+- Mating-type genes act primarily as **transcription factors** [@glass1990; @staben1990; @ferreira1998]
+
+> **Hypothesis:** Mating type is determined by presence/absence of mutually exclusive **idiomorphs** at a conserved genomic locus.
+
+
+## Finding *mat A* & *mat a* in MycoCosm
+
+| Step | *mat A* Search (`Neucr2`) | *mat a* Search (`Neute_mat_a1`) |
+|---|---|---|
+| **NCBI Bait** | *N. crassa* OR74A `matA-1` mRNA (FASTA) | *N. discreta* Mat a-1 protein (FASTA) |
+| **MycoCosm Tool** | `blastn` vs. filtered model transcripts | `blastp` vs. filtered gene models |
+| **Target Region** | `Supercontig_1:1853928-1868957` | Protein ID **`124723`** |
+| **Gene Models** | BroadModels (`NCU01961T0`–`NCU01957T0`) | MCL cluster **`#771`** |
+
+Use **MCL clusters** [@enright2002] and **synteny view** to confirm flanking genes remain conserved while idiomorphs swap cleanly.
+
+
+# Module 7.2 {background-color="#4156A1"}
+
+[Fungal Natural Products & BGCs]{.divider-subtitle}
+
+
+## From Fleming to Biosynthetic Gene Clusters
+
+- **Alexander Fleming (1929)** observed *Penicillium* killing bacteria [@fleming1929] — Fleming's strain is now classified as ***P. rubens*** [@houbraken2011]
+- Fungal **secondary metabolites** include antibiotics, anticancer agents [@kumar2019], and statins [@seenivasan2008]
+- **BGCs** cluster a core **backbone enzyme** (e.g., **NRPS** with A–PCP–C domains [@strieker2010]) with **decorating enzymes** [@keller2019]
+
+::: {.callout-note}
+In *P. chrysogenum* / *P. rubens*, the penicillin BGC contains **`pcbAB`**, **`pcbC`**, and **`penDE`** [@diez1990].
+:::
+
+
+## Exploring Penicillin BGC Distribution
+
+1. Retrieve **`pcbC–pcbAB` intergenic + partial cds** from NCBI; run `blastn` vs. [`Pench1` assembly](https://mycocosm.jgi.doe.gov/Pench1)
+2. Zoom out (`-10x`) at `scaffold_1:6815459-6827128` → copy NRPS backbone **`22458`**
+3. Run `blastp` [@altschul1990] across **70+ genomes** in [`Penicillium` PhyloGroup](https://mycocosm.jgi.doe.gov/Penicillium)
+4. Compute **BLAST Score Ratio (BSR)** [@rasko2005]: `hit score ÷ self score`
+5. Map top **7 hits** on the **TREE** tab:
+   - Green = `1.0`, Orange = `≥ 0.7`, Red = `< 0.7`, White = no support
+   - Found in **3 separate clades** → dispensable & non-phylogenetic *(possible **HGT**!)*
+
+
+## Discovering & Annotating Myco-Ed BGCs
+
+:::: {.columns}
+
+::: {.column width="50%"}
+**Secondary Metabolism Clusters**
+
+1. Select a Myco-Ed genome on MycoCosm
+2. Open **Annotations → Secondary Metabolism Clusters**
+3. Pick an **NRPS** / backbone gene and inspect nearby **decorating enzymes**
+4. Search a related PhyloGroup; keep hits with **BSR ≥ 0.9** [@rasko2005]
+:::
+
+::: {.column width="50%"}
+**Contribute Community Curation**
+
+1. Return to the target protein page
+2. Click **view/modify manual annotation**
+3. Select **add/edit → Description**
+4. Record your evidence & click **save item**
+5. Your credited annotation becomes searchable across MycoCosm!
+:::
+
+::::
+
+
+## References
+
+::: {#refs}
+:::
+
 
 ## Continue in Workbook {.center}
 
+Follow step-by-step portal instructions, gene IDs, and annotation guides in the workbook.
+
 [Back to Module 7 Workbook](module7.html){.back-to-module}
+[Download Slides PDF](pdf/module7-slides.pdf){.back-to-module .pdf-btn}

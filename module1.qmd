@@ -1,8 +1,10 @@
 # Module 1: Fungal Sampling {.unnumbered}
 
-::: {.callout-tip}
-### 📽️ Open Slides
-[Open Module 1 Slides](module1-slides.html)
+::: {.module-resource-bar role="region" aria-label="Module 1 slides and PDF downloads"}
+[Module 1 Resources:]{.module-resource-label}
+[Open Slides (HTML)](module1-slides.html){.resource-pill .resource-pill-primary}
+[Slides PDF](pdf/module1-slides.pdf){.resource-pill}
+[Module PDF](pdf/module1.pdf){.resource-pill .resource-pill-green}
 :::
 
 ## Module 1.1 – Lab Prep Overview
@@ -24,7 +26,7 @@
 - [ ] Sterile water
 - [ ] Streptomycin (50 mg/ml stock solution)
 - [ ] Laminar flow hood or clean bench (if available)
-- [ ] Autoclave or pressure cooker
+- [ ] [Autoclave](glossary.qmd#gloss-autoclave) or pressure cooker
 - [ ] Refrigerator for storing plates
 
 **Lab Prep and Sterility**
@@ -42,7 +44,7 @@ Student scholars isolate fungal [endophytes](glossary.qmd#gloss-endophyte) from 
 **Water Agar Recipe:**
 Suspend 39 grams bacteriological agar in 1000 mL (1 L) distilled water. Heat to boiling to dissolve the medium completely (in most cases, this step can be skipped as autoclaving will dissolve media). Sterilize by autoclaving at 15 lbs pressure at 121 °C for 15 minutes.
 
-When the media is cool enough to handle with autoclave gloves, pour 100x15mm plates in a sterile environment. Do not let it cool too long as the media will solidify. Each 100x15mm plate holds approximately 20 ml media. If plates will be used immediately smaller amounts of media can be poured into plates. If plates will be stored, use larger amounts. Store plates (agar side up)in the original dish sleeve in a refrigerator (~4 °C) until use.
+When the media is cool enough to handle with autoclave gloves, pour 100x15mm plates in a sterile environment. Do not let it cool too long as the media will solidify. Each 100x15mm plate holds approximately 20 ml media. If plates will be used immediately smaller amounts of media can be poured into plates. If plates will be stored, use larger amounts. Store plates (agar side up) in the original dish sleeve in a refrigerator (~4 °C) until use.
 
 **Disposal:**
 Place all Petri dishes in an autoclavable bag and sterilize at 15 lbs. pressure at 121 °C for 15 minutes. Follow institutional protocol for post-sterilization disposal. Be sure that the disposal of any heavy metals or other chemicals is properly handled.
@@ -77,7 +79,7 @@ You can also find latitude/longitude coordinates on Google Maps.
 
 #### For Android phones 
 1. Tap on the location. 
-2. Copy the latitutde/longitude coordinates.
+2. Copy the latitude/longitude coordinates.
 3. Paste the information. The text is automatically in decimal degree format.
 
 #### For iPhones
@@ -88,7 +90,7 @@ You can also find latitude/longitude coordinates on Google Maps.
 
 ### Elevation
 Record the elevation of the plant in meters.
-On a computer, go to iNaturalist observation and again, click on details at the bottom.
+
 1. On a computer, go to iNaturalist observation and again, click on details at the bottom.
 2. At the bottom of the details window, click macrostrat.
 3. The next window will display elevation in meters in the upper right. Record this elevation.
@@ -106,15 +108,15 @@ Record the portion of the canopy where the leaf was collected:
 ## Module 1.3 – Using iNaturalist
 
 ### Using iNaturalist
-We will be sampling plant tissue and isolating endophytic fungi for an experiment in fungal genomics. Part of this research will include the collection of important meta-data which includes latitude and longitude information, sampled material/host, and taxonomic information. To facilitate this we are using iNaturalist.
+We will be sampling plant tissue and isolating endophytic fungi for an experiment in fungal genomics. Part of this research will include the collection of important metadata which includes latitude and longitude information, sampled material/host, and taxonomic information. To facilitate this we are using iNaturalist.
 
 #### Homework Assignment 1: Get Set Up to Use iNaturalist
 
 - Go to [iNaturalist](https://www.inaturalist.org/) and make an account if you don't already have one.
 - Download the iNaturalist App to your phone.
 - Give your iNaturalist user ID to your course instructor or TA. They will need this to add you to the course project. Be sure to ask your instructor for the name of the course project.
-- Join your course project. Within your iNaturalist account, go to: Community>Projects Assuming you're invited you should see the name of your course project. Join the project. If you don't see it, send your iNaturalist user ID to your Instructor or TA to receive an invitation.
-- Add your name to iNaturalist or coontact your instructor with the information you will want to use and share.
+- Join your course project. Within your iNaturalist account, go to: Community>Projects. Assuming you're invited you should see the name of your course project. Join the project. If you don't see it, send your iNaturalist user ID to your Instructor or TA to receive an invitation.
+- Add your name to iNaturalist or contact your instructor with the information you will want to use and share.
   - For your name to display properly you need it spelled out in your profile.
   - Log into iNaturalist.
   - Go to your profile icon in the top right.
@@ -134,14 +136,14 @@ iNaturalist makes documenting samples easy through observations. We will use thi
 - [ ] [iNaturalist Videos](https://inaturalist.freshdesk.com/en/support/solutions/folders/151000547795)
 - [ ] [NAMA/FunDiS How To Collect Research Specimens](https://youtu.be/EgZw37NjxkA)
 
-{{< video https://youtu.be/EgZw37NjxkA >}}
+{{< video https://youtu.be/EgZw37NjxkA title="NAMA and FunDiS video guide: How to Collect Research Specimens" >}}
 
 - [ ] [FunDiS Photography](https://fundis.org/get-started/photograph)
 
 Our protocol will be specific to our project, but we will borrow from any/all of the video guides shown above.
 
 ### Making observations for your mycology course (Myco-Ed)
-To make the best use of iNaturalist as a tool for this course, and the broader MycoEd Project, you need to make quality observations of plant hosts, and the fungal endophyte cultures that come from these plants.
+To make the best use of iNaturalist as a tool for this course, and the broader Myco-Ed Project [@branco2025], you need to make quality observations of plant hosts, and the fungal endophyte cultures that come from these plants.
 
 #### Observations of Plant Hosts
 
@@ -169,7 +171,7 @@ You must join the course project before this step. Refer to the third bullet poi
    c. Add the field label ID number assigned to this host in the blank field under MycoEd ID.
    d. Click "Add".
 
-Under Project you should see the name for your course project. If not, click on the open field and the course project's name should appear in the drop-down menu. Select the
+Under Project you should see the name for your course project. If not, click on the open field and the course project's name should appear in the drop-down menu. Select the course project from the drop-down menu.
 
 #### Observations of Fungal Cultures
 Protocols for making observations of fungal cultures that follow the same steps as above with some added metadata that will go in as "Observation Fields".
@@ -203,22 +205,22 @@ Protocols for making observations of fungal cultures that follow the same steps 
 This lab session will introduce you to sterile/aseptic technique, culturing, isolating, and documenting fungal growth.
 
 ### Introduction
-Every species of plant surveyed to date hosts a multitude of fungal **endophytes**. These symbiotic fungi exist in all plant tissues, including leaves, bark, roots, and reproductive structures such as flowers and seeds. Observation of leaves can provide information on potential plant disesase, including fungal infections. This is illustrated in @fig-leafpathologies, which depicts a variety of leaf pathologies. Fungal endophytes can be cultured from healthy plant tissue, and these fungi can be important for plant health and fitness. These fungi can be mutualistic, commensal, or parasitic. They can also be latent pathogens that cause disease under certain conditions.
+Every species of plant surveyed to date hosts a multitude of fungal **[endophytes](glossary.qmd#gloss-endophyte)** [@rodriguez2009; @arnold2007]. These symbiotic fungi exist in all plant tissues, including leaves, bark, roots, and reproductive structures such as flowers and seeds. Observation of leaves can provide information on potential plant disease, including fungal infections. This is illustrated in @fig-leafpathologies, which depicts a variety of leaf pathologies. Fungal endophytes can be cultured from healthy plant tissue, and these fungi can be important for plant health and fitness. These fungi can be mutualistic, commensal, or parasitic. They can also be latent pathogens that cause disease under certain conditions [@rodriguez2009].
 
-All lineages of fungi contain endophytic species, however the majority of fungal endophytes described to date are Ascomycetes. Research has shown that fungal endophytes impact both plant species fitness and plant community fitness. Fungal endophytes can confer abiotic and biotic stress tolerance, influence biomass and water consumption, and alter resource allocation. The fungi live either between the plant cells, between the cell wall and the cell membrane, or sometimes even within the cell membrane. This project is part of the MycoEd Fungal Genomics Education Project. **The goal of this long-term research project is to produce fungal reference genomes to better understand their biology.**
+All lineages of fungi contain endophytic species; however, the majority of foliar fungal endophytes described to date are [Ascomycota](glossary.qmd#gloss-ascomycota) (Ascomycetes) [@arnold2007]. Research has shown that fungal endophytes impact both plant species fitness and plant community fitness. Fungal endophytes can confer abiotic and biotic stress tolerance, influence biomass and water consumption, and alter resource allocation [@rodriguez2009]. The fungi live either between the plant cells, between the cell wall and the cell membrane, or sometimes even within the cell membrane. This project is part of the [Myco-Ed](glossary.qmd#gloss-mycoed) Fungal Genomics Education Project [@branco2025]. **The goal of this long-term research project is to produce fungal reference genomes to better understand their biology.**
 
-![Fungal Sampling. Leaves have different shapes and sizes. Leaf pathologies and diseases can be identified by inspection of leaves. Figure created with BioRender.com.](images/LeafPathologies.png){#fig-leafpathologies fig-alt="Illustration of several plant leaves of different shapes and sizes, showing common leaf pathologies such as spots and lesions." fig-align="center" lightbox="true"}
+![Fungal Sampling. Leaves have different shapes and sizes. Leaf pathologies and diseases can be identified by inspection of leaves. Figure created with BioRender.com.](images/LeafPathologies.png){#fig-leafpathologies fig-alt="Diagram comparing healthy and diseased plant leaves of varied shapes and sizes, illustrating common pathologies including spots, blotches, lesions, yellowing, and rust-like pustules." fig-align="center" lightbox="true"}
 
 
 ### Learning Goals
-1. **Document** fungal isolation using iNaturalist
-2. **Practice** sterile technique
+1. **Document** fungal isolation using [iNaturalist](glossary.qmd#gloss-inaturalist)
+2. **Practice** [aseptic technique](glossary.qmd#gloss-aseptic)
 3. **Culture** and **isolate** fungi
 4. **Investigate** fungal endophytes
 5. **Characterize** morphology of fungal cultures
 
 ### Materials
-- [ ] 3 large water agar Petri plates (150 x 10 mm)per student - these are for initial isolation
+- [ ] 3 large water agar Petri plates (150 x 10 mm) per student - these are for initial isolation
 - [ ] Sharpie or marker for labeling plates
 - [ ] Parafilm
 - [ ] Paper towels
@@ -243,7 +245,7 @@ Once you have decided what endophyte communities you would like to explore, obta
 
 **Metadata**
 
-Upload an image of the plants you have chosen to your course's iNaturalist Project page. Follow the instructions in Module 1.1 - Metadata Directions to be sure you have documented all necessary metadata.
+Upload an image of the plants you have chosen to your course's iNaturalist Project page. Follow the instructions in Module 1.2 - Metadata Directions to be sure you have documented all necessary metadata.
 
 **Sampling Endophytes**
 
@@ -264,13 +266,13 @@ Upload an image of the plants you have chosen to your course's iNaturalist Proje
    b. Go to the projects section on iNaturalist.
       i. Select "Your iNaturalist Project."
    c. Save the observation on iNaturalist.
-      i. Follow instructions in Module 1.2 Using iNaturalist
+      i. Follow instructions in Module 1.3 – Using iNaturalist
 3. As indicated in @fig-leafsampling, place the label in a paper bag. Record your information on the label including the unique ID number, date, location, and any other relevant information. This will be important for tracking your samples and linking them to your iNaturalist observation.
 4. Sample up to three leaves using your cutting instrument.
 5. Put the leaf samples into the bag.
 
 
-![Fungal Sampling. Collect one sample/leaf per bag and complete the required information on each label. Figure created with BioRender.com.](images/LeafSampling.png){#fig-leafsampling fig-alt="Fungal Sampling. Collect one sample/leaf per bag and complete the required information on each label." fig-align="center" lightbox="Leaf sampling"}
+![Fungal Sampling. Collect one sample/leaf per bag and complete the required information on each label. Figure created with BioRender.com.](images/LeafSampling.png){#fig-leafsampling fig-alt="Step-by-step illustration showing a collector placing one sampled leaf per labeled paper bag, with required metadata fields including sample ID, date, location, and host information." fig-align="center" lightbox="Leaf sampling"}
 
 
 #### Culturing Fungi From Leaves
@@ -280,7 +282,7 @@ Gather all supplies including sterilized water, 70% ethanol, and 10% bleach solu
 
 Label the @fig-Wateragar plate with your name and divide into six sections. Label each section with the unique ID number for the leaf sample you will be plating in that section. For example, if you are plating leaf 1a in the first section, label that section "1a". If you are plating leaf 2b in the second section, label that section "2b", and so on.
 
-![Water Agar Plates. Take a large water agar plate and divide it into six sections using a ruler and marker. Label each section with the unique ID number for the leaf sample you will be plating in that section. Figure created with BioRender.com.](images/WaterAgar.png){#fig-Wateragar fig-alt="Water agar plate division into sections and labeling." fig-align="center" lightbox="true"}
+![Water Agar Plates. Take a large water agar plate and divide it into six sections using a ruler and marker. Label each section with the unique ID number for the leaf sample you will be plating in that section. Figure created with BioRender.com.](images/WaterAgar.png){#fig-Wateragar fig-alt="Illustration of a large circular water agar Petri dish divided with marker lines into six equal pie-wedge sections labeled 1a through 1f for organizing individual leaf cuttings." fig-align="center" lightbox="true"}
 
 
 1. Sanitize/sterilize all work surfaces. Wipe surfaces with ethanol. Choose a working location with the least amount of airflow to prevent contamination. 
@@ -298,4 +300,4 @@ Label the @fig-Wateragar plate with your name and divide into six sections. Labe
 In the summer of 2026 we incubated at 28 °C, but room temperature is fine. You should see fungal growth within 3-7 days. If you do not see growth after 7 days, you can try re-plating the leaf tissue on a fresh water agar plate. If you have access to a laminar flow hood or clean bench, you can also try plating on PDA media which may facilitate fungal growth.
 :::
 
-![Place Leaf Samples on Water Agar Plates. Take a large water agar plate and divide it into six sections using a ruler and marker. Place leaf samples in each section after surface sterilizing and rinsing in ethanol. Figure created with BioRender.com.](images/LeafSamplesWaterAgar.png){#fig-SamplesWaterAgar fig-alt="Place leaf samples on water agar plates." fig-align="center" lightbox="true"}
+![Place Leaf Samples on Water Agar Plates. Take a large water agar plate and divide it into six sections using a ruler and marker. Place leaf samples in each section after surface sterilizing and rinsing in ethanol. Figure created with BioRender.com.](images/LeafSamplesWaterAgar.png){#fig-SamplesWaterAgar fig-alt="Illustration showing surface-sterilized leaf discs transferred with forceps into the six labeled wedge sections of a water agar Petri dish before sealing with Parafilm." fig-align="center" lightbox="true"}

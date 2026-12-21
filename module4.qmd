@@ -1,8 +1,10 @@
 # Module 4: DNA Sequencing {.unnumbered}
 
-::: {.callout-tip}
-### 📽️ Open Slides
-[Open Module 4 Slides](module4-slides.html)
+::: {.module-resource-bar role="region" aria-label="Module 4 slides and PDF downloads"}
+[Module 4 Resources:]{.module-resource-label}
+[Open Slides (HTML)](module4-slides.html){.resource-pill .resource-pill-primary}
+[Slides PDF](pdf/module4-slides.pdf){.resource-pill}
+[Module PDF](pdf/module4.pdf){.resource-pill .resource-pill-green}
 :::
 
 ## Module 4.1 – Lab Prep Overview
@@ -17,7 +19,7 @@ This list may vary depending on your preferred extraction, amplification, and se
 - [ ] Thermal cycler
 - [ ] Vortex
 - [ ] Centrifuge for [PCR](glossary.qmd#gloss-pcr) and microfuge tubes
-- [ ] Heat block/thermomixer for 1.5-2.0 ml microfuge tubes
+- [ ] Heat block/thermomixer for 1.5–2.0 mL microfuge tubes
 - [ ] 1.5 mL microcentrifuge tubes (Eppendorf DNA LoBind)
 - [ ] 0.2 mL PCR tubes
 - [ ] Microfuge and PCR tube racks
@@ -26,41 +28,41 @@ This list may vary depending on your preferred extraction, amplification, and se
 - [ ] MetaPolyzyme, DNA free (Millipore Sigma, MAC4LDF-5X1VL)
 - [ ] Q5® High-Fidelity 2X Master Mix (New England BioLabs, M0492)
 - [ ] TE Buffer
-- [ ] [CTAB](glossary.qmd#gloss-ctab) solution (100 ml, Promega, MC1411)
+- [ ] [CTAB](glossary.qmd#gloss-ctab) solution (100 mL, Promega, MC1411)
 - [ ] Parafilm
-- [ ] 70% ETOH
-- [ ] 1-10, 20-200, and 100-1000 µL micropipettors
-- [ ] 1-10, 20-200, and 100-1000 µL micropipette tips (preferably filtered)
+- [ ] 70% EtOH
+- [ ] 1–10, 20–200, and 100–1000 µL micropipettors
+- [ ] 1–10, 20–200, and 100–1000 µL micropipette tips (preferably filtered)
 - [ ] Kimwipes and/or paper towels
-- [ ] PCR [primers](glossary.qmd#gloss-primer) (ITS1f, ITS4, 5.8SR, fITS7) ordered from Integrated DNA Technologies (IDT) or similar supplier, normalized to 100 µM in TE buffer. The following primers are commonly used for fungal DNA barcoding:
-   + ITS1f: 5’-CTTGGTCATTTAGAGGAAGTAA-3’
-   + ITS4: 5’-TCCTCCGCTTATTGATATGC-3’
-- [ ] Q5® Hot Start High-Fidelity 2X Master Mix - 100 reactions(New England BioLabs, M0494S)
+- [ ] PCR [primers](glossary.qmd#gloss-primer) (ITS1f [@gardes1993], ITS4 [@white1990], 5.8SR [@vilgalys1990], fITS7 [@ihrmark2012]) ordered from Integrated DNA Technologies (IDT) or similar supplier, normalized to 100 µM in TE buffer. The following primers are commonly used for fungal DNA barcoding [@schoch2012]:
+   + ITS1f: 5’-CTTGGTCATTTAGAGGAAGTAA-3’ [@gardes1993]
+   + ITS4: 5’-TCCTCCGCTTATTGATATGC-3’ [@white1990]
+- [ ] Q5® Hot Start High-Fidelity 2X Master Mix - 100 reactions (New England BioLabs, M0494S)
 - [ ] PCR water (New England BioLabs, B1500S)
 - [ ] Exo-CIP Rapid PCR Cleanup Kit - 100 reactions (New England BioLabs, E1050S)
 - [ ] E-Gel system with 1.2% agarose gels (ThermoFisher, G4010010) or similar [gel electrophoresis](glossary.qmd#gloss-gel) system
 - [ ] E-Gel™ 1kb Plus DNA Ladder (ThermoFisher, 10488018) or similar DNA ladder
 - [ ] E-Gel™ Loading Dye (ThermoFisher, 10488100)
-- [ ] DNA quantification system (for example, Qubit Fluorometer with dsDNA HS Assay Kit, ThermoFisher, Q32851)
-- [ ] Access to Sanger sequencing services (for example, Genewiz, Eurofins, Eton, or similar provider).
+- [ ] DNA quantification system (for example, [Qubit Fluorometer](glossary.qmd#gloss-qubit) with dsDNA HS Assay Kit, ThermoFisher, Q32851)
+- [ ] Access to [Sanger sequencing](glossary.qmd#gloss-sanger) services (for example, Genewiz, Eurofins, Eton, or similar provider)
 - [ ] Rapid Barcoding Kit v14 (Oxford Nanopore Technologies), SQK-RBK114.24 or similar kit for long-read sequencing (optional)
 - [ ] MinION sequencing device
 - [ ] MinION flow cells (R10.4.1 or similar, Oxford Nanopore Technologies, FLO-MIN114)
-- [ ] Ultrapure BSA 50 mg/ml (ThermoFisher, AM2616) for long-read sequencing
+- [ ] Ultrapure BSA 50 mg/mL (ThermoFisher, AM2616) for long-read sequencing
 - [ ] 1.5 mL microcentrifuge tubes (Eppendorf DNA LoBind) for long-read sequencing
-- [ ] Magnetic rack for 1.5ml microcentrifuge tubes (for example, ThermoFisher DynaMag-2, 12321D) for long-read sequencing
+- [ ] Magnetic rack for 1.5 mL microcentrifuge tubes (for example, ThermoFisher DynaMag-2, 12321D) for long-read sequencing
 - [ ] Nuclease-free water and 100% ethanol to prepare 80% ethanol for long-read sequencing
 
 **Dilute and Prepare PCR Primers**
 
-- [ ] Verify the primers are correct and received at 100 µM. Label the tubes as "Primer Stocks." 
+- [ ] Verify the primers are correct and received at 100 µM. Label the tubes as "Primer Stocks."
 - [ ] Label the tube according to the primer being added.
-- [ ] Make 10 µM working stocks by diluting 20 µl of primer stock into 180 µl nuclease water. 
+- [ ] Make 10 µM working stocks by diluting 20 µL of primer stock into 180 µL nuclease-free water.
 
 **Prepare Metapolyzyme and DNA Extraction Reagents**
 
-- [ ] Dissolve Metapolyzyme vial in 100 µl of DNA-free PBS. Note that 10 µl of metapolyzyme is used per sample. You may need more than one vial.
-- [ ] Distribute spin columns, Lo-bind tubes, collection tubes, TE buffer, PBS, and elution buffer to each group (enough for the number of samples per group)
+- [ ] Dissolve Metapolyzyme vial in 100 µL of DNA-free PBS. Note that 10 µL of metapolyzyme is used per sample. You may need more than one vial.
+- [ ] Distribute spin columns, Lo-bind tubes, collection tubes, TE buffer, PBS, and elution buffer to each group (enough for the number of samples per group).
 - [ ] Prepare gel electrophoresis systems, loading dye, and DNA ladder as needed.
 - [ ] Prepare PCR cleanup or NEB Exo-CIP™ Rapid PCR Cleanup Kit.
 - [ ] Prepare materials for Sanger sequencing.
@@ -69,21 +71,22 @@ This list may vary depending on your preferred extraction, amplification, and se
 ## Module 4.2 – ITS Amplification for Sanger Sequencing
 
 ### Purpose
-The purpose of this module is to identify fungal isolates using the Internal Transcribed Spacer **(ITS)** rDNA region, also known as the fungal barcode. You will extract genomic DNA (gDNA) from your isolates, amplify the [ITS](glossary.qmd#gloss-its) rDNA using polymerase chain reaction (PCR), clean the PCR product, Sanger sequence the PCR product, and use the DNA sequence to obtain a name for your isolate.
+The purpose of this module is to identify fungal isolates using the Internal Transcribed Spacer **(ITS)** rDNA region, also known as the primary fungal DNA barcode [@schoch2012]. You will extract [genomic DNA (gDNA)](glossary.qmd#gloss-gdna) from your isolates, amplify the [ITS](glossary.qmd#gloss-its) rDNA using [polymerase chain reaction (PCR)](glossary.qmd#gloss-pcr), clean the PCR product, [Sanger sequence](glossary.qmd#gloss-sanger) the [amplicon](glossary.qmd#gloss-amplicon), and use the DNA sequence to obtain a taxonomic identification for your isolate.
 
 ### Learning Goals
 1. Practice extracting fungal DNA
 2. Successfully PCR amplify fungal ITS
-3. Learn to [BLAST](glossary.qmd#gloss-blast) ITS sequence to identify fungal isolates
+3. Learn to [BLAST](glossary.qmd#gloss-blast) ITS sequences to identify fungal isolates
 
 ### Part I: Amplification of the ITS rDNA Region using PCR
 
 #### Introduction
-We can use DNA sequencing of the fungal barcode region (ITS rDNA) to identify our isolates. To do this, you must:
-1. extract gDNA from a pure culture of your fungal isolate; 
-2. specifically amplify (make millions of copies!) a portion of the ITS rDNA region using polymerase chain reaction (PCR); 
-3. sequence the PCR product using Sanger sequencing (we will use a commercial service for this); and 
-4. submit your sequences for comparison against an online gene database (NCBI's GenBank).
+We can use DNA sequencing of the fungal barcode region (ITS rDNA) to identify our isolates [@schoch2012]. To do this, you must:
+
+1. extract gDNA from a [pure culture](glossary.qmd#gloss-pureculture) of your fungal isolate;
+2. specifically amplify (make millions of copies!) a portion of the ITS rDNA region using polymerase chain reaction (PCR) [@saiki1988];
+3. sequence the PCR product using Sanger sequencing [@sanger1977] (we will use a commercial service for this); and
+4. submit your sequences for comparison against an online gene database (NCBI's GenBank) using BLAST [@altschul1990].
 
 In this part of the module, you will extract DNA from your fungal isolates. There are many ways to isolate DNA from fungi. Here we will use a very simple approach: high heat to disrupt cells and release gDNA.
 
@@ -97,123 +100,130 @@ In this part of the module, you will extract DNA from your fungal isolates. Ther
 - [ ] Sterile loops
 - [ ] DNA quantification system (for example, Qubit Fluorometer with dsDNA HS Assay Kit, ThermoFisher, Q32851)
 - [ ] Nuclease-free water
-- [ ] NEB Exo-Cip™ Rapid PCR Cleanup Kit (New England BioLabs, E1050S)
+- [ ] NEB Exo-CIP™ Rapid PCR Cleanup Kit (New England BioLabs, E1050S)
 - [ ] Thermocycler capable of reaching 95 °C
 
 #### Procedures
 
-The polymerase chain reaction **(PCR)**, developed in the mid-1980s, amplifies a specific DNA region by creating millions or billions of copies by 'in vitro DNA replication'. It uses a thermostable form of bacterial DNA polymerase, the enzyme that copies DNA, isolated from *Thermus aquaticum*, a thermophilic bacterium isolated from a Yellowstone hot spring. This enzyme, 'Taq polymerase', is active at 72 °C and can withstand brief heating to 95 °C. Thus, the PCR reaction is an example of how environmental microbes have benefited biotechnology and revolutionized biology.
+The polymerase chain reaction **(PCR)**, developed in the mid-1980s [@saiki1988], amplifies a specific DNA region by creating millions or billions of copies by 'in vitro DNA replication'. It uses a thermostable form of bacterial DNA polymerase, the enzyme that copies DNA, isolated from *Thermus aquaticus*, a thermophilic bacterium isolated from a Yellowstone hot spring. This enzyme, *Taq* polymerase, is active at 72 °C and can withstand brief heating to 95 °C. Thus, the PCR reaction is an example of how environmental microbes have benefited biotechnology and revolutionized biology.
 
-The PCR reaction consists of mixing your template DNA with two primers: short sequences of DNA that are complementary to the ends of the region you want to amplify. The forward primer binds to one strand at the beginning of the region, and the reverse primer binds to the complementary strand at the end of the region. Primers are designed using computer databases of gene sequences, and synthesized chemically. In addition to the primers, Taq polymerase (or a synthetic polymerase enzyme), and your DNA, the PCR reaction also needs a buffer containing MgCl2 and dNTPs (the four bases of DNA). The reaction is run on a machine called a thermal cycler, which automatically heats the reaction first to 95 °C to melt the double-stranded DNA (break H-bonds between strands), then to about 53 °C to allow the primers to anneal to the template DNA, and finally to 72 °C to allow the polymerase to add dNTPs and extend the product. Typically, scientists run 25-35 cycles of this reaction, producing 225 - 235 copies of the target region.
+The PCR reaction consists of mixing your template DNA with two primers: short sequences of DNA that are complementary to the ends of the region you want to amplify. The forward primer binds to one strand at the beginning of the region, and the reverse primer binds to the complementary strand at the end of the region. Primers are designed using computer databases of gene sequences and synthesized chemically. In addition to the primers, *Taq* polymerase (or a high-fidelity engineered polymerase), and your DNA, the PCR reaction also needs a buffer containing MgCl~2~ and dNTPs (the four bases of DNA). The reaction is run on a machine called a thermal cycler, which automatically heats the reaction first to 95 °C (or 98 °C for Q5 polymerase) to melt the double-stranded DNA (break hydrogen bonds between strands), then to an annealing temperature (typically 53–60 °C depending on the primer pair and master mix) to allow the primers to anneal to the template DNA, and finally to 72 °C to allow the polymerase to add dNTPs and extend the product. Typically, scientists run 25–35 cycles of this reaction, theoretically producing $2^{25}$ to $2^{35}$ copies of the target region [@saiki1988].
 
-The rDNA region containing the variable regions ITS-1 and ITS-2. Our forward primer **(ITS-1F)** will target a portion of the SSU and our reverse primer **(ITS4)** will target a portion of the LSU. Thereby, amplifying both variable regions and the 5.8S subunit.
+The fungal rDNA region contains the variable regions ITS1 and ITS2 flanking the conserved 5.8S gene [@white1990; @schoch2012]. Our forward primer (**ITS1f**) targets a portion of the small subunit (SSU/18S) rRNA gene for fungal specificity [@gardes1993], and our reverse primer (**ITS4**) targets a portion of the large subunit (LSU/28S) rRNA gene [@white1990], thereby amplifying both variable spacer regions and the 5.8S subunit. When alternative primer sets are needed, **5.8SR** [@vilgalys1990] and **fITS7** [@ihrmark2012] can also be used for targeted fungal ITS amplification.
 
-1. Using a P1000 tip, gently scratch the fungal culture to collect a small amount of mycelium. 
-2. Transfer the collected mycelium to a PCR tube with 50.00 ul of water. Repeat this procedure for each of your isolates. Be sure to label your tubes with the name of the isolate and your name.
+1. Using a P1000 tip, gently scratch the fungal culture to collect a small amount of [mycelium](glossary.qmd#gloss-mycelium).
+2. Transfer the collected mycelium to a PCR tube with 50.00 µL of water. Repeat this procedure for each of your isolates. Be sure to label your tubes with the name of the isolate and your name.
 3. Vortex to mix and then centrifuge briefly to collect the sample at the bottom of the tube.
 4. Place the tube in a thermocycler at 95 °C for 10 minutes and then 4 °C for 5 minutes. This will lyse the cells and release the DNA into the solution.
 5. Centrifuge the tube at maximum speed for 1 minute to pellet the cell debris.
-6. Carefully transfer 5.00 µl of the supernatant (which contains the DNA) to a new labeled PCR tube. 
+6. Carefully transfer 5.00 µL of the supernatant (which contains the DNA) to a new labeled PCR tube.
 7. Create a mastermix with your group that includes the following components for each reaction (50.00 µL total volume):
 
 | Component | 50 µL Reaction | Final Concentration |
 |---|---|---|
 | Q5 Hot Start High-Fidelity 2X Master Mix | 25.00 µL | 1X |
-| ITS 1 Forward Primer | 2.50 µL | 10 µM |
-| ITS 4 Reverse Primer | 2.50 µL | 10 µM |
+| ITS1f Forward Primer | 2.50 µL | 0.5 µM (from 10 µM stock) |
+| ITS4 Reverse Primer | 2.50 µL | 0.5 µM (from 10 µM stock) |
 | Nuclease-Free Water | 15.00 µL | - |
 
-::: callout-tip
+: Single-reaction PCR mastermix recipe for fungal ITS amplification (add 5.00 µL template DNA to reach 50.00 µL total volume). {#tbl-pcr-single}
+
+::: {.callout-tip}
 ### Mastermix Preparation Tips
 - Always prepare a mastermix for multiple reactions to minimize pipetting errors and ensure consistency across samples.
-- Prepare a mastermix for 10 reactions, even if you have fewer samples (two isolates per group member = 2x4), to account for pipetting errors and to have extra volume for troubleshooting if needed.
+- Prepare a mastermix for 10 reactions, even if you have fewer samples (two isolates per group member = 2×4), to account for pipetting errors and to have extra volume for troubleshooting if needed.
 - Mix the mastermix thoroughly by pipetting up and down or vortexing gently, and then briefly centrifuge to collect the liquid at the bottom of the tube before aliquoting into PCR tubes.
 
 | Component | 50 µL Reaction | Volume for 10 Reactions |
 |---|---|---|
 | Q5 Hot Start High-Fidelity 2X Master Mix | 25.00 µL | 250.00 µL |
-| ITS 1 Forward Primer | 2.50 µL | 25.00 µL |
-| ITS 4 Reverse Primer | 2.50 µL | 25.00 µL |
+| ITS1f Forward Primer (10 µM stock) | 2.50 µL | 25.00 µL |
+| ITS4 Reverse Primer (10 µM stock) | 2.50 µL | 25.00 µL |
 | Nuclease-Free Water | 15.00 µL | 150.00 µL |
+
+: Scaled 10-reaction PCR mastermix volumes for fungal ITS amplification. {#tbl-pcr-mastermix}
 
 :::
 
-8. Aliquot 45.00 µL of your prepared mastermix into 0.2 mL snap-cap PCR tubes. 
+8. Aliquot 45.00 µL of your prepared mastermix into 0.2 mL snap-cap PCR tubes.
 9. Add 5.00 µL of your extracted DNA to the PCR tube containing the mastermix. Be sure to use a new pipette tip for each sample to avoid cross-contamination.
 10. Place the tubes in the thermocycler and run the following program:
 
 | Step | Temperature (°C) | Time |
 |---|---|---|
-| Initial Denaturation | 98°C | 30 seconds |
-| Denaturation (25-35 cycles) | 98°C | 10 seconds |
-| Annealing (25-35 cycles) | 60°C | 30 seconds |
-| Extension (25-35 cycles) | 72°C | 30 seconds |
-| Final Extension | 72°C | 2 minutes |
+| Initial Denaturation | 98 °C | 30 seconds |
+| Denaturation (25–35 cycles) | 98 °C | 10 seconds |
+| Annealing (25–35 cycles) | 60 °C | 30 seconds |
+| Extension (25–35 cycles) | 72 °C | 30 seconds |
+| Final Extension | 72 °C | 2 minutes |
+
+: Thermocycler program for ITS amplification using Q5 Hot Start High-Fidelity 2X Master Mix. {#tbl-pcr-program}
 
 11. After the PCR program is complete, follow the Exo-CIP protocol to prepare your DNA for Sanger sequencing. Then, store your PCR products at -20 °C.
-12. Transfer 5.00 µl of PCR product to a new PCR tube and add 1.00 µl of Exo-CIP A and 1.00 µl of Exo-CIP B, respectively. The final volume is 7.00 µl. Mix thoroughly and briefly centrifuge at 1000 x g. **Perform this step in a clean area to avoid contamination of your PCR product. Prepare duplicate reactions for a forward and reverse primer set.**
-13. Incubate the reaction tube for 4 minutes at 37°C followed by 1 minute at 80°C. This will degrade the remaining primers and nucleotides and inactivate the Exo-CIP enzymes.
-14. Submit 7.00 µl of treated PCR product for sequencing with [Eton Biosciences](https://www.etonbio.com/). Include 10 uM of the forward and reverse primers in separate tubes for sequencing. Be sure to label your tubes clearly with the name of your isolate and your name.
+12. Transfer 5.00 µL of PCR product to a new PCR tube and add 1.00 µL of Exo-CIP A and 1.00 µL of Exo-CIP B, respectively. The final volume is 7.00 µL. Mix thoroughly and briefly centrifuge at 1000 × g. **Perform this step in a clean area to avoid contamination of your PCR product. Prepare duplicate reactions for a forward and reverse primer set.**
+13. Incubate the reaction tube for 4 minutes at 37 °C followed by 1 minute at 80 °C. This will degrade the remaining primers and nucleotides and inactivate the Exo-CIP enzymes.
+14. Submit 7.00 µL of treated PCR product for Sanger sequencing [@sanger1977] with [Eton Biosciences](https://www.etonbio.com/). Include 10 µM of the forward and reverse primers in separate tubes for sequencing. Be sure to label your tubes clearly with the name of your isolate and your name.
 
-
-::: callout-important
-**Troubleshooting PCR**
+::: {.callout-important}
+### Troubleshooting PCR
 1. No amplification on any samples: check primers, polymerase, and other reagents.
-2. Positive control OK, but samples show no amplification: Try dilutions of samples to check for inhibitors. Try a control with a primer set for common organisms to check that you can PCR something. Check the DNA amount.
-3. Weak or multiple bands, smear: mispriming from the incorrect program. Check primer concentration: an imbalance of primers can lead to multiple bands.
+2. Positive control OK, but samples show no amplification: try dilutions of samples to check for inhibitors. Try a control with a primer set for common organisms to check that you can PCR something. Check the DNA amount.
+3. Weak or multiple bands, or smear: mispriming from an incorrect program. Check primer concentration: an imbalance of primers can lead to multiple bands.
 :::
 
 ### Part II: Gel Electrophoresis and PCR Cleanup
-Gel electrophoresis is a technique used to separate and analyze DNA based on fragment sizes and to verify the success of PCR. Gel electrophoresis separates DNA molecules based on size by applying an electrical current to either side of the gel. Since DNA is negatively charged, we load our DNA on the positive side of the gel to allow it to run toward the positive side of the gel when power is applied. The agarose gel allows the separation of DNA fragments based on size as the polysaccharide matrix acts as a sieve allowing small fragments to migrate faster and larger fragments slower.
+[Gel electrophoresis](glossary.qmd#gloss-gel) is a technique used to separate and analyze DNA based on fragment sizes and to verify the success of PCR. Gel electrophoresis separates DNA molecules based on size by applying an electrical current across the gel. Since DNA is negatively charged, we load our DNA on the **negative (cathode)** side of the gel so that it migrates toward the **positive (anode)** side of the gel when power is applied. The agarose gel separates DNA fragments by size because the polysaccharide matrix acts as a sieve, allowing small fragments to migrate faster and larger fragments slower.
 
-Today, we will use gel electrophoresis to verify the success of our PCR reaction. We are looking for PCR product bands between
+Today, we will use gel electrophoresis to verify the success of our PCR reaction. We are looking for PCR product bands between 500 and 700 bp, which is the expected size of the fungal [ITS](glossary.qmd#gloss-its) [amplicon](glossary.qmd#gloss-amplicon) [@schoch2012].
 
 #### Prepare the E-Gel and Gel Electrophoresis System
 
-#### Materials and Equipment
+##### Materials and Equipment
 - [ ] 1% E-Gel™ EX precast gels (or 1.2% E-Gel) to visualize PCR products
 - [ ] E-Gel™ 1kb Plus DNA Ladder (ThermoFisher, 10488018) or similar DNA ladder
 - [ ] E-Gel™ Loading Dye (ThermoFisher, 10488100) or similar loading dye
 - [ ] P20 micropipette with tips
 
-
 #### Gel Loading
-::: callout-tip
+::: {.callout-tip}
+### Video Demonstration
 Watch this [video demonstrating how to load a gel](https://youtu.be/6_TtIGAm45w).
 :::
-1. In clean PCR strip tubes, combine 5 μL of your PCR product with 15 μL of loading dye. Mix by pipetting up and down. Be sure to use a new pipette tip for each sample to avoid cross-contamination.
-2. Label your tubes and make a map of your samples in your gel.
-3. Load 20 μL of the DNA ladder into the first well of the gel. This will allow you to estimate the size of your PCR products.
-4. Load 20 μL of your PCR product into the remaining wells of the gel.
-4. Dip pipette tip into the  well very carefully, without piercing through the gel. Depress the pipette slowly. Too much pressure or speed will force the sample out of the well. Without releasing the plunger, draw out the pipette. If you release the plunger, you will draw your sample back into the pipette.
-5. Be sure to reserve one well per row for a standardized DNA ladder.
-6. Run for about 10 minutes. 
-7. Visualize and check the migration of your PCR product across the gel every few minutes to ensure it doesn't run off the other end of the gel. You should see a band between 500-700 bp, which is the expected size of the ITS region.
-8. Take an image of your gel using the UV backlight. Be sure to include the DNA ladder in the image for size reference.
 
-::: callout-caution
+1. In clean PCR strip tubes, combine 5 µL of your PCR product with 15 µL of loading dye. Mix by pipetting up and down. Be sure to use a new pipette tip for each sample to avoid cross-contamination.
+2. Label your tubes and make a map of your samples in your gel.
+3. Load 20 µL of the DNA ladder into the first well of the gel. This will allow you to estimate the size of your PCR products.
+4. Load 20 µL of your PCR product into the remaining wells of the gel.
+5. Dip the pipette tip into the well very carefully, without piercing through the gel. Depress the pipette slowly—too much pressure or speed will force the sample out of the well. Without releasing the plunger, draw out the pipette; if you release the plunger, you will draw your sample back into the pipette.
+6. Be sure to reserve one well per row for a standardized DNA ladder.
+7. Run for about 10 minutes.
+8. Visualize and check the migration of your PCR product across the gel every few minutes to ensure it doesn't run off the other end of the gel. You should see a band between 500 and 700 bp, which is the expected size of the ITS region [@schoch2012].
+9. Take an image of your gel using the UV backlight. Be sure to include the DNA ladder in the image for size reference.
+
+::: {.callout-caution}
+### Monitor Gel Migration
 Periodically check the migration of your PCR product across the gel to ensure it doesn't run off the other end of the gel.
 :::
 
-7. Visualize with UV backlight and take a photograph of your gel. You should see a band between 500-700 bp, which is the expected size of the ITS region.
-
-::: callout-important
+::: {.callout-important}
+### Interpreting Unexpected Bands
 If you do not see a band, or if you see multiple bands, you may need to troubleshoot your PCR reaction. See the troubleshooting section above. Nevertheless, document your results and move on to the next step. You can still submit your PCR product for sequencing, but be sure to note the results of your gel electrophoresis in your lab notebook.
 :::
 
 ## Module 4.3 – DNA Isolation for Nanopore Sequencing
-We will use the recommended protocol for the Rapid Barcoding Kit v14 (SQK-RBK114.24) from Oxford Nanopore Technologies (ONT) to prepare our DNA for long-read sequencing on the MinION device. This protocol is designed for high-quality, high-molecular-weight DNA, so we will use the Monarch® Spin gDNA Extraction Kit (New England BioLabs, T3010S) to extract DNA from our fungal isolates.  
+We will use the recommended protocol for the Rapid Barcoding Kit v14 (SQK-RBK114.24) from Oxford Nanopore Technologies (ONT) to prepare our DNA for long-read [Nanopore sequencing](glossary.qmd#gloss-nanopore) on the MinION device [@jain2016]. This protocol is designed for high-quality, high-molecular-weight DNA, so we will use the Monarch® Spin gDNA Extraction Kit (New England BioLabs, T3010S) to extract DNA from our fungal isolates.
 
 ### Part I: DNA Extraction for Nanopore Sequencing
 Follow the [manufacturer's instructions for fungal DNA extraction](https://nanoporetech.com/document/extraction-method/fungi-gdna-no-miss), and then proceed with the Rapid Barcoding Kit protocol for library preparation and sequencing on the MinION device.
 
-You will perform the DNA extraction for your team's selected isolate in quadruplicate to ensure you have enough DNA for sequencing and to account for any potential issues during the extraction process. 
+You will perform the DNA extraction for your team's selected isolate in quadruplicate to ensure you have enough DNA for sequencing and to account for any potential issues during the extraction process.
 
 You may have to use a swab to collect mycelium from your fungal culture and then transfer it to the extraction tube. Be sure to label your tubes clearly with the name of your isolate and your name.
 
-After extraction, you will quantify your DNA using a Qubit Fluorometer with the dsDNA HS Assay Kit to ensure you have sufficient DNA for library preparation. We will then decide whether to concentrate the DNA using a quick kit or to proceed directly to library preparation based on the DNA concentration and quality.
+After extraction, you will quantify your DNA using a [Qubit Fluorometer](glossary.qmd#gloss-qubit) with the dsDNA HS Assay Kit to ensure you have sufficient DNA for library preparation. We will then decide whether to concentrate the DNA using a quick kit or to proceed directly to library preparation based on the DNA concentration and quality.
 
-::: callout-important
+::: {.callout-important}
+### Attention to Detail
 This protocol has numerous steps and requires careful attention to detail. Follow each step carefully to ensure the best possible results. Work with your team to divide the tasks and support each other throughout the process. If you encounter any issues or have questions, don't hesitate to ask for help from your instructor or peers. Carefully check your work at each step to ensure that you are following the protocol correctly and to catch any potential errors early on.
 :::
 
@@ -222,82 +232,85 @@ After extracting DNA from your fungal isolates, it is crucial to quantify the DN
 
 #### Materials and Equipment
 - [ ] Qubit Fluorometer (ThermoFisher, Q33238) or similar DNA quantification device
-- [ ] Quibit tubes and standards for the dsDNA HS Assay Kit
+- [ ] Qubit tubes and standards for the dsDNA HS Assay Kit
 - [ ] Qubit dsDNA HS Assay Kit (ThermoFisher, Q32851) or similar high-sensitivity DNA quantification kit
-- [ ] Nuclease-free water  
+- [ ] Nuclease-free water
 - [ ] 1.5 mL microcentrifuge tubes (Eppendorf DNA LoBind) for dilutions
-- [ ] P10, P20, and P200 micropipette with tips for accurate pipetting of small volumes
+- [ ] P10, P20, and P200 micropipettes with tips for accurate pipetting of small volumes
 
 #### Procedures
 1. Prepare the Qubit working solution according to the manufacturer's instructions for the dsDNA HS Assay Kit. This typically involves diluting the Qubit reagent in the provided buffer to create a working solution.
 2. Prepare the Qubit standards by diluting the provided DNA standards to create a standard curve for quantification. This involves creating two standards.
 3. Quantify 1.00 µL of each of your DNA samples using the Qubit fluorometer by combining with 199.00 µL of 1X Qubit working solution.
 
-:::callout-tip
+::: {.callout-tip}
+### Pipetting Small Volumes
 Carefully pipette the small volume of DNA sample (1.00 µL) to ensure accuracy in quantification. Use a P10 micropipette for this step, and make sure to mix the sample with the working solution thoroughly before measurement.
 :::
 
-4. Vortex the for 2-3 seconds and place in a dark drawer for 2 minutes to allow the dye to bind to the DNA.
+4. Vortex the tubes for 2–3 seconds and place in a dark drawer for 2 minutes to allow the dye to bind to the DNA.
 5. Measure the fluorescence of each sample using the Qubit fluorometer, and record the DNA concentration in ng/µL for each sample.
 6. Record the DNA concentration for each sample in your lab notebook and class spreadsheet. This information will be important for determining whether you need to concentrate your DNA before library preparation and for troubleshooting any issues that may arise during sequencing.
 7. Use the nanospectrophotometer to assess the purity of your DNA samples by measuring the absorbance at 260 nm and 280 nm. The A260/A280 ratio should ideally be around 1.8 for pure DNA. Record these values in your lab notebook and class spreadsheet as well. Remember to blank the spectrophotometer with the appropriate buffer (NEB Elution Buffer) before measuring 1.00 µL of your samples.
 
 ### Part III: Library Preparation and Sequencing
-Follow the Rapid Barcoding Kit v14 (SQK-RBK114.24) protocol from Oxford Nanopore Technologies for library preparation and sequencing on the MinION device. This protocol includes steps for DNA fragmentation, end repair, barcoding, and loading the library onto the flow cell for sequencing. Be sure to follow each step carefully and to use the appropriate controls and standards as recommended by the manufacturer. 
+Follow the Rapid Barcoding Kit v14 (SQK-RBK114.24) protocol from Oxford Nanopore Technologies for library preparation and sequencing on the MinION device [@jain2016]. This protocol includes steps for DNA fragmentation, end repair, barcoding, and loading the library onto the flow cell for sequencing. Be sure to follow each step carefully and to use the appropriate controls and standards as recommended by the manufacturer.
 
-We will "barcode" our samples using the Rapid Barcoding Kit, which allows us to multiplex multiple samples on a single flow cell. This means that we can sequence multiple fungal isolates in the same run and then demultiplex the data later to separate the sequences by sample based on their unique barcodes. Keep track of the barcodes you use for each sample, as this information will be crucial for data analysis after sequencing.
+We will "barcode" our samples using the Rapid Barcoding Kit, which allows us to [multiplex](glossary.qmd#gloss-multiplexing) multiple samples on a single flow cell. This means that we can sequence multiple fungal isolates in the same run and then [demultiplex](glossary.qmd#gloss-demultiplexing) the data later to separate the sequences by sample based on their unique barcodes. Keep track of the barcodes you use for each sample, as this information will be crucial for data analysis after sequencing.
 
-We will run the MinION device for 48-72 hours to generate long-read sequencing data for our fungal isolates. After sequencing, we will analyze the data to assemble the genomes and analyze the ITS region. We will then compare sequences to reference sequences in databases for species identification.
+We will run the MinION device for 48–72 hours to generate long-read sequencing data for our fungal isolates. After sequencing, we will analyze the data to assemble the genomes and analyze the ITS region. We will then compare sequences to reference sequences in databases for species identification.
 
 **Protocols can be accessed here:**
+
 - [Rapid Barcoding Kit v14 Protocol](https://nanoporetech.com/document/protocols/rapid-barcoding-kit-v14-protocol)
-- [Fungal DNA Extraction Protocol](https://nanoporetech.com/document/extraction-method/fungi-gdna-no-miss)  
+- [Fungal DNA Extraction Protocol](https://nanoporetech.com/document/extraction-method/fungi-gdna-no-miss)
 
 ## Module 4.4 – Sanger Sequence Analysis and Species Identification
-Your cleaned PCR product will be sent to an external facility for Sanger sequencing.
+Your cleaned PCR product will be sent to an external facility for Sanger sequencing [@sanger1977].
 
 ### Identify your sequence data using BLAST
-To identify the sequence you've produced and determine if it represents the specimen you've sequenced and not some other contaminant, you can compare the sequence to a database of reference sequences. This is from the National Center for Biotechnology Information's (NCBI) Genbank database.
+To identify the sequence you've produced and determine if it represents the specimen you've sequenced and not some other contaminant, you can compare the sequence to a database of reference sequences using [BLAST](glossary.qmd#gloss-blast) [@altschul1990] against the National Center for Biotechnology Information's (NCBI) GenBank database.
 
 1. Go to [NCBI](https://www.ncbi.nlm.nih.gov/).
 2. Click on "BLAST" in the right-hand column under "Popular Resources."
-   - BLAST = Basic Local Alignment Search Tool
+   - BLAST = Basic Local Alignment Search Tool [@altschul1990]
 3. Click on the Nucleotide BLAST image.
-   - There are numerous BLAST options depending on the data you are working with. The two basics are nucleotides and amino acid (=Protein) sequence BLASTS. The blastx and blastn options allow you to convert these sequences into the complementary format.
+   - There are numerous BLAST options depending on the data you are working with. The two basics are nucleotide and amino acid (protein) sequence BLASTs. The `blastx` and `blastn` options allow you to translate or match these sequences into the complementary format.
 4. Paste your sequence data into the big space under "Enter Query Sequence".
-   - Open your .seq file and select your sequences. Select sequences without "Ns". Ns represent bases that could not be identified during sequencing and will not be useful for BLAST comparisons.
-5. Under Choose Search Set you can keep it under "Standard databases (nr etc.)".
-   - You can come back and re-perform the BLAST using the "rRNA/ITS databases". After selecting this, choose "Internal transcribed spacer region (ITS) from Fungi type and reference material". This will be a much narrower database and set of comparisons, but the confidence in the results providing a correct ID will be *MUCH* higher.
+   - Open your `.seq` or [FASTA](glossary.qmd#gloss-fasta) file and select your sequences. Select sequences without "Ns". Ns represent ambiguous bases that could not be identified during sequencing and will not be useful for BLAST comparisons.
+5. Under "Choose Search Set" you can keep it under "Standard databases (nr etc.)".
+   - You can come back and re-perform the BLAST using the "rRNA/ITS databases". After selecting this, choose "Internal transcribed spacer region (ITS) from Fungi type and reference material" [@schoch2014]. This is a curated, narrower reference database of type and reference fungal sequences, so confidence in a correct identification is **much** higher.
 6. Select the "BLAST" button at the end.
-   - Genbank will then begin to query your sequence against sequences in the database. The top hit that comes back will be the sequence that is most like your sequence based on several stats.
-   - Percent Identity = What percent of your sequence (query sequence) is identical to the matched sequence.
-   - Query Cover = How much of the query sequence covers the matched sequence.
-   - E value = The probability that this match occurred by chance in the provided database.
+   - GenBank will then query your sequence against sequences in the database. The top hit that comes back will be the sequence that is most like your sequence based on several statistics:
+   - **Percent Identity:** What percent of your sequence (query sequence) is identical to the matched sequence.
+   - **Query Cover:** How much of the query sequence covers the matched sequence.
+   - **[E-value](glossary.qmd#gloss-evalue):** The expected number of alignments with a score at least as good occurring by chance in the provided database.
 7. Review the results.
    - What is the "top hit"?
    - How much support is provided for this hit given the current database used?
    - What is the taxonomic ID of this result? What kind of fungi are these?
-   - You may Google the names and search under Wikipedia to get a better understanding of these organisms and what is known.
+   - Consult peer-reviewed literature, MycoCosm, or curated reference portals to better understand these organisms and what is known about their ecology.
 
-:::callout-important
-**Important Note on BLAST Results**
+::: {.callout-important}
+### Important Note on BLAST Results
 Document your findings and update your spreadsheet with the following information:
-- Isolate name
-- ITS sequence
-- BLAST top hit
-- BLAST percent identity   
-- BLAST query cover
-- BLAST E value
-- Notes on the BLAST results (e.g., what kind of fungi are these?)
-:::
-
-## Module 4.5 – Data Management - Spreadsheets and iNaturalist
-Update your spreadsheet with the following information:
 
 - Isolate name
 - ITS sequence
 - BLAST top hit
 - BLAST percent identity
 - BLAST query cover
-- BLAST E value
+- BLAST E-value
+- Notes on the BLAST results (e.g., what kind of fungi are these?)
+:::
+
+## Module 4.5 – Data Management - Spreadsheets and iNaturalist
+Update your spreadsheet and [iNaturalist](glossary.qmd#gloss-inaturalist) observations with the following information:
+
+- Isolate name
+- ITS sequence
+- BLAST top hit
+- BLAST percent identity
+- BLAST query cover
+- BLAST E-value
 - Notes on the BLAST results (e.g., what kind of fungi are these?)

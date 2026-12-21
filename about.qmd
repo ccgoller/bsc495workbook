@@ -1,9 +1,10 @@
 ---
-title: "Carlos C. Goller"
+title: "About the Author"
 number-sections: false
 about:
   template: trestles
   image: GollerCarlos.jpg
+  image-alt: "Portrait of Dr. Carlos C. Goller"
   links:
     - icon: github
       text: GitHub
@@ -12,22 +13,20 @@ about:
       text: LinkedIn
       href: https://linkedin.com/in/ccgoller
 ---
-# About the Author {.unnumbered}
-Carlos C. Goller, Ph.D. is a Teaching Professor at North Carolina State University in Raleigh, NC. He teaches microbiology, life sciences, public health, and other fun courses as a faculty member of the Department of Biological Sciences. When not learing about *Delftia acidovorans* or code, Carlos enjoys spending time with his family (Claire Gordy also at NC State, Amada, and Aurelio) and playing with his dog Sunshine.
 
-## Education
-North Carolina State University, Raleigh, NC | Advisor: Dr. Sue Carson  |  Topic: Biotechnology Education and Curriculum Development
+## Carlos C. Goller, Ph.D. {.unnumbered}
 
-Duke University Medical Center, Durham, NC | Advisor: Patrick C. Seed  |  Topic: Bacterial Pathogenesis and Anti-infective Screening
-The Hartwell Foundation Postdoctoral Fellowship | September 2008 - July 2012
+Carlos C. Goller, Ph.D. is a Teaching Professor at North Carolina State University in Raleigh, NC. He teaches microbiology, life sciences, public health, and other fun courses as a faculty member of the Department of Biological Sciences. When not learning about *Delftia acidovorans* or code, Carlos enjoys spending time with his family (Claire Gordy, also at NC State, Amada, and Aurelio) and playing with his dog Sunshine.
 
-Emory University, Atlanta, GA | Advisor: Tony Romeo  |  Topic: Bacterial Biofilm Formation and Regulation
-Ph.D. in Microbiology and Molecular Genetics | August 2002 - September 2008
+## Education {.unnumbered}
 
-Worcester Polytechnic Institute | Worcester, MA
-B.S in Biology and Biotechnology | August 1998 - May 2002
+- **North Carolina State University, Raleigh, NC** | Advisor: Dr. Sue Carson | Topic: Biotechnology Education and Curriculum Development
+- **Duke University Medical Center, Durham, NC** | Advisor: Patrick C. Seed | Topic: Bacterial Pathogenesis and Anti-infective Screening | The Hartwell Foundation Postdoctoral Fellowship (September 2008 – July 2012)
+- **Emory University, Atlanta, GA** | Advisor: Tony Romeo | Topic: Bacterial Biofilm Formation and Regulation | Ph.D. in Microbiology and Molecular Genetics (August 2002 – September 2008)
+- **Worcester Polytechnic Institute, Worcester, MA** | B.S. in Biology and Biotechnology (August 1998 – May 2002)
 
-## Experience
-Teaching Professor | North Carolina State University Department of Biological Sciences | 2024 - Present
-Associate Teaching Professor | North Carolina State University Department of Biological Sciences | 2019 - 2024
-Assistant Teaching Professor | North Carolina State University Department of Biological Sciences | 2015 - 2019
+## Experience {.unnumbered}
+
+- **Teaching Professor** | North Carolina State University Department of Biological Sciences | 2024 – Present
+- **Associate Teaching Professor** | North Carolina State University Department of Biological Sciences | 2019 – 2024
+- **Assistant Teaching Professor** | North Carolina State University Department of Biological Sciences | 2015 – 2019

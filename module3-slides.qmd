@@ -5,7 +5,9 @@ author: "Carlos C. Goller"
 format:
   revealjs:
     theme: default
-    slide-level: 4
+    width: 1280
+    height: 720
+    slide-level: 2
     slide-number: true
     logo: BSC495logo-transparent.png
     footer: "BSC 495 | Module 3: Phenotypic Assays | CC BY Carlos C. Goller"
@@ -15,12 +17,141 @@ format:
     incremental: false
     scrollable: false
     css: module-slides.css
+    include-after-body: slides-a11y.html
+    title-slide-attributes:
+      data-background-color: "#4156A1"
+bibliography: references.bib
 ---
 
-{{< include module3.qmd >}}
+## Overview
 
----
+Module 3 evaluates how pure fungal endophyte isolates respond to environmental stress and documents cellular morphology:
+
+1. **Module 3.1** — Preparing Zn-supplemented and temperature assay PDA plates
+2. **Part I** — Zinc (Zn) stress tolerance assay (0, 1, 10 mM)
+3. **Part II** — Fungal microscopy with lactophenol cotton blue
+4. **Part III** — Optional temperature growth assay (4 °C, ~20 °C, 28 °C)
+
+
+# Module 3.1 {background-color="#4156A1"}
+
+[Assay Media & Lab Prep]{.divider-subtitle}
+
+
+## Plate Preparation
+
+:::: {.columns}
+
+::: {.column width="50%"}
+**Zinc Stress Plates**
+
+- Suspend **39 g PDA powder** in 1 L distilled water
+- Supplement with zinc sulfate to **1 mM** or **10 mM Zn** *(keep 0 mM control)*
+- Optional: add streptomycin (**50 mg/L**) after cooling
+- Autoclave at **121 °C / 15 psi, 15 min**
+:::
+
+::: {.column width="50%"}
+**Temperature Assay Plates**
+
+- Standard **PDA** (39 g/L distilled water)
+- Pour **~8 mL per 60×15 mm dish**
+- Store in original sleeve at **~4 °C**
+- Optional: overlay autoclaved cellophane disc via slide technique
+:::
+
+::::
+
+::: {.callout-warning}
+Always work with *unknown* fungal isolates using aseptic technique, keep plates sealed with Parafilm, and notify your instructor of any mold allergies.
+:::
+
+
+# Module 3.2 {background-color="#4156A1"}
+
+[Stress Assays & Microscopy]{.divider-subtitle}
+
+
+## Verify Pure Cultures First
+
+![Illustration showing follow-up colony growth measurements on a PDA Petri dish divided into eight radial segments from the central plug outward to the new colony perimeter.](images/ContinueMeasuringGrowthPDA.png){fig-alt="Illustration showing follow-up colony growth measurements on a PDA Petri dish divided into eight radial segments from the central plug outward to the new colony perimeter." fig-align="center" height="410"}
+
+If a culture is mixed, subculture a **0.5 cm²** margin piece onto fresh PDA + antibiotics before starting assays.
+
+
+## Part I — Zinc (Zn) Stress Assay
+
+- Zinc is an essential trace element, but **elevated Zn becomes toxic** to fungi [@gadd2010]
+- Endophyte metal tolerance informs ecology, pollution resilience, and **phytoremediation** [@rodriguez2009; @gadd2010]
+
+![Illustration showing extraction of three equal agar plugs from the margin of a pure fungal culture and transfer to the centers of 0 mM, 1 mM, and 10 mM zinc-supplemented PDA plates.](images/ZnStressAssay.png){fig-alt="Illustration showing extraction of three equal agar plugs from the margin of a pure fungal culture and transfer to the centers of 0 mM, 1 mM, and 10 mM zinc-supplemented PDA plates." fig-align="center" height="350"}
+
+
+## Part I — Zn Assay Procedure
+
+1. Label three PDA plates: **0 mM**, **1 mM**, and **10 mM Zn** (+ isolate ID & date)
+2. Draw **four intersecting lines** on the bottom (creating **8 radial segments**)
+3. Punch three equal agar plugs from the **actively growing margin** of your pure culture
+4. Place one plug in the center of each Zn plate, close, and seal with **Parafilm**
+5. Flip plate and trace the starting plug edge with fine-tip Sharpie
+6. Incubate (unflipped) at room temperature in the dark; measure radial growth over days
+
+
+## Part II — Fungal Microscopy
+
+:::: {.columns}
+
+::: {.column width="45%"}
+**BlueMount™ LPCB Protocol [@leck1999; @hardybluemount2026]**
+
+1. Place **1 drop** BlueMount™ stain on clean slide
+2. Take a fragment **2–3 mm** from colony edge
+3. Tease gently — protect **conidia** on conidiophores
+4. Lower coverslip **at an angle** to prevent bubbles
+5. Observe under low & high dry power; sketch structures
+:::
+
+::: {.column width="55%"}
+![Illustration showing transfer of a small mycelial fragment taken 2 to 3 millimeters from the colony edge into a drop of BlueMount lactophenol cotton blue stain on a glass microscope slide, followed by gentle placement of a coverslip.](images/FungalMicroscopy.png){fig-alt="Illustration showing transfer of a small mycelial fragment taken 2 to 3 millimeters from the colony edge into a drop of BlueMount lactophenol cotton blue stain on a glass microscope slide, followed by gentle placement of a coverslip." fig-align="center" height="400"}
+:::
+
+::::
+
+
+## Part III — Temperature Assay & Growth Tracking
+
+:::: {.columns}
+
+::: {.column width="50%"}
+**Temperature Conditions (Optional)**
+
+- **4 °C** — Cold tolerance / psychrotolerance
+- **~20 °C** — Ambient room temperature
+- **28 °C** — Elevated warm incubation
+- Transfer three **0.5 cm** margin plugs (duplicate plates per temperature)
+:::
+
+::: {.column width="50%"}
+**Consistent Growth Measurements**
+
+1. Trace advancing colony edge on plate bottom
+2. Measure new growth (**mm**) along all **8 radial segments**
+3. Calculate mean growth and **growth rate (mm/day)**
+4. Compare Zn & thermal profiles across isolates
+:::
+
+::::
+
+
+## References
+
+::: {#refs}
+:::
+
 
 ## Continue in Workbook {.center}
 
+See complete reagent checklists and safety notes in the Module 3 workbook.
+
 [Back to Module 3 Workbook](module3.html){.back-to-module}
+[Download Slides PDF](pdf/module3-slides.pdf){.back-to-module .pdf-btn}

@@ -1,25 +1,191 @@
 ---
-title: "Module 0: Getting Started and Data Management"
+title: "Module 0: Getting Started & Data Management"
 subtitle: "BSC 495 — The Hidden World's Code"
 author: "Carlos C. Goller"
 format:
   revealjs:
     theme: default
+    width: 1280
+    height: 720
+    slide-level: 2
     slide-number: true
     logo: BSC495logo-transparent.png
-    footer: "BSC 495 | Module 0: Getting Started and Data Management | CC BY Carlos C. Goller"
+    footer: "BSC 495 | Module 0: Getting Started & Data Management | CC BY Carlos C. Goller"
     chalkboard: false
     transition: slide
     background-transition: fade
     incremental: false
-    scrollable: true
+    scrollable: false
     css: module-slides.css
+    include-after-body: slides-a11y.html
+    title-slide-attributes:
+      data-background-color: "#4156A1"
+bibliography: references.bib
 ---
 
-{{< include module0.qmd >}}
+## Overview
 
----
+Module 0 prepares instructors and student scholars for the **Myco-Ed** fungal genomics workflow [@branco2025; @mycoed2025]:
+
+1. **Module 0.1** — Course-wide lab materials and equipment overview
+2. **Module 0.2** — Setting up a course iNaturalist Traditional Project
+3. **Module 0.3** — Instructor and student iNaturalist checklists
+
+::: {.callout-note}
+Download the complete materials spreadsheet (`_materials.csv`) directly from the Module 0 workbook page.
+:::
+
+
+# Module 0.1 {background-color="#4156A1"}
+
+[Lab Materials & Equipment Overview]{.divider-subtitle}
+
+
+## Course Workflow Across Eight Modules
+
+| Modules | Focus | Core Outputs |
+|---|---|---|
+| **0–1** | Setup, metadata & leaf sampling | iNaturalist project, water agar plates |
+| **2–3** | Isolation & phenotypic assays | Pure PDA cultures, Zn/temp curves, microscopy |
+| **4** | DNA sequencing & barcoding | ITS Sanger reads, Nanopore gDNA, BLAST IDs |
+| **5–6** | Tissue prep & sample submission | Dried cellophane biomass, Myco-Ed metadata |
+| **7** | Comparative genomics | *mat* idiomorphs & BGC curation in MycoCosm |
+
+
+## Key Supplies: Sampling to Assays (Modules 1–3)
+
+:::: {.columns}
+
+::: {.column width="50%"}
+**Media & Dishes**
+
+- 100×15 mm and 60×15 mm Petri dishes
+- Bacteriological agar & Potato Dextrose Agar (PDA)
+- Cellophane discs (rinsed & autoclaved)
+- Streptomycin (50 mg/mL, optional)
+- Zinc sulfate (0, 1, and 10 mM treatments)
+:::
+
+::: {.column width="50%"}
+**Sterility & Analysis**
+
+- Autoclave & laminar flow hood (if available)
+- 10% bleach, 70% ethanol, Parafilm
+- Forceps, scalpels / hole punch, rulers
+- Incubators (4 °C, ~20 °C, 28 °C)
+- Compound microscope & BlueMount™ stain (`Z137`)
+:::
+
+::::
+
+
+## Key Supplies: Sequencing to Genomics (Modules 4–7)
+
+:::: {.columns}
+
+::: {.column width="50%"}
+**DNA & Sequencing (Module 4)**
+
+- Thermal cycler, vortex, centrifuge, Qubit HS
+- Monarch® Spin gDNA Kit (`T3010S`) & MetaPolyzyme
+- Q5® Hot Start 2X Master Mix (`M0494S`)
+- ITS primers (`ITS1f`, `ITS4`, `5.8SR`, `fITS7`)
+- Exo-CIP™ cleanup (`E1050S`), E-Gel system, MinION
+:::
+
+::: {.column width="50%"}
+**Tissue, Shipping & Genomics (5–7)**
+
+- Cellophane discs & silica desiccant beads
+- Analytical balance & Eppendorf tubes
+- Myco-Ed Metadata Form printout (for AGI/JGI)
+- Computer with internet access
+- [MycoCosm](https://mycocosm.jgi.doe.gov) portal account [@grigoriev2014]
+:::
+
+::::
+
+
+# Module 0.2 {background-color="#4156A1"}
+
+[Creating an iNaturalist Traditional Project]{.divider-subtitle}
+
+
+## Why iNaturalist for Myco-Ed?
+
+- Links every **fungal isolate** back to its **host plant**, location, and elevation [@branco2025]
+- Tracks **ITS barcode sequences**, growth assay notes, and BLAST identifications
+- Feeds into the broader **MycoEd Fungal Genomics Education Project** umbrella
+
+::: {.callout-tip}
+Each course creates a **Traditional Project** (not Collection or Umbrella) set to **Invite Only** for clean downstream data management.
+:::
+
+
+## Instructor Setup Steps
+
+1. Log into [iNaturalist](https://www.inaturalist.org/) → **Projects** → **Start a Project**
+2. Scroll to the bottom and choose **Traditional Project**
+3. Name the project with **Institution, term/semester, and year**
+4. Set membership to **Invite Only** and optionally add logos & observation fields
+5. Click **Create** and add Myco-Ed concierges (`Andrew_wilson`, `ahonan`)
+6. Email Andrew Wilson (`andrew.wilson@BotanicGardens.org`) to join the umbrella project
+
+::: {.callout-note}
+Need help unlocking Traditional Projects? Contact **Amy Honan** (`amy.honan@oregonstate.edu`) or **Andrew Wilson** (`andrew.wilson@BotanicGardens.org`).
+:::
+
+
+## Inviting Student Scholars
+
+1. Open your course Myco-Ed project on iNaturalist
+2. Select **Members** (lower right) → **invite new members here**
+3. Enter each student's exact **iNaturalist User ID** under *Invite people…*
+4. Ask students to accept the invitation **and manually add observations** to the project
+
+> If a student's name does not appear, verify registration is complete and confirm their exact User ID.
+
+
+# Module 0.3 {background-color="#4156A1"}
+
+[iNaturalist Checklists]{.divider-subtitle}
+
+
+## Instructor & Student Checklists
+
+:::: {.columns}
+
+::: {.column width="50%"}
+**Instructors**
+
+- Create iNaturalist account & Traditional Project
+- Share project name and collect student IDs
+- Invite students after Module 1.2 setup
+- Assign observation fields for course credit
+:::
+
+::: {.column width="50%"}
+**Student Scholars**
+
+- Create account, install mobile app, set Display Name
+- Watch introductory tutorials & join project
+- Photograph host plant with unique field number
+- Add **MycoEd ID**, **Host Observation**, & **ITS** fields
+- Update isolate name once BLAST results return
+:::
+
+::::
+
+
+## References
+
+::: {#refs}
+:::
+
 
 ## Continue in Workbook {.center}
 
+Explore the full materials table, CSV download, and checklists in the workbook.
+
 [Back to Module 0 Workbook](module0.html){.back-to-module}
+[Download Slides PDF](pdf/module0-slides.pdf){.back-to-module .pdf-btn}

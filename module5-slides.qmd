@@ -5,6 +5,9 @@ author: "Carlos C. Goller"
 format:
   revealjs:
     theme: default
+    width: 1280
+    height: 720
+    slide-level: 2
     slide-number: true
     logo: BSC495logo-transparent.png
     footer: "BSC 495 | Module 5: Tissue Preparation | CC BY Carlos C. Goller"
@@ -12,14 +15,88 @@ format:
     transition: slide
     background-transition: fade
     incremental: false
-    scrollable: true
+    scrollable: false
     css: module-slides.css
+    include-after-body: slides-a11y.html
+    title-slide-attributes:
+      data-background-color: "#4156A1"
+bibliography: references.bib
 ---
 
-{{< include module5.qmd >}}
+## Overview
 
----
+Module 5 prepares pure, dry fungal mycelium suitable for whole-genome sequencing through **Myco-Ed** and the **Joint Genome Institute (JGI)** [@branco2025; @mycoed2025]:
+
+1. **Module 5.1** — Preparing PDA & sterile cellophane overlay plates
+2. **Module 5.2 (Sub-culturing)** — Growing fungi on cellophane without agar carryover
+3. **Module 5.2 (Harvesting)** — Scraping and desiccating tissue with silica gel
+
+
+# Module 5.1 {background-color="#4156A1"}
+
+[Cellophane Overlay Plate Prep]{.divider-subtitle}
+
+
+## Why Use Cellophane Overlays?
+
+- Whole-genome sequencing requires **clean, agar-free fungal biomass**
+- Sterile cellophane lets nutrients diffuse upward from **PDA** while keeping mycelium **physically separated** from the agar [@mycoed2025]
+- Prepared genomes are released openly on **MycoCosm** [@grigoriev2014] after **ITS** selection [@schoch2012]
+
+::: {.callout-note}
+Use **39 g Potato Dextrose Agar (PDA) powder** per 1 L distilled water, autoclave at **121 °C / 15 psi for 15 min**, and pour ~8 mL per 60×15 mm dish.
+:::
+
+
+## Preparing Sterile Cellophane Discs
+
+1. Trace bottom of a 60×15 mm Petri dish onto cellophane; cut **inside the line** so discs lie flat
+2. Stagger discs individually in an autoclavable container filled with water
+3. Cover with foil and autoclave at **121 °C / 15 psi for 15 min**
+4. Use sterile forceps as a probe (**slide technique**) to lift one disc at a time onto cooled PDA
+5. Swirl gently in water if multiple discs cling together
+
+
+# Module 5.2 {background-color="#4156A1"}
+
+[Sub-Culturing & Harvesting Tissue]{.divider-subtitle}
+
+
+## Sub-Culturing onto Cellophane
+
+1. Clean workspace with bleach/ethanol; work under a hood or flames
+2. Label the cellophane-lined PDA dish clearly
+3. Sterilize forceps and scalpel (alcohol + air dry / flame & cool)
+4. Scrape mycelium from pure PDA culture — **minimize agar transfer**
+5. Deposit mycelium gently onto the **center of the cellophane disc**
+6. Seal with **Parafilm** and incubate in the dark at **26 °C** until covered
+
+
+## Harvesting & Desiccation Workflow
+
+| Step | Action |
+|---|---|
+| **1. Weigh empty tube** | Record initial mass of labeled 1.5 mL Eppendorf tube |
+| **2. Sterilize tools** | Dip scalpel, forceps, and/or probe in alcohol, flame & cool |
+| **3. Harvest mycelium** | Peel or scrape fungal mat off cellophane *(avoid tearing disc)* |
+| **4. Load & open lid** | Place tissue in Eppendorf tube; leave **lid open** |
+| **5. Dry on silica gel** | Stand open tubes upright in sealed jar with silica desiccant (**4–10 days**) |
+| **6. Final mass & store** | Close lids, record dry weight (~1–2 g target), ready for **Module 6** |
+
+::: {.callout-tip}
+For peeling demonstrations on stubborn mycelia, consult Figs. 1–3 and Videos 1–2 in the Myco-Ed Protocols Booklet [@mycoed2025].
+:::
+
+
+## References
+
+::: {#refs}
+:::
+
 
 ## Continue in Workbook {.center}
 
+Review detailed aseptic handling steps and proceed to sample submission.
+
 [Back to Module 5 Workbook](module5.html){.back-to-module}
+[Download Slides PDF](pdf/module5-slides.pdf){.back-to-module .pdf-btn}

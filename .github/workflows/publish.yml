@@ -10,8 +10,12 @@ on:
       - "*.css"
       - "*.scss"
       - "*.bib"
+      - "custom-head.html"
       - "custom-scripts.html"
+      - "slides-a11y.html"
       - "images/**"
+      - "pdf/**"
+      - "scripts/**"
       - ".github/workflows/publish.yml"
   workflow_dispatch:
 
@@ -29,6 +33,9 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Install Roboto fonts
+        run: sudo apt-get update && sudo apt-get install -y fonts-roboto fonts-roboto-slab
+
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
@@ -44,9 +51,15 @@ jobs:
       - name: Render Quarto book
         run: quarto render
 
-      - name: Render module slides
+      - name: Render module slides and copy branded assets
         run: |
           set -euo pipefail
+          cp module-slides.css _book/
+          if [ -d pdf ]; then
+            mkdir -p _book/pdf
+            cp -f pdf/*.pdf _book/pdf/ 2>/dev/null || true
+          fi
+
           slides=(
             module0-slides.qmd
             module1-slides.qmd
@@ -64,17 +77,19 @@ jobs:
             test -f "${base}.html"
             test -d "${base}_files"
             rm -rf "_book/${base}.html" "_book/${base}_files"
-            mv "${base}.html" _book/
-            mv "${base}_files" _book/
+            cp "${base}.html" _book/
+            cp -r "${base}_files" _book/
           done
 
-      - name: Verify slides are rendered and linked
+      - name: Verify slides and PDFs are rendered and linked
         run: |
           set -euo pipefail
           for n in 0 1 2 3 4 5 6 7; do
             test -f "_book/module${n}-slides.html"
             test -d "_book/module${n}-slides_files"
             grep -q "href=\"module${n}-slides.html\"" _book/index.html
+            test -f "_book/pdf/module${n}-slides.pdf"
+            test -f "_book/pdf/module${n}.pdf"
           done
 
       - name: Deploy to GitHub Pages

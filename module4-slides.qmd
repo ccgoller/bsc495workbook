@@ -5,6 +5,9 @@ author: "Carlos C. Goller"
 format:
   revealjs:
     theme: default
+    width: 1280
+    height: 720
+    slide-level: 2
     slide-number: true
     logo: BSC495logo-transparent.png
     footer: "BSC 495 | Module 4: DNA Sequencing | CC BY Carlos C. Goller"
@@ -12,14 +15,153 @@ format:
     transition: slide
     background-transition: fade
     incremental: false
-    scrollable: true
+    scrollable: false
     css: module-slides.css
+    include-after-body: slides-a11y.html
+    title-slide-attributes:
+      data-background-color: "#4156A1"
+bibliography: references.bib
 ---
 
-{{< include module4.qmd >}}
+## Overview
 
----
+Module 4 connects fungal culturing to molecular identification and long-read sequencing:
+
+1. **Module 4.1** — Lab prep, primers & extraction reagents
+2. **Module 4.2** — Fungal **ITS** barcoding via PCR, gel electrophoresis & Exo-CIP
+3. **Module 4.3** — High-molecular-weight gDNA & Oxford Nanopore MinION sequencing
+4. **Module 4.4–4.5** — Sanger sequence BLAST analysis & iNaturalist documentation
+
+
+# Module 4.1 {background-color="#4156A1"}
+
+[Primers & Reagents]{.divider-subtitle}
+
+
+## Fungal ITS Barcoding Primers
+
+The Internal Transcribed Spacer (**ITS**) region is the universal fungal DNA barcode [@schoch2012].
+
+| Primer | Direction | Sequence (5′ → 3′) | Reference |
+|---|---|---|---|
+| **ITS1f** | Forward (SSU/18S) | `CTTGGTCATTTAGAGGAAGTAA` | @gardes1993 |
+| **ITS4** | Reverse (LSU/28S) | `TCCTCCGCTTATTGATATGC` | @white1990 |
+| **5.8SR / fITS7** | Alternative set | Fungal-specific internal primers | @vilgalys1990; @ihrmark2012 |
+
+- Normalize primer stocks to **100 µM** in TE buffer
+- Prepare **10 µM working stocks** (`20 µL` stock + `180 µL` nuclease-free water)
+
+
+# Module 4.2 {background-color="#4156A1"}
+
+[ITS PCR & Gel Electrophoresis]{.divider-subtitle}
+
+
+## Rapid DNA Release & PCR Concept
+
+- **PCR** amplifies target DNA exponentially ($2^{25}$–$2^{35}$ copies) using thermostable *Taq* polymerase from *Thermus aquaticus* [@saiki1988]
+- Quick heat lysis workflow:
+  1. Scrape small amount of mycelium into **50 µL water**
+  2. Heat at **95 °C for 10 min**, cool at **4 °C for 5 min**
+  3. Spin at max speed for **1 min**; transfer **5 µL supernatant** as template
+
+
+## PCR Mastermix (Q5 Hot Start 2X)
+
+| Component | 1 Reaction | 10 Reactions |
+|---|---|---|
+| Q5 Hot Start High-Fidelity 2X Master Mix | 25.00 µL | 250.00 µL |
+| ITS1f Forward Primer (10 µM stock) | 2.50 µL | 25.00 µL |
+| ITS4 Reverse Primer (10 µM stock) | 2.50 µL | 25.00 µL |
+| Nuclease-Free Water | 15.00 µL | 150.00 µL |
+| **Template DNA** *(added per tube)* | **5.00 µL** | — |
+
+Aliquot **45 µL** mastermix per 0.2 mL PCR tube, then add **5 µL** DNA template.
+
+
+## Thermocycler Program
+
+| Step | Temperature | Time |
+|---|---|---|
+| Initial Denaturation | **98 °C** | 30 s |
+| Denaturation (25–35×) | **98 °C** | 10 s |
+| Annealing (25–35×) | **60 °C** | 30 s |
+| Extension (25–35×) | **72 °C** | 30 s |
+| Final Extension | **72 °C** | 2 min |
+
+::: {.callout-note}
+Clean amplicons for **Sanger sequencing** [@sanger1977] with **Exo-CIP** (`5 µL` PCR + `1 µL` A + `1 µL` B): **37 °C for 4 min**, then **80 °C for 1 min**.
+:::
+
+
+## Gel Electrophoresis Check
+
+- DNA is **negatively charged** — load on the **negative (cathode)** side so fragments migrate toward the **positive (anode)** side
+- Combine `5 µL` PCR product + `15 µL` loading dye; include **1 kb Plus ladder**
+- Run 1–1.2% E-Gel for **~10 min** and monitor migration closely
+- Expected fungal **ITS amplicon size: 500–700 bp** [@schoch2012]
+
+::: {.callout-warning}
+No band or multiple bands? Check primers, polymerase, template dilutions (inhibitors), and annealing temperature.
+:::
+
+
+# Module 4.3 {background-color="#4156A1"}
+
+[Nanopore Long-Read Sequencing]{.divider-subtitle}
+
+
+## HMW DNA Extraction, QC & MinION Run
+
+:::: {.columns}
+
+::: {.column width="50%"}
+**Extraction & Quantification**
+
+- **Monarch® Spin gDNA Kit** (`T3010S`) in quadruplicate
+- Quantify `1 µL` DNA + `199 µL` **Qubit dsDNA HS** working solution
+- Vortex 2–3 s; incubate **2 min in dark**
+- Check purity via nanospectrophotometer (**A260/A280 ≈ 1.8**)
+:::
+
+::: {.column width="50%"}
+**MinION Barcoding [@jain2016]**
+
+- **Rapid Barcoding Kit v14** (`SQK-RBK114.24`)
+- Assign unique barcodes to **multiplex** team isolates on one flow cell
+- Run MinION **48–72 hours**
+- **Demultiplex** reads later by barcode ID
+:::
+
+::::
+
+
+# Module 4.4–4.5 {background-color="#4156A1"}
+
+[BLAST Identification & Data Records]{.divider-subtitle}
+
+
+## Identifying Fungal Isolates via NCBI BLAST
+
+1. Open [NCBI BLAST](https://www.ncbi.nlm.nih.gov/) → **Nucleotide BLAST (`blastn`)** [@altschul1990]
+2. Paste trimmed `.seq` / **FASTA** sequence (remove ambiguous **`N`** bases)
+3. Search **`nr`**, then refine with **Fungi ITS type & reference material** [@schoch2014]
+4. Record in your spreadsheet **and iNaturalist**:
+   - Isolate name & ITS sequence
+   - Top hit & taxonomic ID
+   - **Percent Identity**, **Query Cover**, and **E-value**
+   - Ecological/biological notes
+
+
+## References
+
+::: {#refs}
+:::
+
 
 ## Continue in Workbook {.center}
 
+Access direct links to ONT protocols, troubleshooting checklists, and gel loading video in the workbook.
+
 [Back to Module 4 Workbook](module4.html){.back-to-module}
+[Download Slides PDF](pdf/module4-slides.pdf){.back-to-module .pdf-btn}

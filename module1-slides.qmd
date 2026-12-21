@@ -5,22 +5,207 @@ author: "Carlos C. Goller"
 format:
   revealjs:
     theme: default
+    width: 1280
+    height: 720
+    slide-level: 2
     slide-number: true
-    slide-level: 3
     logo: BSC495logo-transparent.png
     footer: "BSC 495 | Module 1: Fungal Sampling | CC BY Carlos C. Goller"
     chalkboard: false
     transition: slide
     background-transition: fade
     incremental: false
-    scrollable: true
+    scrollable: false
     css: module-slides.css
+    include-after-body: slides-a11y.html
+    title-slide-attributes:
+      data-background-color: "#4156A1"
+bibliography: references.bib
 ---
 
-{{< include module1.qmd >}}
+## Overview
 
----
+Module 1 guides you from host plant selection to initial culturing of foliar fungal endophytes:
+
+1. **Module 1.1** — Lab prep & water agar plate recipe
+2. **Module 1.2** — Sample naming, coordinates, elevation & canopy metadata
+3. **Module 1.3** — Using iNaturalist for host & culture observations
+4. **Module 1.4** — Leaf collection, surface sterilization & water agar plating
+
+
+# Module 1.1 {background-color="#4156A1"}
+
+[Lab Prep & Water Agar Media]{.divider-subtitle}
+
+
+## Materials & Sterility
+
+:::: {.columns}
+
+::: {.column width="50%"}
+**Supplies**
+
+- 150×10 mm & 60×15 mm Petri dishes
+- Bacteriological agar & PDA
+- Cellophane discs (autoclaved)
+- Forceps, scalpels / hole punch, Parafilm
+- Bleach, 70% ethanol, sterile water
+:::
+
+::: {.column width="50%"}
+**Bench Safety**
+
+- Work carefully at the bench — **minimize open-plate time**
+- Disinfect surfaces with bleach and/or 70% ethanol
+- Fungi are generally low risk but can trigger **allergies**
+- Autoclave used plates at **121 °C / 15 psi for 15 min**
+:::
+
+::::
+
+
+## Water Agar Recipe
+
+| Step | Action |
+|---|---|
+| Suspend | 39 g bacteriological agar in 1 L distilled water *(per course recipe)* |
+| Dissolve | Heat to boiling (or dissolve during autoclaving) |
+| Sterilize | Autoclave at **121 °C / 15 psi for 15 min** |
+| Pour | ~20 mL per 100×15 mm plate in sterile conditions |
+| Store | Agar side up in sleeve at **~4 °C** |
+
+::: {.callout-note}
+Water agar lacks added nutrients, encouraging endophytes to emerge slowly from inside the leaf tissue before subculturing onto nutrient-rich PDA.
+:::
+
+
+# Module 1.2 {background-color="#4156A1"}
+
+[Metadata & Sample Naming]{.divider-subtitle}
+
+
+## Sample Naming Convention
+
+Every fungal isolate carries a **traceable unique identifier**:
+
+`HostID_Initials_LeafNumberSection`
+
+Example: **`MycoEd_004_ABC_2c`**
+
+- **`MycoEd_004`** — Host plant field ID from iNaturalist
+- **`ABC`** — At least **3 initials** of the collector
+- **`2c`** — Leaf `2`, cutting/section `c` (`a`–`f`)
+
+
+## Recording Location, Elevation & Canopy
+
+:::: {.columns}
+
+::: {.column width="55%"}
+**Location & Elevation**
+
+- Record **latitude & longitude** in decimal degrees (via iNaturalist details or Google Maps)
+- Retrieve **elevation (m)** via iNaturalist → Details → **Macrostrat**
+- Enter all metadata in the shared **Endophyte Spreadsheet**
+:::
+
+::: {.column width="45%"}
+**Canopy Zones**
+
+| Code | Portion of Plant |
+|---|---|
+| **L** | Lower 1/3 of plant |
+| **M** | Middle 1/3 of plant |
+| **U** | Upper 1/3 of plant |
+:::
+
+::::
+
+
+# Module 1.3 {background-color="#4156A1"}
+
+[Documenting with iNaturalist]{.divider-subtitle}
+
+
+## Host & Culture Observation Workflow
+
+1. Create an iNaturalist account, install the app, and **disable Automatic Upload**
+2. Join your course **Traditional Project** (using your real Display Name)
+3. **Host plants:** photograph whole plant, leaves, bark/fruit, **plus a field label**
+4. **Fungal cultures:** photograph top and bottom of labeled plates
+5. Attach required Observation Fields:
+   - **`MycoEd ID`** (host ID or isolate ID)
+   - **`Host Observation`** URL (links isolate back to host)
+   - **`DNA Sequence ITS`** (added after Module 4)
+
+
+# Module 1.4 {background-color="#4156A1"}
+
+[Sampling & Culturing Fungal Endophytes]{.divider-subtitle}
+
+
+## Why Study Foliar Endophytes?
+
+- **Every plant species** surveyed hosts diverse fungal endophytes [@rodriguez2009; @arnold2007]
+- Most cultured foliar endophytes belong to the phylum **Ascomycota** [@arnold2007]
+- Roles range from **mutualistic** (stress tolerance) to commensal or latent pathogens [@rodriguez2009]
+- Myco-Ed builds open reference genomes to study endophyte ecology [@branco2025]
+
+
+## Inspecting Leaf Health & Pathologies
+
+![Diagram comparing healthy and diseased plant leaves of varied shapes and sizes, illustrating common pathologies including spots, blotches, lesions, yellowing, and rust-like pustules.](images/LeafPathologies.png){fig-alt="Diagram comparing healthy and diseased plant leaves of varied shapes and sizes, illustrating common pathologies including spots, blotches, lesions, yellowing, and rust-like pustules." fig-align="center" height="440"}
+
+
+## Field Collection Protocol
+
+:::: {.columns}
+
+::: {.column width="45%"}
+1. Choose a plant & design your sampling question (canopy, species, or individuals)
+2. Log host plant on **iNaturalist** with field label
+3. Place label + **1 leaf per paper bag** (collect up to 3 leaves)
+4. Plate within **24 hours** (refrigerate if storing)
+:::
+
+::: {.column width="55%"}
+![Step-by-step illustration showing a collector placing one sampled leaf per labeled paper bag, with required metadata fields including sample ID, date, location, and host information.](images/LeafSampling.png){fig-alt="Step-by-step illustration showing a collector placing one sampled leaf per labeled paper bag, with required metadata fields including sample ID, date, location, and host information." fig-align="center" height="400"}
+:::
+
+::::
+
+
+## Labeling Water Agar Plates
+
+![Illustration of a large circular water agar Petri dish divided with marker lines into six equal pie-wedge sections labeled 1a through 1f for organizing individual leaf cuttings.](images/WaterAgar.png){fig-alt="Illustration of a large circular water agar Petri dish divided with marker lines into six equal pie-wedge sections labeled 1a through 1f for organizing individual leaf cuttings." fig-align="center" height="440"}
+
+Divide each of 3 water agar plates into **6 wedges** = **18 leaf cuttings** per student.
+
+
+## Surface Sterilization & Plating Steps
+
+1. Sanitize bench with ethanol; sterilize tools and air dry
+2. Cut **~1 cm** leaf segments (or punch discs) and track labels
+3. Immerse in **10% bleach for 10 seconds** *(1 mL bleach + 500 mL cooled boiled water)*
+4. Rinse in **sterile water or 70% ethanol**; blot dry on Kimwipe
+5. Transfer up to **6 cuttings per water agar plate** with sterile forceps
+6. Seal with **Parafilm** and incubate in the dark (**room temp or 28 °C**) for **3–7 days**
+
+
+## Plating Leaf Discs on Water Agar
+
+![Illustration showing surface-sterilized leaf discs transferred with forceps into the six labeled wedge sections of a water agar Petri dish before sealing with Parafilm.](images/LeafSamplesWaterAgar.png){fig-alt="Illustration showing surface-sterilized leaf discs transferred with forceps into the six labeled wedge sections of a water agar Petri dish before sealing with Parafilm." fig-align="center" height="440"}
+
+
+## References
+
+::: {#refs}
+:::
+
 
 ## Continue in Workbook {.center}
 
+Watch the FunDiS collection video and review full procedures in the workbook.
+
 [Back to Module 1 Workbook](module1.html){.back-to-module}
+[Download Slides PDF](pdf/module1-slides.pdf){.back-to-module .pdf-btn}
