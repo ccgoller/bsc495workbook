@@ -6,8 +6,8 @@
 <script src="module7-slides_files/libs/quarto-html/tippy.umd.min.js"></script>
 <link href="module7-slides_files/libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="module7-slides_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="module7-slides_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.11.9">
+<link href="module7-slides_files/libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.10">
 
   <meta name="author" content="Carlos C. Goller">
   <title>Module 7: Genomic Analyses</title>
@@ -34,7 +34,26 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
-  </style>
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
   <link rel="stylesheet" href="module7-slides_files/libs/revealjs/dist/theme/quarto-00ad5a49dff614330cd349bcec985ec3.css">
   <link rel="stylesheet" href="module-slides.css">
   <link href="module7-slides_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
@@ -52,7 +71,6 @@
     }
     .reveal .slide:not(.center) {
       height: 100%;
-      overflow-y: auto;
     }
     .reveal .slide.scrollable {
       overflow-y: auto;
@@ -134,7 +152,7 @@
   <div class="reveal">
     <div class="slides">
 
-<section id="title-slide" class="quarto-title-block center">
+<section id="title-slide" data-background-color="#4156A1" class="quarto-title-block center">
   <h1 class="title">Module 7: Genomic Analyses</h1>
   <p class="subtitle">BSC 495 — The Hidden World’s Code</p>
 
@@ -147,160 +165,192 @@ Carlos C. Goller
 </div>
 
 </section>
+<section id="overview" class="slide level2">
+<h2>Overview</h2>
+<p>Module 7 transitions from wet-lab sequencing to comparative fungal genomics in <strong>MycoCosm</strong> <span class="citation" data-cites="grigoriev2014">(<a href="#/references" role="doc-biblioref" onclick="">Grigoriev et al. 2014</a>)</span>:</p>
+<ol type="1">
+<li><strong>Module 7.1</strong> — Sexual reproduction &amp; mating-type <strong>idiomorphs</strong> (<em>mat A</em> / <em>mat a</em>) in Ascomycota</li>
+<li><strong>Module 7.2</strong> — Secondary metabolism &amp; <strong>Biosynthetic Gene Clusters (BGCs)</strong> (penicillin case study + Myco-Ed discovery)</li>
+</ol>
+</section>
 <section>
-<section id="module-7-genomic-analyses" class="title-slide slide level1 unnumbered center">
-<h1>Module 7: Genomic Analyses</h1>
-<div class="callout callout-tip callout-titled callout-style-default">
+<section id="module-7.1" class="title-slide slide level1 center" data-background-color="#4156A1">
+<h1>Module 7.1</h1>
+<p><span class="divider-subtitle">Mating-Type Loci in Ascomycota</span></p>
+</section>
+<section id="fungal-sexual-biology-hypothesis" class="slide level2">
+<h2>Fungal Sexual Biology &amp; Hypothesis</h2>
+<ul>
+<li>Some fungi possess <strong>hundreds to thousands</strong> of mating types <span class="citation" data-cites="casselton1998">(<a href="#/references" role="doc-biblioref" onclick="">Casselton and Olesnicky 1998</a>)</span>, while <em>Neurospora</em> uses two: <strong><em>mat A</em></strong> and <strong><em>mat a</em></strong> <span class="citation" data-cites="metzenberg1990">(<a href="#/references" role="doc-biblioref" onclick="">Metzenberg and Glass 1990</a>)</span></li>
+<li>Sexual cycles enable genome defense like <strong>Repeat Induced Point mutations (RIP)</strong> <span class="citation" data-cites="cambareri1991">(<a href="#/references" role="doc-biblioref" onclick="">Cambareri et al. 1991</a>)</span></li>
+<li>Mating-type genes act primarily as <strong>transcription factors</strong> <span class="citation" data-cites="glass1990 staben1990 ferreira1998">(<a href="#/references" role="doc-biblioref" onclick="">Glass et al. 1990</a>; <a href="#/references" role="doc-biblioref" onclick="">Staben and Yanofsky 1990</a>; <a href="#/references" role="doc-biblioref" onclick="">Ferreira et al. 1998</a>)</span></li>
+</ul>
+<blockquote>
+<p><strong>Hypothesis:</strong> Mating type is determined by presence/absence of mutually exclusive <strong>idiomorphs</strong> at a conserved genomic locus.</p>
+</blockquote>
+</section>
+<section id="finding-mat-a-mat-a-in-mycocosm" class="slide level2">
+<h2>Finding <em>mat A</em> &amp; <em>mat a</em> in MycoCosm</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Step</th>
+<th><em>mat A</em> Search (<code>Neucr2</code>)</th>
+<th><em>mat a</em> Search (<code>Neute_mat_a1</code>)</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>NCBI Bait</strong></td>
+<td><em>N. crassa</em> OR74A <code>matA-1</code> mRNA (FASTA)</td>
+<td><em>N. discreta</em> Mat a-1 protein (FASTA)</td>
+</tr>
+<tr class="even">
+<td><strong>MycoCosm Tool</strong></td>
+<td><code>blastn</code> vs.&nbsp;filtered model transcripts</td>
+<td><code>blastp</code> vs.&nbsp;filtered gene models</td>
+</tr>
+<tr class="odd">
+<td><strong>Target Region</strong></td>
+<td><code>Supercontig_1:1853928-1868957</code></td>
+<td>Protein ID <strong><code>124723</code></strong></td>
+</tr>
+<tr class="even">
+<td><strong>Gene Models</strong></td>
+<td>BroadModels (<code>NCU01961T0</code>–<code>NCU01957T0</code>)</td>
+<td>MCL cluster <strong><code>#771</code></strong></td>
+</tr>
+</tbody>
+</table>
+<p>Use <strong>MCL clusters</strong> <span class="citation" data-cites="enright2002">(<a href="#/references" role="doc-biblioref" onclick="">Enright et al. 2002</a>)</span> and <strong>synteny view</strong> to confirm flanking genes remain conserved while idiomorphs swap cleanly.</p>
+</section></section>
+<section>
+<section id="module-7.2" class="title-slide slide level1 center" data-background-color="#4156A1">
+<h1>Module 7.2</h1>
+<p><span class="divider-subtitle">Fungal Natural Products &amp; BGCs</span></p>
+</section>
+<section id="from-fleming-to-biosynthetic-gene-clusters" class="slide level2">
+<h2>From Fleming to Biosynthetic Gene Clusters</h2>
+<ul>
+<li><strong>Alexander Fleming (1929)</strong> observed <em>Penicillium</em> killing bacteria <span class="citation" data-cites="fleming1929">(<a href="#/references" role="doc-biblioref" onclick="">Fleming 1929</a>)</span> — Fleming’s strain is now classified as <strong><em>P. rubens</em></strong> <span class="citation" data-cites="houbraken2011">(<a href="#/references" role="doc-biblioref" onclick="">Houbraken et al. 2011</a>)</span></li>
+<li>Fungal <strong>secondary metabolites</strong> include antibiotics, anticancer agents <span class="citation" data-cites="kumar2019">(<a href="#/references" role="doc-biblioref" onclick="">Kumar et al. 2019</a>)</span>, and statins <span class="citation" data-cites="seenivasan2008">(<a href="#/references" role="doc-biblioref" onclick="">Seenivasan et al. 2008</a>)</span></li>
+<li><strong>BGCs</strong> cluster a core <strong>backbone enzyme</strong> (e.g., <strong>NRPS</strong> with A–PCP–C domains <span class="citation" data-cites="strieker2010">(<a href="#/references" role="doc-biblioref" onclick="">Strieker et al. 2010</a>)</span>) with <strong>decorating enzymes</strong> <span class="citation" data-cites="keller2019">(<a href="#/references" role="doc-biblioref" onclick="">Keller 2019</a>)</span></li>
+</ul>
+<div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
-<p><strong>📽️ Open Slides</strong></p>
+<p><strong>Note</strong></p>
 </div>
 <div class="callout-content">
-<p><a href="module7-slides.html">Open Module 7 Slides</a></p>
+<p>In <em>P. chrysogenum</em> / <em>P. rubens</em>, the penicillin BGC contains <strong><code>pcbAB</code></strong>, <strong><code>pcbC</code></strong>, and <strong><code>penDE</code></strong> <span class="citation" data-cites="diez1990">(<a href="#/references" role="doc-biblioref" onclick="">Dı́ez et al. 1990</a>)</span>.</p>
 </div>
 </div>
 </div>
 </section>
-<section id="module-7.1-sexual-reproduction-in-ascomycota-genomic-analysis" class="slide level2 scrollable">
-<h2>Module 7.1 – Sexual Reproduction in Ascomycota Genomic Analysis</h2>
-<h3 id="introduction">Introduction</h3>
-<p>Fungal sexual reproduction is complicated. Unlike animals, where usually only 2 opposite mates are observed, some fungi can have hundreds to thousands of different mates <span class="citation" data-cites="casselton1998">[@casselton1998]</span>! Beyond granting the ability to mix genetic material, sexual reproduction has additional importance in fungi since reproductive structures are often more hearty and capable of overwintering, meaning their presence can seriously complicate disease management practices. Undergoing sexual reproduction also provides an important cleaning mechanism for some fungi, enabling them to treat their genomes and remove transposons using processes like <a href="glossary.qmd#gloss-rip">Repeat Induced Point mutations</a>, or RIP <span class="citation" data-cites="cambareri1991">[@cambareri1991]</span>. In this exercise, we will learn how to determine <a href="glossary.qmd#gloss-matingtype">mating types</a> in <a href="glossary.qmd#gloss-ascomycota">Ascomycota</a> using <a href="glossary.qmd#gloss-mycocosm">MycoCosm</a>. Compared to most other fungi, Ascomycetes have a relatively simple mating system, where only two types are observed. Here, we will focus on the genus Neurospora where the mating types are simply named “A” and “a” <span class="citation" data-cites="metzenberg1990">[@metzenberg1990]</span>.</p>
-<p>What we know for this exercise: Several mating type-related genes have already been identified. These control the initiation of sexual reproduction. They are mostly transcription factors, which you can think of as highly specialized workers: each has a unique ‘skillset’ (genes) that they control (turn on or off) to perform some task (in this case, regulate reproduction-related machinery).</p>
-<p>How are mating types determined in fungi? Are the same genes found in both mating types, but regulated differently? Or, are there genes unique to each mating type that are responsible for this? Using comparative genomic approaches, let’s try and find out!</p>
-<p>Beginning with known mating type-related genes collected from NCBI, we will use MycoCosm to branch out into related fungi, identify opposite mates, then formulate hypotheses and learn about the genetics underlying fungal sexual regulation. This approach can be directly applied to predict mating types in other fungi, or used to explore presence/absence of other types of genes!</p>
-<h3 id="finding-mat-a">Finding mat A</h3>
-<h4 id="locate-mat-a-locus-in-the-neurospora-crassa-or74a-genome">Locate mat A locus in the Neurospora crassa OR74A genome</h4>
-<p>To guide our exploration, let’s create a testable hypothesis. Being informative and straightforward, let’s hypothesize that mating type is determined by the presence/absence of specific genes. Given what we know about mating in Neurospora, a good starting point would be the mat A locus. It is composed of 3 genes, mat A-1, mat A-2, and mat A-3.</p>
+<section id="exploring-penicillin-bgc-distribution" class="slide level2">
+<h2>Exploring Penicillin BGC Distribution</h2>
 <ol type="1">
-<li>Start by visiting <a href="https://www.ncbi.nlm.nih.gov/">NCBI</a> and collecting a reference sequence. Go to the nucleotide database and search for “Neurospora crassa OR74A mating-type protein A-1 (matA-1), mRNA”.</li>
-<li>Find the matching record, “Neurospora crassa OR74A mating-type protein A-1 (matA-1), mRNA” and collect the corresponding nucleotide sequence by clicking the ‘FASTA’ link (see below), then select and copy the sequence.</li>
-<li>Let’s find the location of this gene in the genome! Go to the <a href="https://mycocosm.jgi.doe.gov/Neucr2">Neucr2 MycoCosm portal</a> and search for it using the BLAST tool.</li>
-<li>Click the BLAST tab, paste your sequence into the query sequence box. Using blastn, select the filtered model transcripts set and click the ‘Run blastn’ button.</li>
-<li>You should see two hits, each shown in a separate row.
+<li>Retrieve <strong><code>pcbC–pcbAB</code> intergenic + partial cds</strong> from NCBI; run <code>blastn</code> vs.&nbsp;<a href="https://mycocosm.jgi.doe.gov/Pench1"><code>Pench1</code> assembly</a></li>
+<li>Zoom out (<code>-10x</code>) at <code>scaffold_1:6815459-6827128</code> → copy NRPS backbone <strong><code>22458</code></strong></li>
+<li>Run <code>blastp</code> <span class="citation" data-cites="altschul1990">(<a href="#/references" role="doc-biblioref" onclick="">Altschul et al. 1990</a>)</span> across <strong>70+ genomes</strong> in <a href="https://mycocosm.jgi.doe.gov/Penicillium"><code>Penicillium</code> PhyloGroup</a></li>
+<li>Compute <strong>BLAST Score Ratio (BSR)</strong> <span class="citation" data-cites="rasko2005">(<a href="#/references" role="doc-biblioref" onclick="">Rasko et al. 2005</a>)</span>: <code>hit score ÷ self score</code></li>
+<li>Map top <strong>7 hits</strong> on the <strong>TREE</strong> tab:
 <ul>
-<li>The first column shows the portal ID and transcript ID (since we are searching against nucleotides) of the hit. Portal IDs are unique identifiers assigned to each genome. For example, Neucr2 is the portal ID for Neurospora crassa OR74A, and it can be used to access the portal (e.g.&nbsp;https://mycocosm.jgi.doe.gov/Neucr2). This unique identifier is also displayed across various portal pages to label data from a particular organism.</li>
-<li>The second column shows an alignment of that sequence against your query, which is helpful for seeing how well hits cover your query sequence.</li>
-<li>The score and EValue columns are also useful when assessing hit quality. Higher scores are better, and conversely, lower e-values are better.</li>
+<li>Green = <code>1.0</code>, Orange = <code>≥ 0.7</code>, Red = <code>&lt; 0.7</code>, White = no support</li>
+<li>Found in <strong>3 separate clades</strong> → dispensable &amp; non-phylogenetic <em>(possible <strong>HGT</strong>!)</em></li>
 </ul></li>
-<li>The first hit looks better. You can tell because the hit covers more of our query and the score is higher. Let’s explore the protein page for the best hit and look for evidence that this is actually mat A-1. Click on the identifier in the first column to access this page.</li>
-<li>Let’s explore the genome browser by clicking on the genome coordinates at the top of the page, in the ‘Location’ section (Above image, red arrow).</li>
-<li>After loading is complete (this might take a little while, lots of data are on this browser!), click on the -10x in the top middle portion of the page to get a bigger view (see image below).</li>
-<li>The genome browser will show you information we have available for a particular stretch of DNA sequence in your assembly. It contains details on whether we observed the same (or similar) stretch of DNA in a related organism (Vista tracks), predicted genes in that region/locus, and any other information we have. Other information can include messenger RNA expression (mRNA) levels, locations of blast hits for proteins from other fungi, and more! All of these other tracks can provide valuable information to understand fungal biology as well as evidence for validating gene predictions.</li>
-<li>You just found the mat A locus in N. crassa! In the position box in the upper left corner, you can see your location: Supercontig_1:1853928-1868957. Remember, if you are lost, every MycoCosm page has a HELP! tab you can access from the menu bar.</li>
-<li>Now that we are at the mating type locus, let’s look at the genes. In this case, genes were predicted at the Broad Institute instead of the JGI. Click on the small ‘+’ to the left of the ‘BroadModels’ track to view them.</li>
-<li>Note that some regions have 2 overlapping genes. These are called ‘isoforms’, which are variants of the same gene where RNA can be sliced in different ways to produce alternative transcripts and proteins (these are rare in fungi).</li>
-<li>In this region of the genome, you can see 5 genes (2 with isoforms). To learn more about what these genes might do, we can look at their protein pages. You can get to the protein page by clicking on the gene, then selecting ‘feature’ web page (or center mouse click on the gene to open it in a new tab). For convenience, here are links to the protein pages for all 5 genes in this region: NCU01961T0, NCU01960T0, NCU01959T0, NCU01958T0, NCU01957T0.</li>
-<li>Using the information on the protein page, can you find mat A-2 and mat-A3?</li>
-<li>At the mating type locus, do you notice anything interesting when exploring the read depth coverage plots (pink tracks) from related Neurospora genomes?</li>
-<li>Based on this information, let’s revisit our hypothesis about how fungal mating type is determined. Given that many related Neurospora crassa genomes are completely missing this region, this appears to support our hypothesis that fungal mating type is determined by gene presence/absence, and specifically suggests that this locus might be what we are looking for! This would mean that the fungi without this locus are of the opposite mating type. Let’s continue to test this hypothesis and see if it holds up to further scrutiny!</li>
-</ol>
-<h4 id="exploring-mating-type-in-related-neurospora">Exploring mating type in related Neurospora</h4>
-<p>Let’s try to find mat A genes in related genomes. We can start by selecting a representative gene and then searching gene families present on the mcl clusters page.</p>
-<ol type="1">
-<li>Go to the MCL clusters tab. The MCL page displays information on gene families present across a set of related genomes. You can use it to filter gene families and identify those that fit specific criteria you are interested in.</li>
-<li>We can also use this page to search for specific proteins of interest. Using the protein ID you gathered earlier from either mat A-2 or mat A-3, in the ‘filter by keywords’ field, type: portalID.proteinId (e.g.&nbsp;Neucr2.487), then hit enter.</li>
-<li>You should see a single cluster appear. It looks like this gene is missing from one of these genomes! Actually, all 3 genes from the mat A locus are missing in this lineage. This is not surprising given what we saw earlier on the genome browser (Step 14 from the ‘Finding mat A’ section).</li>
-<li>Hover over the lineage name and you will get a clue as to why this might be. Specifically, this strain is named Neurospora tetrasperma FGSC 2509 mat a, telling us that the organism lacking these genes is the opposite mate!</li>
-<li>You can take a closer look at gene families by clicking on the cluster number to the left of the donut plots (see above figure). This page will show you details on all genes (rows) that are part of this gene family. Click on the synteny view and make some observations.</li>
-<li>Genes rearrange all the time in fungi, leading to poor conservation of gene neighborhoods. As you can see from this view, the genes surrounding the mating type locus are an exception, where across all species they tend to keep the same order. Feel free to head back to the full mcl clustering run (here) and click around on some families to see how different it really is!</li>
-</ol>
-<h4 id="finding-mat-a-1">Finding mat a</h4>
-<p>Let’s repeat this exercise with the mat a locus to confirm our suspicions, but instead of using nucleotide sequence, let’s try another approach: using protein sequence.</p>
-<ol type="1">
-<li>Start by searching the NCBI protein database for “mating-type protein Mat a-1, partial Neurospora discreta” and collect the protein sequence.</li>
-<li>Let’s find it on the mat a genome portal you found earlier for N. tetrasperma strain FGSC 2509 (<a href="https://mycocosm.jgi.doe.gov/Neute_mat_a1">Neute_mat_a1 portal</a>).</li>
-<li>Can you find the corresponding protein using blastp against the ‘Neurospora tetrasperma mat a v1.0 filtered gene models (proteins)’ set?</li>
-<li>The best hit is to N. tetrasperma protein ID 124723, can you explain why?</li>
-<li>Let’s revisit the Neucr2 mcl clustering page and search for this, again by typing portalID.proteinID (e.g.&nbsp;Neute_mat_a1.124723) in the search field.</li>
-<li>Do you notice anything different about this cluster compared to the mat-A cluster? Explore this family to learn more - click the on the cluster number (#771) and take a look at the synteny view again.</li>
-<li>It looks like our mat a gene is found in a region that is not present in any of the others, which are all the opposite mating type (mat A)!</li>
-<li>With this information, we can say that all our current evidence supports our hypothesis that fungal mating types are driven by presence/absence of specific genes, mat a and A in particular!</li>
-</ol>
-<h4 id="annotating-mating-type-loci-in-myco-ed-and-related-genomes">Annotating mating type loci in Myco-Ed (and related) genomes</h4>
-<p>Let’s apply what you learned! Pick a MycoEd genome from our group portal - can you identify its mating type and find the mating type locus?</p>
-<ol type="1">
-<li>Identify mating type genes from a related fungus on NCBI and go through this exercise again on your own. Note that not all mating type genes will be the same as those from N. crassa. Consequently, using the mat a or A genes you identified earlier as bait might not work to fish out mating type genes in other groups of fungi. You will have to find these on your own!</li>
-<li>If you cannot find a gene to use as bait from NCBI, try using the search function on MycoCosm! Try searching for something like ‘mating-type’ and see what sorts of annotations come up for the resulting list of genes.</li>
-<li>Go through the same exercise to search mcl clusters. Do you see a similar pattern to what we observed in N. crassa?</li>
-<li>For these MycoEd genomes, you can add your own text to describe what you discovered about any particular gene! This will be of great value to the scientific community, especially those studying fungal sexual reproduction.</li>
-<li>Once you have identified the mating type locus, go to the corresponding protein page and click ‘view/modify manual annotation’.</li>
-<li>Next, add your description! You should see ‘add/edit’ buttons on the next page. For the ‘Description’ attribute, select ‘add’, then enter details on what you discovered about that gene and hit ‘save item’. For example, if you found mat A-1, a useful description would be ‘mating type protein A-1’.</li>
-<li>Your name will be associated with your entry and by the following day, it will become searchable across the portal! This means anyone who visits this genome can easily find mating type loci, and know who to thank (you!) for this work.</li>
-<li>Using your exploration of MCL clusters, you might also be able to characterize mating type loci in related fungi. If you do, please share the identified portal, protein ID, and your text description with your instructor. In addition, please share your name and email address so we can attribute these discoveries to you!</li>
 </ol>
 </section>
-<section id="module-7.2-fungal-natural-product-production-genomic-analysis" class="slide level2 scrollable">
-<h2>Module 7.2 – Fungal Natural Product Production Genomic Analysis</h2>
-<h3 id="introduction-1">Introduction</h3>
-<p>Fungi are famous producers of natural products that become new drugs, including anticancer agents <span class="citation" data-cites="kumar2019">[@kumar2019]</span>, cholesterol-reducing products <span class="citation" data-cites="seenivasan2008">[@seenivasan2008]</span>, and a variety of diverse antibiotics. One of the most famous examples is penicillin, the first antibiotic. Discovered by Alexander Fleming in 1929 as a fungal contaminant on his bacterial cultures, his observation that the fungus (Penicillium rubrum; reclassified later as P. chrysogenum) could kill bacteria <span class="citation" data-cites="fleming1929">[@fleming1929]</span> led to the development of penicillin, saving countless lives during World War II and beyond. Like most of these interesting fungal products, they are <a href="glossary.qmd#gloss-secondary">secondary metabolites</a>. Secondary metabolites are typically produced by organisms to provide a competitive advantage in a given environment (e.g., antibacterials for protection, toxins for causing disease, etc).</p>
-<p>Core to the production of any secondary metabolite is a ‘backbone’ gene. These backbone genes can be very strange, such as Non-Ribosomal Peptide Synthetases (NRPSs), which are specialized machines that enable the formation of non-standard products. This can even include amino acids outside of the standard 20 essential for life! <a href="glossary.qmd#gloss-nrps">NRPSs</a> are large proteins that contain repeated modules, each including an Adenylation (A), Peptide Carrier Protein (PCP), and condensation (C) domain <span class="citation" data-cites="strieker2010">[@strieker2010]</span>. Combined, these allow the NRPS to add amino acids to a growing chain, producing unique molecules. These molecules are then tweaked by decorating enzymes <span class="citation" data-cites="keller2019">[@keller2019]</span> that modify whatever the backbone gene produces, allowing fungi to produce a multitude of bizarre molecules that can wreak havoc in other cells! Decorating genes are physically located next to backbone genes, allowing us to define <a href="glossary.qmd#gloss-bgc">Biosynthetic Gene Clusters (BGCs)</a> responsible for the production of specific metabolites.</p>
-<p>In this exercise, let’s follow up on Alexander Fleming’s discovery and find the BGC that controls penicillin production. We will then use comparative genomic approaches to discover other fungi that are likely producers of penicillin and variants thereof (which could be candidates for creating exciting new antibiotics), then apply our knowledge to characterize new, unexplored BGCs!</p>
-<p>What we know for this exercise: From Fleming’s work, we know penicillin is produced by Penicillium chrysogenum. An NRPS is responsible for penicillin production and in P. chrysogenum the penicillin BGC contains three genes: pcbAB, pcbC, and penDE. Which of these is the backbone gene? Can we find it in related Penicillium genomes? Can you identify any fungi that might produce novel penicillin variants? Using comparative genomics approaches, let’s begin by identifying the penicillin BGC in P. chrysogenum, then formulate hypotheses and learn about its distribution across fungi. The same approach can be used to characterize diversity and distribution of other BGCs, even ones where we don’t know the metabolite they produce yet!</p>
-<h3 id="finding-the-penicillin-biosynthetic-gene-cluster">Finding the Penicillin Biosynthetic Gene Cluster</h3>
-<h4 id="locate-the-known-cluster-in-p.-chrysogenum">Locate the known cluster in P. chrysogenum</h4>
+<section id="discovering-annotating-myco-ed-bgcs" class="slide level2">
+<h2>Discovering &amp; Annotating Myco-Ed BGCs</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><strong>Secondary Metabolism Clusters</strong></p>
 <ol type="1">
-<li>To start, let’s retrieve a sequence from NCBI that can help us locate the Penicillin BGC. We know there are 3 genes in this cluster: pcbAB, pcbC, and penDE. Go to <a href="https://www.ncbi.nlm.nih.gov/">NCBI</a> and search the ‘Nucleotide’ database for pcbAB</li>
-<li>Select the first record, titled “Penicillium chrysogenum PcbC (pcbC) gene, partial cds; pcbC-pcbAB intergenic spacer, complete sequence; and PcbAB (pcbAB) gene, partial cds”. This corresponds mostly to the DNA in between pcbC and pcbAB, which will be a great tool for identifying very similar regions in other genomes!</li>
-<li>Click the ‘FASTA’ button to see the nucleotide sequence, then copy the sequence.</li>
-<li>Now, let’s find this region in the Penicillium chrysogenum genome in MycoCosm using BLAST. Here, we can browse the genome and conduct comparative analyses across related fungi. Go to the Penicillium chrysogenum genome portal (https://mycocosm.jgi.doe.gov/Pench1) and click on the BLAST tab.</li>
-<li>Paste in your nucleotide sequence and conduct a blastn analysis against the assembly. Remember, we are using the sequence that mostly falls between two genes here to locate our region of interest, so we need to search the assembly instead of the available gene model sets.</li>
-<li>You should see a single hit! Click on the coordinates to view this region of the genome.</li>
-<li>Of course, we are searching for DNA that is mostly found in between these penicillin-related genes. Click -10x to get a bigger view of this locus.</li>
-<li>Excellent! You just found the Penicillin Biosynthetic Gene Cluster (scaffold_1:6815459-6827128)! You will notice that there is no nucleotide conservation with the genomes presented in the Vista tracks at the top of the page. Let’s expand the GeneCatalog by clicking on the ‘+’ next to the track and look at a few of these genes.</li>
-<li>In this region of the genome, you can see 4 genes. To learn more about what these might do, we can look at their protein pages. You can get to the protein page by clicking on the gene, then selecting ‘feature’ web page (or center mouse click on the gene to open it in a new tab). For convenience, here are links to the protein pages for all 4 genes in this region, named by their protein IDs (which are the main identifiers used within MycoCosm): 67014, 32451, 67324, 22458</li>
-<li>As the backbone gene is central to the production of a specific secondary metabolite, let’s use it to discover other fungi that might make similar products! On the 22458 protein page, click on the green bar underneath the domain information section (see figure immediately above). Copy this sequence to your clipboard, we will use it in the next section.</li>
+<li>Select a Myco-Ed genome on MycoCosm</li>
+<li>Open <strong>Annotations → Secondary Metabolism Clusters</strong></li>
+<li>Pick an <strong>NRPS</strong> / backbone gene and inspect nearby <strong>decorating enzymes</strong></li>
+<li>Search a related PhyloGroup; keep hits with <strong>BSR ≥ 0.9</strong> <span class="citation" data-cites="rasko2005">(<a href="#/references" role="doc-biblioref" onclick="">Rasko et al. 2005</a>)</span></li>
 </ol>
-<h4 id="find-candidate-penicillin-bgcs-in-related-fungi">Find candidate Penicillin BGCs in related fungi</h4>
+</div><div class="column" style="width:50%;">
+<p><strong>Contribute Community Curation</strong></p>
 <ol type="1">
-<li>With our NRPS bait in hand, let’s try to fish out similar genes in related fungi! But before we do, do you have any hypotheses about how often it will be found?</li>
-<li>On MycoCosm, you can view individual genomes, or analyze groups of them simultaneously. There are several group page categories, including: Project groups, which contain genomes associated with specific research projects. For example, our own MycoEd project group! EcoGroups, which contain genomes of organisms with shared ecology, e.g.&nbsp;plant pathogenic fungi. PhyloGroups, which contain genomes of taxonomically related organisms.</li>
-<li>You can access groups either using the Groups pulldown menu on the MycoCosm homepage, or if you know the group of interest you can type it into the url. For this exercise, let’s visit the Penicillium phylogroup page.</li>
-<li>You can see we have over 70 Penicillium genomes available for comparative analysis! Genomes are colored differently based on their status, red = private, only available to you and your colleagues, white = publicly available, green = published.</li>
-<li>With so many genomes available, we have a great dataset with which we can test our hypothesis that all Penicillium produce penicillin! There are several routes we can take to explore this, but for this exercise let’s again use BLAST. On group pages, this tool allows us to search all these genomes simultaneously. Click on the BLAST tab to get started.</li>
-<li>Paste the protein sequence you copied from the P. chrysogenum Penicillin NRPS into the query sequence box. Select the blastp alignment program and the Gene Catalog protein database. Confirm that your search criteria are correct, then click ‘Run blastp’. Note that this is a large protein and we are searching a lot of genomes, so this might take a few minutes.</li>
-<li>After a few minutes, you should see results. We get a lot of hits (1,929 of them!). The top hit should almost always be to the original backbone gene you selected. To assess quality take a look at the alignment, which shows how well the hits cover your query sequence. Also take a look at the ‘Score’. The higher the score, the better.</li>
-<li>Can you find where hit quality begins to drop off? You can see by just looking at the top 10 that quality drops off really fast!</li>
-<li>Where to define cutoffs is somewhat arbitrary and depends on your research question. For this exercise, let’s keep it simple and set this cutoff by calculating a <a href="glossary.qmd#gloss-bsr">Blast Score Ratio (BSR</a>; <span class="citation" data-cites="rasko2005">[@rasko2005]</span>). By dividing a given score by the score of the query against itself, we can get a feel for how good a match is compared to the best possible match.</li>
-<li>With this new information, let’s revisit our hypothesis. Given that we see only 7 really good matches to the penicillin NRPS out of the ~70 available genomes, it seems that our first hypothesis was incorrect, meaning not all Penicillium species produce penicillin.</li>
-<li>Let’s revise it! Maybe the Penicillium genus is too diverse and only a small subset of closely related fungi can produce this product! Perhaps a compelling new hypothesis would be that all penicillin producers are closely related evolutionarily.</li>
-<li>Record the names in the organism column from our BLAST output for the top 7 hits. We can use the precomputed phylogenetic tree from the ‘TREE’ tab to continue our exploration and test whether they are closely related or not.</li>
-<li>Open the ‘TREE’ tab, either in a separate tab or a new window so you can easily see both your blast results and the phylogeny.</li>
-<li>Here, we will see a pre-computed phylogenetic tree showing evolutionary relationships within this PhyloGroup. The node colors on the tree indicate support values, green: 1.0, orange: ≥ 0.7, red: &lt; 0.7, white: no support. This phylogenetic tree is generated based on amino acid sequence alignments from hundreds to thousands of proteins across these fungi. If a particular node is well supported, it means that a lot of the underlying sequence alignment agrees with the relationships shown in that part of the tree. In contrast, if support is low, we should be suspicious of the relationships depicted there.</li>
-<li>At the top of the page is a search box where we can type in some of our organisms of interest to see where they are on the tree. Try typing in Penicillium chrysogenum. Hit enter (or the ‘Filter’ button) and see what happens!</li>
-<li>You will see that the tree compresses and highlights the lineages that match your search, in this case, strains of P. chrysogenum. Everything else will be grayed out. Click ‘Expand All’ and you can see where they are in the larger Penicillium tree. Click the clear to restore everything to default colors.</li>
-<li>Looking over this tree, can you find the 7 fungi from our BLAST results that contain our intact Penicillin NRPS? Are they found in the same part of the tree, or all over the place?</li>
-<li>We can point to 3 clades where this NRPS is found, with most being present in Clade 2 (see above image). However, in all cases there are very close relatives which lack it. Overall, this suggests that the ability to produce penicillin is pretty variable across the Penicillium genus. While phylogeny can provide some clues, it alone cannot be used to predict the ability to produce penicillin.</li>
-<li>This tells us that our hypothesis that penicillin producers are all closely related evolutionarily is incorrect (again!) - and that is OK! Based on our current results, we can conclude that penicillin production is both dispensable (as clearly not all Penicillium can make it) and not phylogenetically driven.</li>
-<li>This knowledge raises a ton of new hypotheses, such as: i) The Penicillin BGC arose in these fungi due to horizontal gene transfer, ii) The Penicillin BGC is associated with specific ecological niches, iii) The Penicillin BGC is restricted to specific geographic locations, iv) etc… Using MycoCosm, NCBI and other online bioinformatics tools, feel free to explore some of these ideas!</li>
+<li>Return to the target protein page</li>
+<li>Click <strong>view/modify manual annotation</strong></li>
+<li>Select <strong>add/edit → Description</strong></li>
+<li>Record your evidence &amp; click <strong>save item</strong></li>
+<li>Your credited annotation becomes searchable across MycoCosm!</li>
 </ol>
-<h3 id="characterize-myco-ed-bgcs">Characterize Myco-Ed BGCs</h3>
-<h4 id="find-interesting-bgcs-using-secondary-metabolite-sm-clusters-page">Find interesting BGCs using Secondary Metabolite (SM) clusters page</h4>
-<p>Penicillin is a famous example of a fungal natural product. However, fungi are some of the most prolific producers of secondary metabolites worldwide, and there is a lot to discover here! Let’s do some exploratory work and characterize secondary metabolites produced by MycoEd fungi.</p>
-<ol type="1">
-<li>Pick a genome from our MycoEd group portal. For these MycoEd genomes, you can add your own text to describe what you discover about any particular gene. This will be of great value to the scientific community, especially those studying fungal natural product diversity!</li>
-<li>Keep in mind, what you are doing here is completely new - you might be the first person ever to look at these fungal natural product genes! If you observe something unexpected or cannot find similar genes in related genomes that is OK, and could reveal something very exciting! Documenting your work, manually curating genes (see ‘Annotate them!’ section, below), and sharing it with your instructor will be a big help to future investigators.</li>
-<li>Let’s set a goal to describe the distribution of fungal BGC backbone genes, following the same workflow you just did for penicillin.</li>
-<li>Each MycoCosm portal has a secondary metabolite clusters page, which can be used to study these BGCs in greater detail. On the menu bar for any portal, you will see an ‘Annotations’ pulldown. Click it, then select ‘Secondary Metabolism Clusters’</li>
-<li>The secondary metabolism clusters page shows a table of BGC counts across a set of closely related genomes. The columns separate different types of backbone genes and the rows are individual genomes. For your MycoEd genome, click on the number in the ‘Total’ column to see the BGCs found only in this genome, or click on the number within the backbone gene column you are interested in (e.g.&nbsp;NRPS).</li>
-<li>The following page will show details on all BGCs found. This includes the type of cluster, the location on the genome and its architecture, including the backbone gene (in color) and nearby predicted decorating enzymes (gray). Note that some clusters might be missing decorating enzymes - this could be real, or we failed to predict them.</li>
-<li>Hovering your mouse over the genes in the cartoon will provide information on those proteins. Pick a cluster and repeat our previous exercise to characterize its distribution. You can start by clicking on the backbone gene in the cartoon, which will bring you to the corresponding protein page. Keep this page open in a separate tab for the rest of the exercise, we will revisit it later.</li>
-<li>Collect the protein sequence, then search a related MycoCosm Phylogroup. You can find a related group by going to the portal Info page. At the bottom of this screen is a ‘Links’ section. Select the PhyloGroup containing this organism’s closest relatives, which is at the end of the list. If there are only a few genomes (less than 5), try going one taxonomic level up by returning to the info page and selecting the second to last link.</li>
-<li>Start exploring by conducting a BLAST search! If you have a lot of good hits, make sure to increase the number of alignments shown until you see low-quality hits. Click ‘Configure this screen’ and increase the number of hits shown to a larger number (e.g.&nbsp;100); see below.</li>
-<li>Select any hit that passes the BSR threshold of 0.9 we defined earlier (see Step 9 in the ‘Find candidate Penicillin BGCs’ section)’ and let’s see where those fungi are on the interactive tree. The interactive tree is produced only once or twice a year, so your chosen MycoEd genome might not be there depending on when you conduct this analysis. That is OK since we are mostly interested in where these other fungi are found.</li>
-</ol>
-<h4 id="annotate-them">Annotate them!</h4>
-<ol type="1">
-<li>Once you have completed your analysis, return to the protein page for your backbone gene and click ‘view/modify manual annotation’.</li>
-<li>Next, add your description. You should see ‘add/edit’ buttons on the next page. For the ‘Description’ attribute, select ‘add’ then enter details on what you discovered about that gene and click ‘save item’.</li>
-<li>Your name will be associated with your entry and eventually, it will become searchable across the portal! This means anyone who visits this genome can easily retrieve these details (via the search page), and know who to thank (you!) for this work.</li>
-</ol>
+</div></div>
+</section>
+<section id="references" class="slide level2 smaller scrollable">
+<h2>References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-altschul1990" class="csl-entry" role="listitem">
+Altschul, S. F., W. Gish, W. Miller, E. W. Myers, and D. J. Lipman. 1990. <span>“Basic Local Alignment Search Tool.”</span> <em>Journal of Molecular Biology</em> 215 (3): 403–10. <a href="https://doi.org/10.1016/S0022-2836(05)80360-2">https://doi.org/10.1016/S0022-2836(05)80360-2</a>.
+</div>
+<div id="ref-cambareri1991" class="csl-entry" role="listitem">
+Cambareri, E. B., M. J. Singer, and E. U. Selker. 1991. <span>“Recurrence of Repeat-Induced Point Mutation (<span>RIP</span>) in <span class="nocase">Neurospora crassa</span>.”</span> <em>Genetics</em> 127 (4): 699–710. <a href="https://doi.org/10.1093/genetics/127.4.699">https://doi.org/10.1093/genetics/127.4.699</a>.
+</div>
+<div id="ref-casselton1998" class="csl-entry" role="listitem">
+Casselton, L. A., and N. S. Olesnicky. 1998. <span>“Molecular Genetics of Mating Recognition in Basidiomycete Fungi.”</span> <em>Microbiology and Molecular Biology Reviews</em> 62 (1): 55–70. <a href="https://doi.org/10.1128/mmbr.62.1.55-70.1998">https://doi.org/10.1128/mmbr.62.1.55-70.1998</a>.
+</div>
+<div id="ref-diez1990" class="csl-entry" role="listitem">
+Dı́ez, B., S. Gutiérrez, J. L. Barredo, P. van Solingen, L. H. M. van der Voort, and J. F. Martı́n. 1990. <span>“The Cluster of Penicillin Biosynthetic Genes. Identification and Characterization of the <span class="nocase">pcbAB</span> Gene Encoding the <span><span class="math inline">\(\alpha\)</span></span>-Aminoadipyl-Cysteinyl-Valine Synthetase and Linkage to the <span class="nocase">pcbC</span> and <span class="nocase">penDE</span> Genes.”</span> <em>Journal of Biological Chemistry</em> 265 (27): 16358–65. <a href="https://pubmed.ncbi.nlm.nih.gov/2129535/">https://pubmed.ncbi.nlm.nih.gov/2129535/</a>.
+</div>
+<div id="ref-enright2002" class="csl-entry" role="listitem">
+Enright, A. J., S. Van Dongen, and C. A. Ouzounis. 2002. <span>“An Efficient Algorithm for Large-Scale Detection of Protein Families.”</span> <em>Nucleic Acids Research</em> 30 (7): 1575–84. <a href="https://doi.org/10.1093/nar/30.7.1575">https://doi.org/10.1093/nar/30.7.1575</a>.
+</div>
+<div id="ref-ferreira1998" class="csl-entry" role="listitem">
+Ferreira, A. V. B., Z. An, R. L. Metzenberg, and N. L. Glass. 1998. <span>“Characterization of Mat <span>A-2</span>, Mat <span>A-3</span> and <span class="nocase"><span class="math inline">\(\Delta\)</span>matA</span> Mating-Type Mutants of <span class="nocase">Neurospora crassa</span>.”</span> <em>Genetics</em> 148 (3): 1069–79. <a href="https://doi.org/10.1093/genetics/148.3.1069">https://doi.org/10.1093/genetics/148.3.1069</a>.
+</div>
+<div id="ref-fleming1929" class="csl-entry" role="listitem">
+Fleming, Alexander. 1929. <span>“On the Antibacterial Action of Cultures of a <span>Penicillium</span>, with Special Reference to Their Use in the Isolation of <span class="nocase">B. influenzae</span>.”</span> <em>British Journal of Experimental Pathology</em> 10 (3): 226–36.
+</div>
+<div id="ref-glass1990" class="csl-entry" role="listitem">
+Glass, N. L., J. Grotelueschen, and R. L. Metzenberg. 1990. <span>“<span class="nocase">Neurospora crassa</span> <span>A</span> Mating-Type Region.”</span> <em>Proceedings of the National Academy of Sciences</em> 87 (13): 4912–16. <a href="https://doi.org/10.1073/pnas.87.13.4912">https://doi.org/10.1073/pnas.87.13.4912</a>.
+</div>
+<div id="ref-grigoriev2014" class="csl-entry" role="listitem">
+Grigoriev, I. V., R. Nikitin, S. Haridas, et al. 2014. <span>“<span>MycoCosm</span> Portal: Gearing up for 1000 Fungal Genomes.”</span> <em>Nucleic Acids Research</em> 42 (D1): D699–704. <a href="https://doi.org/10.1093/nar/gkt1183">https://doi.org/10.1093/nar/gkt1183</a>.
+</div>
+<div id="ref-houbraken2011" class="csl-entry" role="listitem">
+Houbraken, J., J. C. Frisvad, and R. A. Samson. 2011. <span>“Fleming’s Penicillin Producing Strain Is Not <span class="nocase">Penicillium chrysogenum</span> but <span class="nocase">P. rubens</span>.”</span> <em>IMA Fungus</em> 2 (1): 87–95. <a href="https://doi.org/10.5598/imafungus.2011.02.01.12">https://doi.org/10.5598/imafungus.2011.02.01.12</a>.
+</div>
+<div id="ref-keller2019" class="csl-entry" role="listitem">
+Keller, Nancy P. 2019. <span>“Fungal Secondary Metabolism: Regulation, Function and Drug Discovery.”</span> <em>Nature Reviews Microbiology</em> 17 (3): 167–80. <a href="https://doi.org/10.1038/s41579-018-0121-1">https://doi.org/10.1038/s41579-018-0121-1</a>.
+</div>
+<div id="ref-kumar2019" class="csl-entry" role="listitem">
+Kumar, P., B. Singh, V. Thakur, et al. 2019. <span>“Hyper-Production of Taxol from <span class="nocase">Aspergillus fumigatus</span>, an Endophytic Fungus Isolated from <span>Taxus</span> Sp. Of the Northern Himalayan Region.”</span> <em>Biotechnology Reports</em> 24: e00395. <a href="https://doi.org/10.1016/j.btre.2019.e00395">https://doi.org/10.1016/j.btre.2019.e00395</a>.
+</div>
+<div id="ref-metzenberg1990" class="csl-entry" role="listitem">
+Metzenberg, R. L., and N. L. Glass. 1990. <span>“Mating Type and Mating Strategies in <span>Neurospora</span>.”</span> <em>BioEssays</em> 12 (2): 53–59. <a href="https://doi.org/10.1002/bies.950120202">https://doi.org/10.1002/bies.950120202</a>.
+</div>
+<div id="ref-rasko2005" class="csl-entry" role="listitem">
+Rasko, D. A., G. S. A. Myers, and J. Ravel. 2005. <span>“Visualization of Comparative Genomic Analyses by <span>BLAST</span> Score Ratio.”</span> <em>BMC Bioinformatics</em> 6: 2. <a href="https://doi.org/10.1186/1471-2105-6-2">https://doi.org/10.1186/1471-2105-6-2</a>.
+</div>
+<div id="ref-seenivasan2008" class="csl-entry" role="listitem">
+Seenivasan, A., S. Subhagar, R. Aravindan, and T. Viruthagiri. 2008. <span>“Microbial Production and Biomedical Applications of Lovastatin.”</span> <em>Indian Journal of Pharmaceutical Sciences</em> 70 (6): 701–9. <a href="https://doi.org/10.4103/0250-474X.49087">https://doi.org/10.4103/0250-474X.49087</a>.
+</div>
+<div id="ref-staben1990" class="csl-entry" role="listitem">
+Staben, C., and C. Yanofsky. 1990. <span>“<span class="nocase">Neurospora crassa</span> a Mating-Type Region.”</span> <em>Proceedings of the National Academy of Sciences</em> 87 (13): 4917–21. <a href="https://doi.org/10.1073/pnas.87.13.4917">https://doi.org/10.1073/pnas.87.13.4917</a>.
+</div>
+<div id="ref-strieker2010" class="csl-entry" role="listitem">
+Strieker, M., A. Tanović, and M. A. Marahiel. 2010. <span>“Nonribosomal Peptide Synthetases: Structures and Dynamics.”</span> <em>Current Opinion in Structural Biology</em> 20 (2): 234–40. <a href="https://doi.org/10.1016/j.sbi.2010.01.009">https://doi.org/10.1016/j.sbi.2010.01.009</a>.
+</div>
+</div>
 </section>
 <section id="continue-in-workbook" class="slide level2 center">
 <h2>Continue in Workbook</h2>
-<p><a href="module7.html" class="back-to-module">Back to Module 7 Workbook</a></p>
+<p>Follow step-by-step portal instructions, gene IDs, and annotation guides in the workbook.</p>
+<p><a href="module7.html" class="back-to-module">Back to Module 7 Workbook</a> <a href="pdf/module7-slides.pdf" class="back-to-module pdf-btn">Download Slides PDF</a></p>
 
 </section></section>
     </div>
@@ -485,9 +535,9 @@ Carlos C. Goller
         // The "normal" size of the presentation, aspect ratio will be preserved
         // when the presentation is scaled to fit different resolutions. Can be
         // specified using percentage units.
-        width: 1050,
+        width: 1280,
 
-        height: 700,
+        height: 720,
 
         // Factor of the display size that should remain empty around the content
         margin: 0.1,
@@ -518,6 +568,124 @@ Carlos C. Goller
           RevealZoom
         ]
       });
+    </script>
+    <script>
+      (function () {
+        function cloneLogosIntoPdfPages() {
+          if (!window.location.search.includes('print-pdf')) return;
+          var origLogo = document.querySelector('img.slide-logo');
+          if (!origLogo) return;
+          var src = origLogo.getAttribute('src');
+          document.querySelectorAll('.reveal .pdf-page').forEach(function (pdfPage) {
+            if (pdfPage.querySelector('img.slide-logo')) return;
+            var clone = document.createElement('img');
+            clone.src = src;
+            clone.className = 'slide-logo pdf-page-logo';
+            clone.setAttribute('alt', "BSC 495: The Hidden World's Code logo");
+            pdfPage.appendChild(clone);
+          });
+        }
+
+        function enhanceSlidesAccessibility() {
+          // Ensure brand logo has meaningful alternative text
+          document.querySelectorAll('img.slide-logo').forEach(function (img) {
+            img.setAttribute('alt', "BSC 495: The Hidden World's Code logo");
+          });
+
+          // Fix RevealJS slide menu plugin accessible name and focusable scrollable panel
+          document.querySelectorAll('.slide-menu-button a').forEach(function (a) {
+            a.setAttribute('role', 'button');
+            if (!a.getAttribute('aria-label')) {
+              a.setAttribute('aria-label', 'Open slide menu');
+            }
+          });
+
+          document.querySelectorAll('.slide-menu-panel').forEach(function (panel) {
+            if (!panel.hasAttribute('tabindex')) {
+              panel.setAttribute('tabindex', '0');
+            }
+            if (!panel.getAttribute('aria-label')) {
+              panel.setAttribute('aria-label', 'Slide navigation menu');
+            }
+          });
+
+          // Ensure table headers declare column scope
+          document.querySelectorAll('.reveal table thead th').forEach(function (th) {
+            if (!th.hasAttribute('scope')) {
+              th.setAttribute('scope', 'col');
+            }
+          });
+
+          // Ensure external links open safely and announce new tab behavior
+          document.querySelectorAll('.reveal a[href^="http"]').forEach(function (link) {
+            try {
+              var url = new URL(link.href, window.location.href);
+              if (url.origin !== window.location.origin) {
+                link.setAttribute('target', '_blank');
+                link.setAttribute('rel', 'noopener noreferrer');
+                if (!link.querySelector('.sr-new-tab-note')) {
+                  var note = document.createElement('span');
+                  note.className = 'visually-hidden sr-new-tab-note';
+                  note.textContent = ' (opens in new tab)';
+                  link.appendChild(note);
+                }
+              }
+            } catch (_err) {
+              // Ignore malformed URLs
+            }
+          });
+
+          // Label RevealJS navigation controls and slide container if present
+          var revealEl = document.querySelector('.reveal');
+          if (revealEl && !revealEl.hasAttribute('aria-label')) {
+            revealEl.setAttribute('aria-label', document.title || 'Module presentation slides');
+          }
+
+          document.querySelectorAll('.reveal .slide-number a').forEach(function (a) {
+            if (!a.hasAttribute('aria-label')) {
+              a.setAttribute('aria-label', 'Slide number');
+            }
+          });
+
+          // Ensure print-pdf mode disables animations and clones logo onto each page
+          if (window.location.search.includes('print-pdf') && revealEl) {
+            revealEl.classList.add('pdf-export');
+            cloneLogosIntoPdfPages();
+          }
+
+          // Label each slide section clearly for assistive technologies
+          document.querySelectorAll('.reveal .slides section').forEach(function (sec, idx) {
+            if (!sec.hasAttribute('aria-label')) {
+              var heading = sec.querySelector('h1, h2, h3, h4');
+              var label = heading
+                ? heading.textContent.replace(/\s+/g, ' ').trim()
+                : 'Slide ' + (idx + 1);
+              if (label) {
+                sec.setAttribute('aria-label', label);
+              }
+            }
+          });
+        }
+
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', enhanceSlidesAccessibility);
+        } else {
+          enhanceSlidesAccessibility();
+        }
+
+        window.addEventListener('load', function () {
+          enhanceSlidesAccessibility();
+          if (window.Reveal && typeof window.Reveal.on === 'function') {
+            window.Reveal.on('ready', function () {
+              enhanceSlidesAccessibility();
+              setTimeout(cloneLogosIntoPdfPages, 150);
+            });
+            window.Reveal.on('pdf-ready', cloneLogosIntoPdfPages);
+            window.Reveal.on('slidechanged', enhanceSlidesAccessibility);
+          }
+          setTimeout(cloneLogosIntoPdfPages, 500);
+        });
+      })();
     </script>
     <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {

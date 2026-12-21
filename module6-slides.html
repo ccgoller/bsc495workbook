@@ -6,8 +6,8 @@
 <script src="module6-slides_files/libs/quarto-html/tippy.umd.min.js"></script>
 <link href="module6-slides_files/libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="module6-slides_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="module6-slides_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.11.9">
+<link href="module6-slides_files/libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.10">
 
   <meta name="author" content="Carlos C. Goller">
   <title>Module 6: Sample Submission</title>
@@ -34,7 +34,26 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
-  </style>
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
   <link rel="stylesheet" href="module6-slides_files/libs/revealjs/dist/theme/quarto-00ad5a49dff614330cd349bcec985ec3.css">
   <link rel="stylesheet" href="module-slides.css">
   <link href="module6-slides_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
@@ -52,7 +71,6 @@
     }
     .reveal .slide:not(.center) {
       height: 100%;
-      overflow-y: auto;
     }
     .reveal .slide.scrollable {
       overflow-y: auto;
@@ -134,7 +152,7 @@
   <div class="reveal">
     <div class="slides">
 
-<section id="title-slide" class="quarto-title-block center">
+<section id="title-slide" data-background-color="#4156A1" class="quarto-title-block center">
   <h1 class="title">Module 6: Sample Submission</h1>
   <p class="subtitle">BSC 495 — The Hidden World’s Code</p>
 
@@ -147,89 +165,96 @@ Carlos C. Goller
 </div>
 
 </section>
+<section id="overview" class="slide level2">
+<h2>Overview</h2>
+<p>Module 6 outlines the <strong>Myco-Ed Sample Submission SOP</strong> <span class="citation" data-cites="branco2025 mycoed2025">(<a href="#/references" role="doc-biblioref" onclick="">Branco et al. 2025</a>; <a href="#/references" role="doc-biblioref" onclick="">Honan et al. 2025</a>)</span> for shipping dried fungal biomass to:</p>
+<ul>
+<li><strong>AGI</strong> — Arizona Genomics Institute (University of Arizona) for <strong>HMW DNA extraction</strong></li>
+<li><strong>JGI</strong> — DOE Joint Genome Institute for <strong>whole-genome sequencing</strong> (Proposal <strong><code>DS 509937</code></strong>)</li>
+</ul>
+</section>
 <section>
-<section id="module-6-sample-submission" class="title-slide slide level1 unnumbered center">
-<h1>Module 6: Sample Submission</h1>
-<div class="callout callout-tip callout-titled callout-style-default">
+<section id="module-6.1" class="title-slide slide level1 center" data-background-color="#4156A1">
+<h1>Module 6.1</h1>
+<p><span class="divider-subtitle">Submission SOP &amp; DNA Extraction</span></p>
+</section>
+<section id="pre-submission-checklist-steps-15" class="slide level2">
+<h2>Pre-Submission Checklist (Steps 1–5)</h2>
+<ol type="1">
+<li>Create a <strong>JGI Single Sign-On</strong> account</li>
+<li>Email <strong>live-tissue photos</strong> before collection to <code>JTALAG@email.arizona.edu</code> and <code>kwbarry@lbl.gov</code></li>
+<li>Make a copy of the <strong>Myco-Ed Metadata Form</strong> → rename <code>[University][Instructor][MycoEd Metadata][Date]</code></li>
+<li>Fill in course header: instructor, institution, ship date, proposal <strong><code>DS 509937</code></strong></li>
+<li>Complete <strong>one row per tube</strong> — use naming convention: <code>[University][Plant][Plant tissue] Metagenome [Sample ID]</code></li>
+</ol>
+<div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
-<p><strong>📽️ Open Slides</strong></p>
+<p><strong>Note</strong></p>
 </div>
 <div class="callout-content">
-<p><a href="module6-slides.html">Open Module 6 Slides</a></p>
+<p>Leave <strong>gray columns (<code>B</code>, <code>D</code>)</strong> for JGI and <strong>yellow columns (<code>X</code>–<code>AF</code>)</strong> for AGI post-extraction QC data.</p>
 </div>
 </div>
 </div>
 </section>
-<section id="module-6.1-myco-ed-sample-submission-sop" class="slide level2 scrollable">
-<h2>Module 6.1 – Myco-Ed Sample Submission SOP</h2>
-<h3 id="overview">Overview</h3>
-<p>Use this document to submit fungal samples to Arizona Genomics Institute (AGI) for DNA extraction.</p>
-<h3 id="definitions">Definitions</h3>
+<section id="approval-shipping-steps-67" class="slide level2">
+<h2>Approval &amp; Shipping (Steps 6–7)</h2>
+<div class="columns">
+<div class="column" style="width:52%;">
+<p><strong>Email Approval</strong></p>
 <ul>
-<li>JGI = Joint Genomics Institute</li>
-<li>AGI = Arizona Genome Institute</li>
+<li>Export completed sheet as <strong>Excel (<code>.xlsx</code>)</strong></li>
+<li>Email to <code>jtalag@ag.arizona.edu</code> &amp; <code>kwbarry@lbl.gov</code></li>
+<li>Subject: <code>MyCoEd 509937 [Professor][University] Sample Submission</code></li>
+<li>Wait for confirmation before shipping</li>
+<li>Send <strong>FedEx tracking #</strong> upon pickup</li>
 </ul>
-<h3 id="associated-documents">Associated Documents</h3>
-<p>MycoEd Metadata Form</p>
-<h3 id="process-steps">Process Steps</h3>
+</div><div class="column" style="width:48%;">
+<p><strong>Shipping Packet</strong></p>
+<ul>
+<li>Include <strong>landscape printout</strong> of metadata form inside box</li>
+<li>Ship to: &gt; Jayson Talag<br>
+&gt; 1657 E. Helen St.<br>
+&gt; University of Arizona<br>
+&gt; Tucson, AZ 85721, USA<br>
+&gt; Ph: 520-626-9596</li>
+</ul>
+</div></div>
+</section>
+<section id="agi-high-molecular-weight-dna-extraction" class="slide level2">
+<h2>AGI High-Molecular-Weight DNA Extraction</h2>
+<p>Modified <strong>CTAB</strong> extraction method <span class="citation" data-cites="doyle1987">(<a href="#/references" role="doc-biblioref" onclick="">Doyle and Doyle 1987</a>)</span> performed at AGI <span class="citation" data-cites="mycoed2025">(<a href="#/references" role="doc-biblioref" onclick="">Honan et al. 2025</a>)</span>:</p>
 <ol type="1">
-<li>Create a JGI Single Sign on Account</li>
-<li>Email photos of the live tissue you intend to send AGI before collection to JTALAG@email.arizona.edu and kwbarry@lbl.gov.</li>
-<li>Make a copy of the MycoEd Metadata Form
-<ol type="a">
-<li>Click on MycoEd Metadata Form link</li>
-<li>Under file, select Make a Copy</li>
-<li>Rename your new copy [University][Instructor Last Name][MycoEd Metadata][Date]</li>
-</ol></li>
-<li>Fill out your copy of the MycoEd Metadata Form
-<ol type="a">
-<li>Professor is the instructor for the class and their email address</li>
-<li>Name of the University/Institution is your University/Institution</li>
-<li>Date submitted/shipped is the date you ship the samples to AGI</li>
-<li>JGI proposal name &amp; number is DS 509937 (already provided)</li>
-</ol></li>
-<li>Fill out Sample Table
-<ol type="a">
-<li>Enter requested metadata into the table</li>
-<li>Use one row per sample/tube</li>
-<li>Insert additional rows if needed</li>
-<li>Columns with gray field headers, B and D, will be filled out by JGI</li>
-<li>For Column C, Sample Name - please use below convention for naming: [University][Plant][Plant tissue] Metagenome [Sample ID]</li>
-<li>Column G is only needed if you are sending more than 22 samples</li>
-<li>Student is the full name of student that collected the sample and their email address</li>
-<li>Columns with Yellow Header, X-AF, will be filled out by AGI after DNA extraction</li>
-</ol></li>
-<li>Email form to AGI &amp; JGI
-<ol type="a">
-<li>Once all required metadata is provided, download a copy to excel</li>
-<li>Email a copy to Jayson at (jtalag@ag.arizona.edu ) and Kerrie (kwbarry@lbl.gov).</li>
-<li>Include in the subject line of your email “MyCoEd 509937” [Professor’s Name][University/Institution] “Sample Submission”</li>
-<li>Include in your email your name, your college/university, the exact name of your samples (column D) that are ready to ship to AGI (and the rows in this sheet).</li>
-<li>Wait for approval/confirmation from AGI &amp; JGI.
-<ol type="i">
-<li>If needed make requested changed and email updated copy</li>
-</ol></li>
-</ol></li>
-<li>Prepare samples for shipment
-<ol type="a">
-<li><ol type="A">
-<li>Print out (in Landscape orientation) the paper copy of the Myco-Ed Metadata Form and put it with the shipment and also email the completed sheet to: JTALAG@email.arizona.edu, and kwbarry@lbl.gov</li>
-</ol></li>
-<li>Email FEDEX tracking # when your shipment is picked up.</li>
-<li>Ship samples to Jayson Talag 1657 E. Helen St. The University of Arizona Tucson, AZ 85721 United States Ph: 520-626-9596</li>
-</ol></li>
+<li>Grind flash-frozen biomass in liquid nitrogen with frozen mortar</li>
+<li>Extract gently in <strong>2% CTAB buffer</strong> (proteinase K, PVP-40, β-mercaptoethanol), <strong>50 °C for 30–60 min</strong></li>
+<li>Treat supernatant with <strong>200 µL 50 mM PMSF</strong> (10 min, room temp)</li>
+<li>Extract twice with <strong>24:1 chloroform : isoamyl alcohol</strong></li>
+<li>Precipitate with <strong>1/10 vol 3 M NaOAc + isopropanol</strong>; wash <strong>70% EtOH</strong>; RNase-treat</li>
+<li>QC via <strong>NanoDrop</strong> (purity), <strong>Qubit HS</strong> (concentration), and <strong>Femto Pulse</strong> (fragment size)</li>
 </ol>
-<h3 id="high-molecular-dna-extraction-protocol">High Molecular DNA Extraction Protocol</h3>
-<p>The AGI uses the following high molecular DNA extraction protocol:</p>
-<p>High molecular weight DNA is extracted from (biomass) using the protocol of <span class="citation" data-cites="doyle1987">@doyle1987</span> with minor modifications. Flash-frozen biomass is ground to a fine powder in a frozen mortar with liquid nitrogen followed by very gentle extraction in 2% CTAB buffer (that includes proteinase K, PVP-40 and beta-mercaptoethanol) for 30min to 1h at 50 °C. After centrifugation, the supernatant is transferred to a new tube, treated with 200ul 50mM PSMF for 10 minutes at room temperature then gently extracted twice with 24:1 Chloroform : Isoamyl alcohol. The upper phase is transferred to a new tube and 1/10th volume 3 M Sodium acetate is added, gently mixed, and DNA precipitated with iso-propanol. DNA precipitate is collected by centrifugation, washed with 70% ethanol, air dried for 5-10 minutes and dissolved thoroughly in elution buffer at room temperature followed by RNAse treatment. DNA purity is measured with Nanodrop, DNA concentration measured with Qubit HS kit (Invitrogen) and DNA size is validated by Femto Pulse System (Agilent).</p>
+</section>
+<section id="references" class="slide level2 smaller scrollable">
+<h2>References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-branco2025" class="csl-entry" role="listitem">
+Branco, S., P. G. Avis, K. Barry, et al. 2025. <span>“<span>Myco-Ed</span>: Mycological Curriculum for Education and Discovery.”</span> <em>PLOS Pathogens</em> 21 (7): e1013303. <a href="https://doi.org/10.1371/journal.ppat.1013303">https://doi.org/10.1371/journal.ppat.1013303</a>.
+</div>
+<div id="ref-doyle1987" class="csl-entry" role="listitem">
+Doyle, J. J., and J. L. Doyle. 1987. <span>“A Rapid <span>DNA</span> Isolation Procedure for Small Quantities of Fresh Leaf Tissue.”</span> <em>Phytochemical Bulletin</em> 19 (1): 11–15.
+</div>
+<div id="ref-mycoed2025" class="csl-entry" role="listitem">
+Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Booklet</em>. Protocols.io. <a href="https://doi.org/10.17504/protocols.io.rm7vzqd5xvx1/v1">https://doi.org/10.17504/protocols.io.rm7vzqd5xvx1/v1</a>.
+</div>
+</div>
 </section>
 <section id="continue-in-workbook" class="slide level2 center">
 <h2>Continue in Workbook</h2>
-<p><a href="module6.html" class="back-to-module">Back to Module 6 Workbook</a></p>
+<p>Copy exact email links, column definitions, and shipping instructions from the workbook.</p>
+<p><a href="module6.html" class="back-to-module">Back to Module 6 Workbook</a> <a href="pdf/module6-slides.pdf" class="back-to-module pdf-btn">Download Slides PDF</a></p>
 
 </section></section>
     </div>
@@ -414,9 +439,9 @@ Carlos C. Goller
         // The "normal" size of the presentation, aspect ratio will be preserved
         // when the presentation is scaled to fit different resolutions. Can be
         // specified using percentage units.
-        width: 1050,
+        width: 1280,
 
-        height: 700,
+        height: 720,
 
         // Factor of the display size that should remain empty around the content
         margin: 0.1,
@@ -447,6 +472,124 @@ Carlos C. Goller
           RevealZoom
         ]
       });
+    </script>
+    <script>
+      (function () {
+        function cloneLogosIntoPdfPages() {
+          if (!window.location.search.includes('print-pdf')) return;
+          var origLogo = document.querySelector('img.slide-logo');
+          if (!origLogo) return;
+          var src = origLogo.getAttribute('src');
+          document.querySelectorAll('.reveal .pdf-page').forEach(function (pdfPage) {
+            if (pdfPage.querySelector('img.slide-logo')) return;
+            var clone = document.createElement('img');
+            clone.src = src;
+            clone.className = 'slide-logo pdf-page-logo';
+            clone.setAttribute('alt', "BSC 495: The Hidden World's Code logo");
+            pdfPage.appendChild(clone);
+          });
+        }
+
+        function enhanceSlidesAccessibility() {
+          // Ensure brand logo has meaningful alternative text
+          document.querySelectorAll('img.slide-logo').forEach(function (img) {
+            img.setAttribute('alt', "BSC 495: The Hidden World's Code logo");
+          });
+
+          // Fix RevealJS slide menu plugin accessible name and focusable scrollable panel
+          document.querySelectorAll('.slide-menu-button a').forEach(function (a) {
+            a.setAttribute('role', 'button');
+            if (!a.getAttribute('aria-label')) {
+              a.setAttribute('aria-label', 'Open slide menu');
+            }
+          });
+
+          document.querySelectorAll('.slide-menu-panel').forEach(function (panel) {
+            if (!panel.hasAttribute('tabindex')) {
+              panel.setAttribute('tabindex', '0');
+            }
+            if (!panel.getAttribute('aria-label')) {
+              panel.setAttribute('aria-label', 'Slide navigation menu');
+            }
+          });
+
+          // Ensure table headers declare column scope
+          document.querySelectorAll('.reveal table thead th').forEach(function (th) {
+            if (!th.hasAttribute('scope')) {
+              th.setAttribute('scope', 'col');
+            }
+          });
+
+          // Ensure external links open safely and announce new tab behavior
+          document.querySelectorAll('.reveal a[href^="http"]').forEach(function (link) {
+            try {
+              var url = new URL(link.href, window.location.href);
+              if (url.origin !== window.location.origin) {
+                link.setAttribute('target', '_blank');
+                link.setAttribute('rel', 'noopener noreferrer');
+                if (!link.querySelector('.sr-new-tab-note')) {
+                  var note = document.createElement('span');
+                  note.className = 'visually-hidden sr-new-tab-note';
+                  note.textContent = ' (opens in new tab)';
+                  link.appendChild(note);
+                }
+              }
+            } catch (_err) {
+              // Ignore malformed URLs
+            }
+          });
+
+          // Label RevealJS navigation controls and slide container if present
+          var revealEl = document.querySelector('.reveal');
+          if (revealEl && !revealEl.hasAttribute('aria-label')) {
+            revealEl.setAttribute('aria-label', document.title || 'Module presentation slides');
+          }
+
+          document.querySelectorAll('.reveal .slide-number a').forEach(function (a) {
+            if (!a.hasAttribute('aria-label')) {
+              a.setAttribute('aria-label', 'Slide number');
+            }
+          });
+
+          // Ensure print-pdf mode disables animations and clones logo onto each page
+          if (window.location.search.includes('print-pdf') && revealEl) {
+            revealEl.classList.add('pdf-export');
+            cloneLogosIntoPdfPages();
+          }
+
+          // Label each slide section clearly for assistive technologies
+          document.querySelectorAll('.reveal .slides section').forEach(function (sec, idx) {
+            if (!sec.hasAttribute('aria-label')) {
+              var heading = sec.querySelector('h1, h2, h3, h4');
+              var label = heading
+                ? heading.textContent.replace(/\s+/g, ' ').trim()
+                : 'Slide ' + (idx + 1);
+              if (label) {
+                sec.setAttribute('aria-label', label);
+              }
+            }
+          });
+        }
+
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', enhanceSlidesAccessibility);
+        } else {
+          enhanceSlidesAccessibility();
+        }
+
+        window.addEventListener('load', function () {
+          enhanceSlidesAccessibility();
+          if (window.Reveal && typeof window.Reveal.on === 'function') {
+            window.Reveal.on('ready', function () {
+              enhanceSlidesAccessibility();
+              setTimeout(cloneLogosIntoPdfPages, 150);
+            });
+            window.Reveal.on('pdf-ready', cloneLogosIntoPdfPages);
+            window.Reveal.on('slidechanged', enhanceSlidesAccessibility);
+          }
+          setTimeout(cloneLogosIntoPdfPages, 500);
+        });
+      })();
     </script>
     <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {

@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -27,7 +27,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -47,14 +66,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-a458ab7ecb5fe874abb54ddc106601a9.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-7fe555d854e8980bd564935dcf13452d.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-a458ab7ecb5fe874abb54ddc106601a9.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-b0f41271549f2685acc36611f5a0d3ff.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-389bd37d0d59b3dee671af37f51d053d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-b0f41271549f2685acc36611f5a0d3ff.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-d8116e00d6a1d50f70e16f7192c731d9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f60d1d792196c9a88b729d17599d5889.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-d8116e00d6a1d50f70e16f7192c731d9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -81,7 +100,40 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400;1,700&amp;display=swap" rel="stylesheet">
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 </head>
 
@@ -276,10 +328,57 @@ ul.task-list li input[type="checkbox"] {
 </i> 
 <span class="menu-text">Home</span></a>
   </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-modules" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Modules</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-modules">    
+        <li>
+    <a class="dropdown-item" href="./module0.html">
+ <span class="dropdown-text">Module 0: Getting Started</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module1.html">
+ <span class="dropdown-text">Module 1: Fungal Sampling</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module2.html">
+ <span class="dropdown-text">Module 2: Fungal Isolation</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module3.html">
+ <span class="dropdown-text">Module 3: Phenotypic Assays</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module4.html">
+ <span class="dropdown-text">Module 4: DNA Sequencing</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module5.html">
+ <span class="dropdown-text">Module 5: Tissue Preparation</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module6.html">
+ <span class="dropdown-text">Module 6: Sample Submission</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module7.html">
+ <span class="dropdown-text">Module 7: Genomic Analyses</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./glossary.html"> 
+<span class="menu-text">Glossary</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./references.html"> 
+<span class="menu-text">References</span></a>
+  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/BSC495-HWC"> <i class="bi bi-github" role="img" aria-label="GitHub">
+    <a class="nav-link" href="https://github.com/BSC495-HWC"> <i class="bi bi-github" role="img" aria-label="BSC 495 GitHub Organization">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
@@ -293,12 +392,6 @@ ul.task-list li input[type="checkbox"] {
             <a class="dropdown-item quarto-navbar-tools-item" href="./BSC-495--The-Hidden-World-s-Code.pdf">
               <i class="bi bi-file-pdf pe-1"></i>
             Download PDF
-            </a>
-          </li>
-          <li>
-            <a class="dropdown-item quarto-navbar-tools-item" href="./BSC-495--The-Hidden-World-s-Code.epub">
-              <i class="bi bi-journal pe-1"></i>
-            Download ePub
             </a>
           </li>
           <li>
@@ -319,7 +412,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./module4.html">Module 4: DNA Sequencing</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./module0.html">Laboratory Modules</a></li><li class="breadcrumb-item"><a href="./module4.html">Module 4: DNA Sequencing</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -331,8 +424,8 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Section">
     <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
       <a href="./index.html" class="sidebar-logo-link">
-      <img src="./BSC495logo-transparent.png" alt="The Hidden World's Code" class="sidebar-logo light-content py-0 d-lg-inline d-none">
-      <img src="./BSC495logo-transparent.png" alt="The Hidden World's Code" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      <img src="./BSC495logo-transparent.png" alt="BSC 495: The Hidden World's Code course logo" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./BSC495logo-transparent.png" alt="BSC 495: The Hidden World's Code course logo" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
       </a>
       </div>
     <div class="sidebar-menu-container"> 
@@ -349,78 +442,94 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Introduction</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Laboratory Modules</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./module0.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Module 0: Getting Started and Data Management</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./module1.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Module 1: Fungal Sampling</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./module2.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Module 2: Fungal Isolation</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./module3.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Module 3: Phenotypic Assays</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./module4.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text">Module 4: DNA Sequencing</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./module5.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Module 5: Tissue Preparation</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./module6.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Module 6: Sample Submission</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./module7.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Module 7: Genomic Analyses</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Course Resources</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./summary.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Summary</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./about.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Carlos C. Goller</span></span></a>
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">About the Author</span></span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./glossary.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Glossary</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./references.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">References</span></a>
   </div>
 </li>
+      </ul>
+  </li>
     </ul>
     </div>
 </nav>
@@ -428,7 +537,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">Table of contents</h2>
+    <h2 id="toc-title">On this page</h2>
    
   <ul>
   <li><a href="#module-4.1-lab-prep-overview" id="toc-module-4.1-lab-prep-overview" class="nav-link active" data-scroll-target="#module-4.1-lab-prep-overview">Module 4.1 – Lab Prep Overview</a>
@@ -460,7 +569,7 @@ ul.task-list li input[type="checkbox"] {
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<header id="title-block-header" class="quarto-title-block default">
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./module0.html">Laboratory Modules</a></li><li class="breadcrumb-item"><a href="./module4.html">Module 4: DNA Sequencing</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Module 4: DNA Sequencing</h1>
 </div>
@@ -479,18 +588,8 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>📽️ Open Slides
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><a href="module4-slides.html">Open Module 4 Slides</a></p>
-</div>
+<div class="module-resource-bar" role="region" aria-label="Module 4 slides and PDF downloads">
+<p><span class="module-resource-label">Module 4 Resources:</span> <a href="module4-slides.html" class="resource-pill resource-pill-primary">Open Slides (HTML)</a> <a href="pdf/module4-slides.pdf" class="resource-pill">Slides PDF</a> <a href="pdf/module4.pdf" class="resource-pill resource-pill-green">Module PDF</a></p>
 </div>
 <section id="module-4.1-lab-prep-overview" class="level2">
 <h2 class="anchored" data-anchor-id="module-4.1-lab-prep-overview">Module 4.1 – Lab Prep Overview</h2>
@@ -505,7 +604,7 @@ ul.task-list li input[type="checkbox"] {
 <li><label><input type="checkbox">Thermal cycler</label></li>
 <li><label><input type="checkbox">Vortex</label></li>
 <li><label><input type="checkbox">Centrifuge for <a href="./glossary.html#gloss-pcr">PCR</a> and microfuge tubes</label></li>
-<li><label><input type="checkbox">Heat block/thermomixer for 1.5-2.0 ml microfuge tubes</label></li>
+<li><label><input type="checkbox">Heat block/thermomixer for 1.5–2.0 mL microfuge tubes</label></li>
 <li><label><input type="checkbox">1.5 mL microcentrifuge tubes (Eppendorf DNA LoBind)</label></li>
 <li><label><input type="checkbox">0.2 mL PCR tubes</label></li>
 <li><label><input type="checkbox">Microfuge and PCR tube racks</label></li>
@@ -514,43 +613,43 @@ ul.task-list li input[type="checkbox"] {
 <li><label><input type="checkbox">MetaPolyzyme, DNA free (Millipore Sigma, MAC4LDF-5X1VL)</label></li>
 <li><label><input type="checkbox">Q5® High-Fidelity 2X Master Mix (New England BioLabs, M0492)</label></li>
 <li><label><input type="checkbox">TE Buffer</label></li>
-<li><label><input type="checkbox"><a href="./glossary.html#gloss-ctab">CTAB</a> solution (100 ml, Promega, MC1411)</label></li>
+<li><label><input type="checkbox"><a href="./glossary.html#gloss-ctab">CTAB</a> solution (100 mL, Promega, MC1411)</label></li>
 <li><label><input type="checkbox">Parafilm</label></li>
-<li><label><input type="checkbox">70% ETOH</label></li>
-<li><label><input type="checkbox">1-10, 20-200, and 100-1000 µL micropipettors</label></li>
-<li><label><input type="checkbox">1-10, 20-200, and 100-1000 µL micropipette tips (preferably filtered)</label></li>
+<li><label><input type="checkbox">70% EtOH</label></li>
+<li><label><input type="checkbox">1–10, 20–200, and 100–1000 µL micropipettors</label></li>
+<li><label><input type="checkbox">1–10, 20–200, and 100–1000 µL micropipette tips (preferably filtered)</label></li>
 <li><label><input type="checkbox">Kimwipes and/or paper towels</label></li>
-<li><label><input type="checkbox">PCR <a href="./glossary.html#gloss-primer">primers</a> (ITS1f, ITS4, 5.8SR, fITS7) ordered from Integrated DNA Technologies (IDT) or similar supplier, normalized to 100 µM in TE buffer. The following primers are commonly used for fungal DNA barcoding:</label>
+<li><label><input type="checkbox">PCR <a href="./glossary.html#gloss-primer">primers</a> (ITS1f <span class="citation" data-cites="gardes1993">(<a href="references.html#ref-gardes1993" role="doc-biblioref">Gardes and Bruns 1993</a>)</span>, ITS4 <span class="citation" data-cites="white1990">(<a href="references.html#ref-white1990" role="doc-biblioref">White et al. 1990</a>)</span>, 5.8SR <span class="citation" data-cites="vilgalys1990">(<a href="references.html#ref-vilgalys1990" role="doc-biblioref">Vilgalys and Hester 1990</a>)</span>, fITS7 <span class="citation" data-cites="ihrmark2012">(<a href="references.html#ref-ihrmark2012" role="doc-biblioref">Ihrmark et al. 2012</a>)</span>) ordered from Integrated DNA Technologies (IDT) or similar supplier, normalized to 100 µM in TE buffer. The following primers are commonly used for fungal DNA barcoding <span class="citation" data-cites="schoch2012">(<a href="references.html#ref-schoch2012" role="doc-biblioref">Schoch et al. 2012</a>)</span>:</label>
 <ul>
-<li>ITS1f: 5’-CTTGGTCATTTAGAGGAAGTAA-3’</li>
-<li>ITS4: 5’-TCCTCCGCTTATTGATATGC-3’</li>
+<li>ITS1f: 5’-CTTGGTCATTTAGAGGAAGTAA-3’ <span class="citation" data-cites="gardes1993">(<a href="references.html#ref-gardes1993" role="doc-biblioref">Gardes and Bruns 1993</a>)</span></li>
+<li>ITS4: 5’-TCCTCCGCTTATTGATATGC-3’ <span class="citation" data-cites="white1990">(<a href="references.html#ref-white1990" role="doc-biblioref">White et al. 1990</a>)</span></li>
 </ul></li>
-<li><label><input type="checkbox">Q5® Hot Start High-Fidelity 2X Master Mix - 100 reactions(New England BioLabs, M0494S)</label></li>
+<li><label><input type="checkbox">Q5® Hot Start High-Fidelity 2X Master Mix - 100 reactions (New England BioLabs, M0494S)</label></li>
 <li><label><input type="checkbox">PCR water (New England BioLabs, B1500S)</label></li>
 <li><label><input type="checkbox">Exo-CIP Rapid PCR Cleanup Kit - 100 reactions (New England BioLabs, E1050S)</label></li>
 <li><label><input type="checkbox">E-Gel system with 1.2% agarose gels (ThermoFisher, G4010010) or similar <a href="./glossary.html#gloss-gel">gel electrophoresis</a> system</label></li>
 <li><label><input type="checkbox">E-Gel™ 1kb Plus DNA Ladder (ThermoFisher, 10488018) or similar DNA ladder</label></li>
 <li><label><input type="checkbox">E-Gel™ Loading Dye (ThermoFisher, 10488100)</label></li>
-<li><label><input type="checkbox">DNA quantification system (for example, Qubit Fluorometer with dsDNA HS Assay Kit, ThermoFisher, Q32851)</label></li>
-<li><label><input type="checkbox">Access to Sanger sequencing services (for example, Genewiz, Eurofins, Eton, or similar provider).</label></li>
+<li><label><input type="checkbox">DNA quantification system (for example, <a href="./glossary.html#gloss-qubit">Qubit Fluorometer</a> with dsDNA HS Assay Kit, ThermoFisher, Q32851)</label></li>
+<li><label><input type="checkbox">Access to <a href="./glossary.html#gloss-sanger">Sanger sequencing</a> services (for example, Genewiz, Eurofins, Eton, or similar provider)</label></li>
 <li><label><input type="checkbox">Rapid Barcoding Kit v14 (Oxford Nanopore Technologies), SQK-RBK114.24 or similar kit for long-read sequencing (optional)</label></li>
 <li><label><input type="checkbox">MinION sequencing device</label></li>
 <li><label><input type="checkbox">MinION flow cells (R10.4.1 or similar, Oxford Nanopore Technologies, FLO-MIN114)</label></li>
-<li><label><input type="checkbox">Ultrapure BSA 50 mg/ml (ThermoFisher, AM2616) for long-read sequencing</label></li>
+<li><label><input type="checkbox">Ultrapure BSA 50 mg/mL (ThermoFisher, AM2616) for long-read sequencing</label></li>
 <li><label><input type="checkbox">1.5 mL microcentrifuge tubes (Eppendorf DNA LoBind) for long-read sequencing</label></li>
-<li><label><input type="checkbox">Magnetic rack for 1.5ml microcentrifuge tubes (for example, ThermoFisher DynaMag-2, 12321D) for long-read sequencing</label></li>
+<li><label><input type="checkbox">Magnetic rack for 1.5 mL microcentrifuge tubes (for example, ThermoFisher DynaMag-2, 12321D) for long-read sequencing</label></li>
 <li><label><input type="checkbox">Nuclease-free water and 100% ethanol to prepare 80% ethanol for long-read sequencing</label></li>
 </ul>
 <p><strong>Dilute and Prepare PCR Primers</strong></p>
 <ul class="task-list">
 <li><label><input type="checkbox">Verify the primers are correct and received at 100 µM. Label the tubes as “Primer Stocks.”</label></li>
 <li><label><input type="checkbox">Label the tube according to the primer being added.</label></li>
-<li><label><input type="checkbox">Make 10 µM working stocks by diluting 20 µl of primer stock into 180 µl nuclease water.</label></li>
+<li><label><input type="checkbox">Make 10 µM working stocks by diluting 20 µL of primer stock into 180 µL nuclease-free water.</label></li>
 </ul>
 <p><strong>Prepare Metapolyzyme and DNA Extraction Reagents</strong></p>
 <ul class="task-list">
-<li><label><input type="checkbox">Dissolve Metapolyzyme vial in 100 µl of DNA-free PBS. Note that 10 µl of metapolyzyme is used per sample. You may need more than one vial.</label></li>
-<li><label><input type="checkbox">Distribute spin columns, Lo-bind tubes, collection tubes, TE buffer, PBS, and elution buffer to each group (enough for the number of samples per group)</label></li>
+<li><label><input type="checkbox">Dissolve Metapolyzyme vial in 100 µL of DNA-free PBS. Note that 10 µL of metapolyzyme is used per sample. You may need more than one vial.</label></li>
+<li><label><input type="checkbox">Distribute spin columns, Lo-bind tubes, collection tubes, TE buffer, PBS, and elution buffer to each group (enough for the number of samples per group).</label></li>
 <li><label><input type="checkbox">Prepare gel electrophoresis systems, loading dye, and DNA ladder as needed.</label></li>
 <li><label><input type="checkbox">Prepare PCR cleanup or NEB Exo-CIP™ Rapid PCR Cleanup Kit.</label></li>
 <li><label><input type="checkbox">Prepare materials for Sanger sequencing.</label></li>
@@ -563,21 +662,27 @@ ul.task-list li input[type="checkbox"] {
 <h2 class="anchored" data-anchor-id="module-4.2-its-amplification-for-sanger-sequencing">Module 4.2 – ITS Amplification for Sanger Sequencing</h2>
 <section id="purpose" class="level3">
 <h3 class="anchored" data-anchor-id="purpose">Purpose</h3>
-<p>The purpose of this module is to identify fungal isolates using the Internal Transcribed Spacer <strong>(ITS)</strong> rDNA region, also known as the fungal barcode. You will extract genomic DNA (gDNA) from your isolates, amplify the <a href="./glossary.html#gloss-its">ITS</a> rDNA using polymerase chain reaction (PCR), clean the PCR product, Sanger sequence the PCR product, and use the DNA sequence to obtain a name for your isolate.</p>
+<p>The purpose of this module is to identify fungal isolates using the Internal Transcribed Spacer <strong>(ITS)</strong> rDNA region, also known as the primary fungal DNA barcode <span class="citation" data-cites="schoch2012">(<a href="references.html#ref-schoch2012" role="doc-biblioref">Schoch et al. 2012</a>)</span>. You will extract <a href="./glossary.html#gloss-gdna">genomic DNA (gDNA)</a> from your isolates, amplify the <a href="./glossary.html#gloss-its">ITS</a> rDNA using <a href="./glossary.html#gloss-pcr">polymerase chain reaction (PCR)</a>, clean the PCR product, <a href="./glossary.html#gloss-sanger">Sanger sequence</a> the <a href="./glossary.html#gloss-amplicon">amplicon</a>, and use the DNA sequence to obtain a taxonomic identification for your isolate.</p>
 </section>
 <section id="learning-goals" class="level3">
 <h3 class="anchored" data-anchor-id="learning-goals">Learning Goals</h3>
 <ol type="1">
 <li>Practice extracting fungal DNA</li>
 <li>Successfully PCR amplify fungal ITS</li>
-<li>Learn to <a href="./glossary.html#gloss-blast">BLAST</a> ITS sequence to identify fungal isolates</li>
+<li>Learn to <a href="./glossary.html#gloss-blast">BLAST</a> ITS sequences to identify fungal isolates</li>
 </ol>
 </section>
 <section id="part-i-amplification-of-the-its-rdna-region-using-pcr" class="level3">
 <h3 class="anchored" data-anchor-id="part-i-amplification-of-the-its-rdna-region-using-pcr">Part I: Amplification of the ITS rDNA Region using PCR</h3>
 <section id="introduction" class="level4">
 <h4 class="anchored" data-anchor-id="introduction">Introduction</h4>
-<p>We can use DNA sequencing of the fungal barcode region (ITS rDNA) to identify our isolates. To do this, you must: 1. extract gDNA from a pure culture of your fungal isolate; 2. specifically amplify (make millions of copies!) a portion of the ITS rDNA region using polymerase chain reaction (PCR); 3. sequence the PCR product using Sanger sequencing (we will use a commercial service for this); and 4. submit your sequences for comparison against an online gene database (NCBI’s GenBank).</p>
+<p>We can use DNA sequencing of the fungal barcode region (ITS rDNA) to identify our isolates <span class="citation" data-cites="schoch2012">(<a href="references.html#ref-schoch2012" role="doc-biblioref">Schoch et al. 2012</a>)</span>. To do this, you must:</p>
+<ol type="1">
+<li>extract gDNA from a <a href="./glossary.html#gloss-pureculture">pure culture</a> of your fungal isolate;</li>
+<li>specifically amplify (make millions of copies!) a portion of the ITS rDNA region using polymerase chain reaction (PCR) <span class="citation" data-cites="saiki1988">(<a href="references.html#ref-saiki1988" role="doc-biblioref">Saiki et al. 1988</a>)</span>;</li>
+<li>sequence the PCR product using Sanger sequencing <span class="citation" data-cites="sanger1977">(<a href="references.html#ref-sanger1977" role="doc-biblioref">Sanger et al. 1977</a>)</span> (we will use a commercial service for this); and</li>
+<li>submit your sequences for comparison against an online gene database (NCBI’s GenBank) using BLAST <span class="citation" data-cites="altschul1990">(<a href="references.html#ref-altschul1990" role="doc-biblioref">Altschul et al. 1990</a>)</span>.</li>
+</ol>
 <p>In this part of the module, you will extract DNA from your fungal isolates. There are many ways to isolate DNA from fungi. Here we will use a very simple approach: high heat to disrupt cells and release gDNA.</p>
 </section>
 <section id="materials-and-equipment-1" class="level4">
@@ -592,24 +697,30 @@ ul.task-list li input[type="checkbox"] {
 <li><label><input type="checkbox">Sterile loops</label></li>
 <li><label><input type="checkbox">DNA quantification system (for example, Qubit Fluorometer with dsDNA HS Assay Kit, ThermoFisher, Q32851)</label></li>
 <li><label><input type="checkbox">Nuclease-free water</label></li>
-<li><label><input type="checkbox">NEB Exo-Cip™ Rapid PCR Cleanup Kit (New England BioLabs, E1050S)</label></li>
+<li><label><input type="checkbox">NEB Exo-CIP™ Rapid PCR Cleanup Kit (New England BioLabs, E1050S)</label></li>
 <li><label><input type="checkbox">Thermocycler capable of reaching 95 °C</label></li>
 </ul>
 </section>
 <section id="procedures" class="level4">
 <h4 class="anchored" data-anchor-id="procedures">Procedures</h4>
-<p>The polymerase chain reaction <strong>(PCR)</strong>, developed in the mid-1980s, amplifies a specific DNA region by creating millions or billions of copies by ‘in vitro DNA replication’. It uses a thermostable form of bacterial DNA polymerase, the enzyme that copies DNA, isolated from <em>Thermus aquaticum</em>, a thermophilic bacterium isolated from a Yellowstone hot spring. This enzyme, ‘Taq polymerase’, is active at 72 °C and can withstand brief heating to 95 °C. Thus, the PCR reaction is an example of how environmental microbes have benefited biotechnology and revolutionized biology.</p>
-<p>The PCR reaction consists of mixing your template DNA with two primers: short sequences of DNA that are complementary to the ends of the region you want to amplify. The forward primer binds to one strand at the beginning of the region, and the reverse primer binds to the complementary strand at the end of the region. Primers are designed using computer databases of gene sequences, and synthesized chemically. In addition to the primers, Taq polymerase (or a synthetic polymerase enzyme), and your DNA, the PCR reaction also needs a buffer containing MgCl2 and dNTPs (the four bases of DNA). The reaction is run on a machine called a thermal cycler, which automatically heats the reaction first to 95 °C to melt the double-stranded DNA (break H-bonds between strands), then to about 53 °C to allow the primers to anneal to the template DNA, and finally to 72 °C to allow the polymerase to add dNTPs and extend the product. Typically, scientists run 25-35 cycles of this reaction, producing 225 - 235 copies of the target region.</p>
-<p>The rDNA region containing the variable regions ITS-1 and ITS-2. Our forward primer <strong>(ITS-1F)</strong> will target a portion of the SSU and our reverse primer <strong>(ITS4)</strong> will target a portion of the LSU. Thereby, amplifying both variable regions and the 5.8S subunit.</p>
+<p>The polymerase chain reaction <strong>(PCR)</strong>, developed in the mid-1980s <span class="citation" data-cites="saiki1988">(<a href="references.html#ref-saiki1988" role="doc-biblioref">Saiki et al. 1988</a>)</span>, amplifies a specific DNA region by creating millions or billions of copies by ‘in vitro DNA replication’. It uses a thermostable form of bacterial DNA polymerase, the enzyme that copies DNA, isolated from <em>Thermus aquaticus</em>, a thermophilic bacterium isolated from a Yellowstone hot spring. This enzyme, <em>Taq</em> polymerase, is active at 72 °C and can withstand brief heating to 95 °C. Thus, the PCR reaction is an example of how environmental microbes have benefited biotechnology and revolutionized biology.</p>
+<p>The PCR reaction consists of mixing your template DNA with two primers: short sequences of DNA that are complementary to the ends of the region you want to amplify. The forward primer binds to one strand at the beginning of the region, and the reverse primer binds to the complementary strand at the end of the region. Primers are designed using computer databases of gene sequences and synthesized chemically. In addition to the primers, <em>Taq</em> polymerase (or a high-fidelity engineered polymerase), and your DNA, the PCR reaction also needs a buffer containing MgCl<sub>2</sub> and dNTPs (the four bases of DNA). The reaction is run on a machine called a thermal cycler, which automatically heats the reaction first to 95 °C (or 98 °C for Q5 polymerase) to melt the double-stranded DNA (break hydrogen bonds between strands), then to an annealing temperature (typically 53–60 °C depending on the primer pair and master mix) to allow the primers to anneal to the template DNA, and finally to 72 °C to allow the polymerase to add dNTPs and extend the product. Typically, scientists run 25–35 cycles of this reaction, theoretically producing <span class="math inline">\(2^{25}\)</span> to <span class="math inline">\(2^{35}\)</span> copies of the target region <span class="citation" data-cites="saiki1988">(<a href="references.html#ref-saiki1988" role="doc-biblioref">Saiki et al. 1988</a>)</span>.</p>
+<p>The fungal rDNA region contains the variable regions ITS1 and ITS2 flanking the conserved 5.8S gene <span class="citation" data-cites="white1990 schoch2012">(<a href="references.html#ref-white1990" role="doc-biblioref">White et al. 1990</a>; <a href="references.html#ref-schoch2012" role="doc-biblioref">Schoch et al. 2012</a>)</span>. Our forward primer (<strong>ITS1f</strong>) targets a portion of the small subunit (SSU/18S) rRNA gene for fungal specificity <span class="citation" data-cites="gardes1993">(<a href="references.html#ref-gardes1993" role="doc-biblioref">Gardes and Bruns 1993</a>)</span>, and our reverse primer (<strong>ITS4</strong>) targets a portion of the large subunit (LSU/28S) rRNA gene <span class="citation" data-cites="white1990">(<a href="references.html#ref-white1990" role="doc-biblioref">White et al. 1990</a>)</span>, thereby amplifying both variable spacer regions and the 5.8S subunit. When alternative primer sets are needed, <strong>5.8SR</strong> <span class="citation" data-cites="vilgalys1990">(<a href="references.html#ref-vilgalys1990" role="doc-biblioref">Vilgalys and Hester 1990</a>)</span> and <strong>fITS7</strong> <span class="citation" data-cites="ihrmark2012">(<a href="references.html#ref-ihrmark2012" role="doc-biblioref">Ihrmark et al. 2012</a>)</span> can also be used for targeted fungal ITS amplification.</p>
 <ol type="1">
-<li>Using a P1000 tip, gently scratch the fungal culture to collect a small amount of mycelium.</li>
-<li>Transfer the collected mycelium to a PCR tube with 50.00 ul of water. Repeat this procedure for each of your isolates. Be sure to label your tubes with the name of the isolate and your name.</li>
+<li>Using a P1000 tip, gently scratch the fungal culture to collect a small amount of <a href="./glossary.html#gloss-mycelium">mycelium</a>.</li>
+<li>Transfer the collected mycelium to a PCR tube with 50.00 µL of water. Repeat this procedure for each of your isolates. Be sure to label your tubes with the name of the isolate and your name.</li>
 <li>Vortex to mix and then centrifuge briefly to collect the sample at the bottom of the tube.</li>
 <li>Place the tube in a thermocycler at 95 °C for 10 minutes and then 4 °C for 5 minutes. This will lyse the cells and release the DNA into the solution.</li>
 <li>Centrifuge the tube at maximum speed for 1 minute to pellet the cell debris.</li>
-<li>Carefully transfer 5.00 µl of the supernatant (which contains the DNA) to a new labeled PCR tube.</li>
+<li>Carefully transfer 5.00 µL of the supernatant (which contains the DNA) to a new labeled PCR tube.</li>
 <li>Create a mastermix with your group that includes the following components for each reaction (50.00 µL total volume):</li>
 </ol>
+<div id="tbl-pcr-single" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-pcr-single-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;1: Single-reaction PCR mastermix recipe for fungal ITS amplification (add 5.00 µL template DNA to reach 50.00 µL total volume).
+</figcaption>
+<div aria-describedby="tbl-pcr-single-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -625,14 +736,14 @@ ul.task-list li input[type="checkbox"] {
 <td>1X</td>
 </tr>
 <tr class="even">
-<td>ITS 1 Forward Primer</td>
+<td>ITS1f Forward Primer</td>
 <td>2.50 µL</td>
-<td>10 µM</td>
+<td>0.5 µM (from 10 µM stock)</td>
 </tr>
 <tr class="odd">
-<td>ITS 4 Reverse Primer</td>
+<td>ITS4 Reverse Primer</td>
 <td>2.50 µL</td>
-<td>10 µM</td>
+<td>0.5 µM (from 10 µM stock)</td>
 </tr>
 <tr class="even">
 <td>Nuclease-Free Water</td>
@@ -641,6 +752,9 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+</div>
+</figure>
+</div>
 <div class="callout callout-style-default callout-tip callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -653,9 +767,15 @@ ul.task-list li input[type="checkbox"] {
 <div class="callout-body-container callout-body">
 <ul>
 <li>Always prepare a mastermix for multiple reactions to minimize pipetting errors and ensure consistency across samples.</li>
-<li>Prepare a mastermix for 10 reactions, even if you have fewer samples (two isolates per group member = 2x4), to account for pipetting errors and to have extra volume for troubleshooting if needed.</li>
+<li>Prepare a mastermix for 10 reactions, even if you have fewer samples (two isolates per group member = 2×4), to account for pipetting errors and to have extra volume for troubleshooting if needed.</li>
 <li>Mix the mastermix thoroughly by pipetting up and down or vortexing gently, and then briefly centrifuge to collect the liquid at the bottom of the tube before aliquoting into PCR tubes.</li>
 </ul>
+<div id="tbl-pcr-mastermix" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-pcr-mastermix-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;2: Scaled 10-reaction PCR mastermix volumes for fungal ITS amplification.
+</figcaption>
+<div aria-describedby="tbl-pcr-mastermix-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -671,12 +791,12 @@ ul.task-list li input[type="checkbox"] {
 <td>250.00 µL</td>
 </tr>
 <tr class="even">
-<td>ITS 1 Forward Primer</td>
+<td>ITS1f Forward Primer (10 µM stock)</td>
 <td>2.50 µL</td>
 <td>25.00 µL</td>
 </tr>
 <tr class="odd">
-<td>ITS 4 Reverse Primer</td>
+<td>ITS4 Reverse Primer (10 µM stock)</td>
 <td>2.50 µL</td>
 <td>25.00 µL</td>
 </tr>
@@ -688,12 +808,21 @@ ul.task-list li input[type="checkbox"] {
 </tbody>
 </table>
 </div>
+</figure>
+</div>
+</div>
 </div>
 <ol start="8" type="1">
 <li>Aliquot 45.00 µL of your prepared mastermix into 0.2 mL snap-cap PCR tubes.</li>
 <li>Add 5.00 µL of your extracted DNA to the PCR tube containing the mastermix. Be sure to use a new pipette tip for each sample to avoid cross-contamination.</li>
 <li>Place the tubes in the thermocycler and run the following program:</li>
 </ol>
+<div id="tbl-pcr-program" class="quarto-float quarto-figure quarto-figure-center anchored">
+<figure class="quarto-float quarto-float-tbl figure">
+<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-pcr-program-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+Table&nbsp;3: Thermocycler program for ITS amplification using Q5 Hot Start High-Fidelity 2X Master Mix.
+</figcaption>
+<div aria-describedby="tbl-pcr-program-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <table class="caption-top table">
 <thead>
 <tr class="header">
@@ -705,36 +834,39 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td>Initial Denaturation</td>
-<td>98°C</td>
+<td>98 °C</td>
 <td>30 seconds</td>
 </tr>
 <tr class="even">
-<td>Denaturation (25-35 cycles)</td>
-<td>98°C</td>
+<td>Denaturation (25–35 cycles)</td>
+<td>98 °C</td>
 <td>10 seconds</td>
 </tr>
 <tr class="odd">
-<td>Annealing (25-35 cycles)</td>
-<td>60°C</td>
+<td>Annealing (25–35 cycles)</td>
+<td>60 °C</td>
 <td>30 seconds</td>
 </tr>
 <tr class="even">
-<td>Extension (25-35 cycles)</td>
-<td>72°C</td>
+<td>Extension (25–35 cycles)</td>
+<td>72 °C</td>
 <td>30 seconds</td>
 </tr>
 <tr class="odd">
 <td>Final Extension</td>
-<td>72°C</td>
+<td>72 °C</td>
 <td>2 minutes</td>
 </tr>
 </tbody>
 </table>
+</div>
+</figure>
+</div>
 <ol start="11" type="1">
 <li>After the PCR program is complete, follow the Exo-CIP protocol to prepare your DNA for Sanger sequencing. Then, store your PCR products at -20 °C.</li>
-<li>Transfer 5.00 µl of PCR product to a new PCR tube and add 1.00 µl of Exo-CIP A and 1.00 µl of Exo-CIP B, respectively. The final volume is 7.00 µl. Mix thoroughly and briefly centrifuge at 1000 x g. <strong>Perform this step in a clean area to avoid contamination of your PCR product. Prepare duplicate reactions for a forward and reverse primer set.</strong></li>
-<li>Incubate the reaction tube for 4 minutes at 37°C followed by 1 minute at 80°C. This will degrade the remaining primers and nucleotides and inactivate the Exo-CIP enzymes.</li>
-<li>Submit 7.00 µl of treated PCR product for sequencing with <a href="https://www.etonbio.com/">Eton Biosciences</a>. Include 10 uM of the forward and reverse primers in separate tubes for sequencing. Be sure to label your tubes clearly with the name of your isolate and your name.</li>
+<li>Transfer 5.00 µL of PCR product to a new PCR tube and add 1.00 µL of Exo-CIP A and 1.00 µL of Exo-CIP B, respectively. The final volume is 7.00 µL. Mix thoroughly and briefly centrifuge at 1000 × g. <strong>Perform this step in a clean area to avoid contamination of your PCR product. Prepare duplicate reactions for a forward and reverse primer set.</strong></li>
+<li>Incubate the reaction tube for 4 minutes at 37 °C followed by 1 minute at 80 °C. This will degrade the remaining primers and nucleotides and inactivate the Exo-CIP enzymes.</li>
+<li>Submit 7.00 µL of treated PCR product for Sanger sequencing <span class="citation" data-cites="sanger1977">(<a href="references.html#ref-sanger1977" role="doc-biblioref">Sanger et al. 1977</a>)</span> with <a href="https://www.etonbio.com/">Eton Biosciences</a>. Include 10 µM of the forward and reverse primers in separate tubes for sequencing. Be sure to label your tubes clearly with the name of your isolate and your name.</li>
 </ol>
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
@@ -742,30 +874,34 @@ ul.task-list li input[type="checkbox"] {
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Important
+<span class="screen-reader-only">Important</span>Troubleshooting PCR
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Troubleshooting PCR</strong> 1. No amplification on any samples: check primers, polymerase, and other reagents. 2. Positive control OK, but samples show no amplification: Try dilutions of samples to check for inhibitors. Try a control with a primer set for common organisms to check that you can PCR something. Check the DNA amount. 3. Weak or multiple bands, smear: mispriming from the incorrect program. Check primer concentration: an imbalance of primers can lead to multiple bands.</p>
+<ol type="1">
+<li>No amplification on any samples: check primers, polymerase, and other reagents.</li>
+<li>Positive control OK, but samples show no amplification: try dilutions of samples to check for inhibitors. Try a control with a primer set for common organisms to check that you can PCR something. Check the DNA amount.</li>
+<li>Weak or multiple bands, or smear: mispriming from an incorrect program. Check primer concentration: an imbalance of primers can lead to multiple bands.</li>
+</ol>
 </div>
 </div>
 </section>
 </section>
 <section id="part-ii-gel-electrophoresis-and-pcr-cleanup" class="level3">
 <h3 class="anchored" data-anchor-id="part-ii-gel-electrophoresis-and-pcr-cleanup">Part II: Gel Electrophoresis and PCR Cleanup</h3>
-<p>Gel electrophoresis is a technique used to separate and analyze DNA based on fragment sizes and to verify the success of PCR. Gel electrophoresis separates DNA molecules based on size by applying an electrical current to either side of the gel. Since DNA is negatively charged, we load our DNA on the positive side of the gel to allow it to run toward the positive side of the gel when power is applied. The agarose gel allows the separation of DNA fragments based on size as the polysaccharide matrix acts as a sieve allowing small fragments to migrate faster and larger fragments slower.</p>
-<p>Today, we will use gel electrophoresis to verify the success of our PCR reaction. We are looking for PCR product bands between</p>
+<p><a href="./glossary.html#gloss-gel">Gel electrophoresis</a> is a technique used to separate and analyze DNA based on fragment sizes and to verify the success of PCR. Gel electrophoresis separates DNA molecules based on size by applying an electrical current across the gel. Since DNA is negatively charged, we load our DNA on the <strong>negative (cathode)</strong> side of the gel so that it migrates toward the <strong>positive (anode)</strong> side of the gel when power is applied. The agarose gel separates DNA fragments by size because the polysaccharide matrix acts as a sieve, allowing small fragments to migrate faster and larger fragments slower.</p>
+<p>Today, we will use gel electrophoresis to verify the success of our PCR reaction. We are looking for PCR product bands between 500 and 700 bp, which is the expected size of the fungal <a href="./glossary.html#gloss-its">ITS</a> <a href="./glossary.html#gloss-amplicon">amplicon</a> <span class="citation" data-cites="schoch2012">(<a href="references.html#ref-schoch2012" role="doc-biblioref">Schoch et al. 2012</a>)</span>.</p>
 <section id="prepare-the-e-gel-and-gel-electrophoresis-system" class="level4">
 <h4 class="anchored" data-anchor-id="prepare-the-e-gel-and-gel-electrophoresis-system">Prepare the E-Gel and Gel Electrophoresis System</h4>
-</section>
-<section id="materials-and-equipment-2" class="level4">
-<h4 class="anchored" data-anchor-id="materials-and-equipment-2">Materials and Equipment</h4>
+<section id="materials-and-equipment-2" class="level5">
+<h5 class="anchored" data-anchor-id="materials-and-equipment-2">Materials and Equipment</h5>
 <ul class="task-list">
 <li><label><input type="checkbox">1% E-Gel™ EX precast gels (or 1.2% E-Gel) to visualize PCR products</label></li>
 <li><label><input type="checkbox">E-Gel™ 1kb Plus DNA Ladder (ThermoFisher, 10488018) or similar DNA ladder</label></li>
 <li><label><input type="checkbox">E-Gel™ Loading Dye (ThermoFisher, 10488100) or similar loading dye</label></li>
 <li><label><input type="checkbox">P20 micropipette with tips</label></li>
 </ul>
+</section>
 </section>
 <section id="gel-loading" class="level4">
 <h4 class="anchored" data-anchor-id="gel-loading">Gel Loading</h4>
@@ -775,7 +911,7 @@ Important
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Tip
+<span class="screen-reader-only">Tip</span>Video Demonstration
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -783,14 +919,14 @@ Tip
 </div>
 </div>
 <ol type="1">
-<li>In clean PCR strip tubes, combine 5 μL of your PCR product with 15 μL of loading dye. Mix by pipetting up and down. Be sure to use a new pipette tip for each sample to avoid cross-contamination.</li>
+<li>In clean PCR strip tubes, combine 5 µL of your PCR product with 15 µL of loading dye. Mix by pipetting up and down. Be sure to use a new pipette tip for each sample to avoid cross-contamination.</li>
 <li>Label your tubes and make a map of your samples in your gel.</li>
-<li>Load 20 μL of the DNA ladder into the first well of the gel. This will allow you to estimate the size of your PCR products.</li>
-<li>Load 20 μL of your PCR product into the remaining wells of the gel.</li>
-<li>Dip pipette tip into the well very carefully, without piercing through the gel. Depress the pipette slowly. Too much pressure or speed will force the sample out of the well. Without releasing the plunger, draw out the pipette. If you release the plunger, you will draw your sample back into the pipette.</li>
+<li>Load 20 µL of the DNA ladder into the first well of the gel. This will allow you to estimate the size of your PCR products.</li>
+<li>Load 20 µL of your PCR product into the remaining wells of the gel.</li>
+<li>Dip the pipette tip into the well very carefully, without piercing through the gel. Depress the pipette slowly—too much pressure or speed will force the sample out of the well. Without releasing the plunger, draw out the pipette; if you release the plunger, you will draw your sample back into the pipette.</li>
 <li>Be sure to reserve one well per row for a standardized DNA ladder.</li>
 <li>Run for about 10 minutes.</li>
-<li>Visualize and check the migration of your PCR product across the gel every few minutes to ensure it doesn’t run off the other end of the gel. You should see a band between 500-700 bp, which is the expected size of the ITS region.</li>
+<li>Visualize and check the migration of your PCR product across the gel every few minutes to ensure it doesn’t run off the other end of the gel. You should see a band between 500 and 700 bp, which is the expected size of the ITS region <span class="citation" data-cites="schoch2012">(<a href="references.html#ref-schoch2012" role="doc-biblioref">Schoch et al. 2012</a>)</span>.</li>
 <li>Take an image of your gel using the UV backlight. Be sure to include the DNA ladder in the image for size reference.</li>
 </ol>
 <div class="callout callout-style-default callout-caution callout-titled">
@@ -799,23 +935,20 @@ Tip
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Caution
+<span class="screen-reader-only">Caution</span>Monitor Gel Migration
 </div>
 </div>
 <div class="callout-body-container callout-body">
 <p>Periodically check the migration of your PCR product across the gel to ensure it doesn’t run off the other end of the gel.</p>
 </div>
 </div>
-<ol start="7" type="1">
-<li>Visualize with UV backlight and take a photograph of your gel. You should see a band between 500-700 bp, which is the expected size of the ITS region.</li>
-</ol>
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Important
+<span class="screen-reader-only">Important</span>Interpreting Unexpected Bands
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -827,20 +960,20 @@ Important
 </section>
 <section id="module-4.3-dna-isolation-for-nanopore-sequencing" class="level2">
 <h2 class="anchored" data-anchor-id="module-4.3-dna-isolation-for-nanopore-sequencing">Module 4.3 – DNA Isolation for Nanopore Sequencing</h2>
-<p>We will use the recommended protocol for the Rapid Barcoding Kit v14 (SQK-RBK114.24) from Oxford Nanopore Technologies (ONT) to prepare our DNA for long-read sequencing on the MinION device. This protocol is designed for high-quality, high-molecular-weight DNA, so we will use the Monarch® Spin gDNA Extraction Kit (New England BioLabs, T3010S) to extract DNA from our fungal isolates.</p>
+<p>We will use the recommended protocol for the Rapid Barcoding Kit v14 (SQK-RBK114.24) from Oxford Nanopore Technologies (ONT) to prepare our DNA for long-read <a href="./glossary.html#gloss-nanopore">Nanopore sequencing</a> on the MinION device <span class="citation" data-cites="jain2016">(<a href="references.html#ref-jain2016" role="doc-biblioref">Jain et al. 2016</a>)</span>. This protocol is designed for high-quality, high-molecular-weight DNA, so we will use the Monarch® Spin gDNA Extraction Kit (New England BioLabs, T3010S) to extract DNA from our fungal isolates.</p>
 <section id="part-i-dna-extraction-for-nanopore-sequencing" class="level3">
 <h3 class="anchored" data-anchor-id="part-i-dna-extraction-for-nanopore-sequencing">Part I: DNA Extraction for Nanopore Sequencing</h3>
 <p>Follow the <a href="https://nanoporetech.com/document/extraction-method/fungi-gdna-no-miss">manufacturer’s instructions for fungal DNA extraction</a>, and then proceed with the Rapid Barcoding Kit protocol for library preparation and sequencing on the MinION device.</p>
 <p>You will perform the DNA extraction for your team’s selected isolate in quadruplicate to ensure you have enough DNA for sequencing and to account for any potential issues during the extraction process.</p>
 <p>You may have to use a swab to collect mycelium from your fungal culture and then transfer it to the extraction tube. Be sure to label your tubes clearly with the name of your isolate and your name.</p>
-<p>After extraction, you will quantify your DNA using a Qubit Fluorometer with the dsDNA HS Assay Kit to ensure you have sufficient DNA for library preparation. We will then decide whether to concentrate the DNA using a quick kit or to proceed directly to library preparation based on the DNA concentration and quality.</p>
+<p>After extraction, you will quantify your DNA using a <a href="./glossary.html#gloss-qubit">Qubit Fluorometer</a> with the dsDNA HS Assay Kit to ensure you have sufficient DNA for library preparation. We will then decide whether to concentrate the DNA using a quick kit or to proceed directly to library preparation based on the DNA concentration and quality.</p>
 <div class="callout callout-style-default callout-important callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Important
+<span class="screen-reader-only">Important</span>Attention to Detail
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -855,12 +988,11 @@ Important
 <h4 class="anchored" data-anchor-id="materials-and-equipment-3">Materials and Equipment</h4>
 <ul class="task-list">
 <li><label><input type="checkbox">Qubit Fluorometer (ThermoFisher, Q33238) or similar DNA quantification device</label></li>
-<li><label><input type="checkbox">Quibit tubes and standards for the dsDNA HS Assay Kit</label></li>
+<li><label><input type="checkbox">Qubit tubes and standards for the dsDNA HS Assay Kit</label></li>
 <li><label><input type="checkbox">Qubit dsDNA HS Assay Kit (ThermoFisher, Q32851) or similar high-sensitivity DNA quantification kit</label></li>
-<li><label><input type="checkbox">Nuclease-free water<br>
-</label></li>
+<li><label><input type="checkbox">Nuclease-free water</label></li>
 <li><label><input type="checkbox">1.5 mL microcentrifuge tubes (Eppendorf DNA LoBind) for dilutions</label></li>
-<li><label><input type="checkbox">P10, P20, and P200 micropipette with tips for accurate pipetting of small volumes</label></li>
+<li><label><input type="checkbox">P10, P20, and P200 micropipettes with tips for accurate pipetting of small volumes</label></li>
 </ul>
 </section>
 <section id="procedures-1" class="level4">
@@ -876,7 +1008,7 @@ Important
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Tip
+<span class="screen-reader-only">Tip</span>Pipetting Small Volumes
 </div>
 </div>
 <div class="callout-body-container callout-body">
@@ -884,7 +1016,7 @@ Tip
 </div>
 </div>
 <ol start="4" type="1">
-<li>Vortex the for 2-3 seconds and place in a dark drawer for 2 minutes to allow the dye to bind to the DNA.</li>
+<li>Vortex the tubes for 2–3 seconds and place in a dark drawer for 2 minutes to allow the dye to bind to the DNA.</li>
 <li>Measure the fluorescence of each sample using the Qubit fluorometer, and record the DNA concentration in ng/µL for each sample.</li>
 <li>Record the DNA concentration for each sample in your lab notebook and class spreadsheet. This information will be important for determining whether you need to concentrate your DNA before library preparation and for troubleshooting any issues that may arise during sequencing.</li>
 <li>Use the nanospectrophotometer to assess the purity of your DNA samples by measuring the absorbance at 260 nm and 280 nm. The A260/A280 ratio should ideally be around 1.8 for pure DNA. Record these values in your lab notebook and class spreadsheet as well. Remember to blank the spectrophotometer with the appropriate buffer (NEB Elution Buffer) before measuring 1.00 µL of your samples.</li>
@@ -893,49 +1025,53 @@ Tip
 </section>
 <section id="part-iii-library-preparation-and-sequencing" class="level3">
 <h3 class="anchored" data-anchor-id="part-iii-library-preparation-and-sequencing">Part III: Library Preparation and Sequencing</h3>
-<p>Follow the Rapid Barcoding Kit v14 (SQK-RBK114.24) protocol from Oxford Nanopore Technologies for library preparation and sequencing on the MinION device. This protocol includes steps for DNA fragmentation, end repair, barcoding, and loading the library onto the flow cell for sequencing. Be sure to follow each step carefully and to use the appropriate controls and standards as recommended by the manufacturer.</p>
-<p>We will “barcode” our samples using the Rapid Barcoding Kit, which allows us to multiplex multiple samples on a single flow cell. This means that we can sequence multiple fungal isolates in the same run and then demultiplex the data later to separate the sequences by sample based on their unique barcodes. Keep track of the barcodes you use for each sample, as this information will be crucial for data analysis after sequencing.</p>
-<p>We will run the MinION device for 48-72 hours to generate long-read sequencing data for our fungal isolates. After sequencing, we will analyze the data to assemble the genomes and analyze the ITS region. We will then compare sequences to reference sequences in databases for species identification.</p>
-<p><strong>Protocols can be accessed here:</strong> - <a href="https://nanoporetech.com/document/protocols/rapid-barcoding-kit-v14-protocol">Rapid Barcoding Kit v14 Protocol</a> - <a href="https://nanoporetech.com/document/extraction-method/fungi-gdna-no-miss">Fungal DNA Extraction Protocol</a></p>
+<p>Follow the Rapid Barcoding Kit v14 (SQK-RBK114.24) protocol from Oxford Nanopore Technologies for library preparation and sequencing on the MinION device <span class="citation" data-cites="jain2016">(<a href="references.html#ref-jain2016" role="doc-biblioref">Jain et al. 2016</a>)</span>. This protocol includes steps for DNA fragmentation, end repair, barcoding, and loading the library onto the flow cell for sequencing. Be sure to follow each step carefully and to use the appropriate controls and standards as recommended by the manufacturer.</p>
+<p>We will “barcode” our samples using the Rapid Barcoding Kit, which allows us to <a href="./glossary.html#gloss-multiplexing">multiplex</a> multiple samples on a single flow cell. This means that we can sequence multiple fungal isolates in the same run and then <a href="./glossary.html#gloss-demultiplexing">demultiplex</a> the data later to separate the sequences by sample based on their unique barcodes. Keep track of the barcodes you use for each sample, as this information will be crucial for data analysis after sequencing.</p>
+<p>We will run the MinION device for 48–72 hours to generate long-read sequencing data for our fungal isolates. After sequencing, we will analyze the data to assemble the genomes and analyze the ITS region. We will then compare sequences to reference sequences in databases for species identification.</p>
+<p><strong>Protocols can be accessed here:</strong></p>
+<ul>
+<li><a href="https://nanoporetech.com/document/protocols/rapid-barcoding-kit-v14-protocol">Rapid Barcoding Kit v14 Protocol</a></li>
+<li><a href="https://nanoporetech.com/document/extraction-method/fungi-gdna-no-miss">Fungal DNA Extraction Protocol</a></li>
+</ul>
 </section>
 </section>
 <section id="module-4.4-sanger-sequence-analysis-and-species-identification" class="level2">
 <h2 class="anchored" data-anchor-id="module-4.4-sanger-sequence-analysis-and-species-identification">Module 4.4 – Sanger Sequence Analysis and Species Identification</h2>
-<p>Your cleaned PCR product will be sent to an external facility for Sanger sequencing.</p>
+<p>Your cleaned PCR product will be sent to an external facility for Sanger sequencing <span class="citation" data-cites="sanger1977">(<a href="references.html#ref-sanger1977" role="doc-biblioref">Sanger et al. 1977</a>)</span>.</p>
 <section id="identify-your-sequence-data-using-blast" class="level3">
 <h3 class="anchored" data-anchor-id="identify-your-sequence-data-using-blast">Identify your sequence data using BLAST</h3>
-<p>To identify the sequence you’ve produced and determine if it represents the specimen you’ve sequenced and not some other contaminant, you can compare the sequence to a database of reference sequences. This is from the National Center for Biotechnology Information’s (NCBI) Genbank database.</p>
+<p>To identify the sequence you’ve produced and determine if it represents the specimen you’ve sequenced and not some other contaminant, you can compare the sequence to a database of reference sequences using <a href="./glossary.html#gloss-blast">BLAST</a> <span class="citation" data-cites="altschul1990">(<a href="references.html#ref-altschul1990" role="doc-biblioref">Altschul et al. 1990</a>)</span> against the National Center for Biotechnology Information’s (NCBI) GenBank database.</p>
 <ol type="1">
 <li>Go to <a href="https://www.ncbi.nlm.nih.gov/">NCBI</a>.</li>
 <li>Click on “BLAST” in the right-hand column under “Popular Resources.”
 <ul>
-<li>BLAST = Basic Local Alignment Search Tool</li>
+<li>BLAST = Basic Local Alignment Search Tool <span class="citation" data-cites="altschul1990">(<a href="references.html#ref-altschul1990" role="doc-biblioref">Altschul et al. 1990</a>)</span></li>
 </ul></li>
 <li>Click on the Nucleotide BLAST image.
 <ul>
-<li>There are numerous BLAST options depending on the data you are working with. The two basics are nucleotides and amino acid (=Protein) sequence BLASTS. The blastx and blastn options allow you to convert these sequences into the complementary format.</li>
+<li>There are numerous BLAST options depending on the data you are working with. The two basics are nucleotide and amino acid (protein) sequence BLASTs. The <code>blastx</code> and <code>blastn</code> options allow you to translate or match these sequences into the complementary format.</li>
 </ul></li>
 <li>Paste your sequence data into the big space under “Enter Query Sequence”.
 <ul>
-<li>Open your .seq file and select your sequences. Select sequences without “Ns”. Ns represent bases that could not be identified during sequencing and will not be useful for BLAST comparisons.</li>
+<li>Open your <code>.seq</code> or <a href="./glossary.html#gloss-fasta">FASTA</a> file and select your sequences. Select sequences without “Ns”. Ns represent ambiguous bases that could not be identified during sequencing and will not be useful for BLAST comparisons.</li>
 </ul></li>
-<li>Under Choose Search Set you can keep it under “Standard databases (nr etc.)”.
+<li>Under “Choose Search Set” you can keep it under “Standard databases (nr etc.)”.
 <ul>
-<li>You can come back and re-perform the BLAST using the “rRNA/ITS databases”. After selecting this, choose “Internal transcribed spacer region (ITS) from Fungi type and reference material”. This will be a much narrower database and set of comparisons, but the confidence in the results providing a correct ID will be <em>MUCH</em> higher.</li>
+<li>You can come back and re-perform the BLAST using the “rRNA/ITS databases”. After selecting this, choose “Internal transcribed spacer region (ITS) from Fungi type and reference material” <span class="citation" data-cites="schoch2014">(<a href="references.html#ref-schoch2014" role="doc-biblioref">Schoch et al. 2014</a>)</span>. This is a curated, narrower reference database of type and reference fungal sequences, so confidence in a correct identification is <strong>much</strong> higher.</li>
 </ul></li>
 <li>Select the “BLAST” button at the end.
 <ul>
-<li>Genbank will then begin to query your sequence against sequences in the database. The top hit that comes back will be the sequence that is most like your sequence based on several stats.</li>
-<li>Percent Identity = What percent of your sequence (query sequence) is identical to the matched sequence.</li>
-<li>Query Cover = How much of the query sequence covers the matched sequence.</li>
-<li>E value = The probability that this match occurred by chance in the provided database.</li>
+<li>GenBank will then query your sequence against sequences in the database. The top hit that comes back will be the sequence that is most like your sequence based on several statistics:</li>
+<li><strong>Percent Identity:</strong> What percent of your sequence (query sequence) is identical to the matched sequence.</li>
+<li><strong>Query Cover:</strong> How much of the query sequence covers the matched sequence.</li>
+<li><strong><a href="./glossary.html#gloss-evalue">E-value</a>:</strong> The expected number of alignments with a score at least as good occurring by chance in the provided database.</li>
 </ul></li>
 <li>Review the results.
 <ul>
 <li>What is the “top hit”?</li>
 <li>How much support is provided for this hit given the current database used?</li>
 <li>What is the taxonomic ID of this result? What kind of fungi are these?</li>
-<li>You may Google the names and search under Wikipedia to get a better understanding of these organisms and what is known.</li>
+<li>Consult peer-reviewed literature, MycoCosm, or curated reference portals to better understand these organisms and what is known about their ecology.</li>
 </ul></li>
 </ol>
 <div class="callout callout-style-default callout-important callout-titled">
@@ -944,30 +1080,70 @@ Tip
 <i class="callout-icon"></i>
 </div>
 <div class="callout-title-container flex-fill">
-Important
+<span class="screen-reader-only">Important</span>Important Note on BLAST Results
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p><strong>Important Note on BLAST Results</strong> Document your findings and update your spreadsheet with the following information: - Isolate name - ITS sequence - BLAST top hit - BLAST percent identity<br>
-- BLAST query cover - BLAST E value - Notes on the BLAST results (e.g., what kind of fungi are these?)</p>
-</div>
-</div>
-</section>
-</section>
-<section id="module-4.5-data-management---spreadsheets-and-inaturalist" class="level2">
-<h2 class="anchored" data-anchor-id="module-4.5-data-management---spreadsheets-and-inaturalist">Module 4.5 – Data Management - Spreadsheets and iNaturalist</h2>
-<p>Update your spreadsheet with the following information:</p>
+<p>Document your findings and update your spreadsheet with the following information:</p>
 <ul>
 <li>Isolate name</li>
 <li>ITS sequence</li>
 <li>BLAST top hit</li>
 <li>BLAST percent identity</li>
 <li>BLAST query cover</li>
-<li>BLAST E value</li>
+<li>BLAST E-value</li>
+<li>Notes on the BLAST results (e.g., what kind of fungi are these?)</li>
+</ul>
+</div>
+</div>
+</section>
+</section>
+<section id="module-4.5-data-management---spreadsheets-and-inaturalist" class="level2">
+<h2 class="anchored" data-anchor-id="module-4.5-data-management---spreadsheets-and-inaturalist">Module 4.5 – Data Management - Spreadsheets and iNaturalist</h2>
+<p>Update your spreadsheet and <a href="./glossary.html#gloss-inaturalist">iNaturalist</a> observations with the following information:</p>
+<ul>
+<li>Isolate name</li>
+<li>ITS sequence</li>
+<li>BLAST top hit</li>
+<li>BLAST percent identity</li>
+<li>BLAST query cover</li>
+<li>BLAST E-value</li>
 <li>Notes on the BLAST results (e.g., what kind of fungi are these?)</li>
 </ul>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-altschul1990" class="csl-entry" role="listitem">
+Altschul, S. F., W. Gish, W. Miller, E. W. Myers, and D. J. Lipman. 1990. <span>“Basic Local Alignment Search Tool.”</span> <em>Journal of Molecular Biology</em> 215 (3): 403–10. <a href="https://doi.org/10.1016/S0022-2836(05)80360-2">https://doi.org/10.1016/S0022-2836(05)80360-2</a>.
+</div>
+<div id="ref-gardes1993" class="csl-entry" role="listitem">
+Gardes, M., and T. D. Bruns. 1993. <span>“<span>ITS</span> Primers with Enhanced Specificity for Basidiomycetes—Application to the Identification of Mycorrhizae and Rusts.”</span> <em>Molecular Ecology</em> 2 (2): 113–18. <a href="https://doi.org/10.1111/j.1365-294X.1993.tb00005.x">https://doi.org/10.1111/j.1365-294X.1993.tb00005.x</a>.
+</div>
+<div id="ref-ihrmark2012" class="csl-entry" role="listitem">
+Ihrmark, K., I. T. M. Bödeker, K. Cruz-Martinez, et al. 2012. <span>“New Primers to Amplify the Fungal <span>ITS2</span> Region – Evaluation by 454-Sequencing of Artificial and Natural Communities.”</span> <em>FEMS Microbiology Ecology</em> 82 (3): 666–77. <a href="https://doi.org/10.1111/j.1574-6941.2012.01437.x">https://doi.org/10.1111/j.1574-6941.2012.01437.x</a>.
+</div>
+<div id="ref-jain2016" class="csl-entry" role="listitem">
+Jain, M., H. E. Olsen, B. Paten, and M. Akeson. 2016. <span>“The <span>Oxford Nanopore MinION</span>: Delivery of Nanopore Sequencing to the Genomics Community.”</span> <em>Genome Biology</em> 17 (1): 239. <a href="https://doi.org/10.1186/s13059-016-1103-0">https://doi.org/10.1186/s13059-016-1103-0</a>.
+</div>
+<div id="ref-saiki1988" class="csl-entry" role="listitem">
+Saiki, R. K., D. H. Gelfand, S. Stoffel, et al. 1988. <span>“Primer-Directed Enzymatic Amplification of <span>DNA</span> with a Thermostable <span>DNA</span> Polymerase.”</span> <em>Science</em> 239 (4839): 487–91. <a href="https://doi.org/10.1126/science.2448875">https://doi.org/10.1126/science.2448875</a>.
+</div>
+<div id="ref-sanger1977" class="csl-entry" role="listitem">
+Sanger, F., S. Nicklen, and A. R. Coulson. 1977. <span>“<span>DNA</span> Sequencing with Chain-Terminating Inhibitors.”</span> <em>Proceedings of the National Academy of Sciences</em> 74 (12): 5463–67. <a href="https://doi.org/10.1073/pnas.74.12.5463">https://doi.org/10.1073/pnas.74.12.5463</a>.
+</div>
+<div id="ref-schoch2014" class="csl-entry" role="listitem">
+Schoch, C. L., B. Robbertse, V. Robert, et al. 2014. <span>“Finding Needles in Haystacks: Linking Scientific Names, Reference Specimens and Molecular Data for <span>Fungi</span>.”</span> <em>Database</em> 2014: bau061. <a href="https://doi.org/10.1093/database/bau061">https://doi.org/10.1093/database/bau061</a>.
+</div>
+<div id="ref-schoch2012" class="csl-entry" role="listitem">
+Schoch, C. L., K. A. Seifert, S. Huhndorf, et al. 2012. <span>“Nuclear Ribosomal Internal Transcribed Spacer (<span>ITS</span>) Region as a Universal <span>DNA</span> Barcode Marker for <span>Fungi</span>.”</span> <em>Proceedings of the National Academy of Sciences</em> 109 (16): 6241–46. <a href="https://doi.org/10.1073/pnas.1117018109">https://doi.org/10.1073/pnas.1117018109</a>.
+</div>
+<div id="ref-vilgalys1990" class="csl-entry" role="listitem">
+Vilgalys, R., and M. Hester. 1990. <span>“Rapid Genetic Identification and Mapping of Enzymatically Amplified Ribosomal <span>DNA</span> from Several <span>Cryptococcus</span> Species.”</span> <em>Journal of Bacteriology</em> 172 (8): 4238–46. <a href="https://doi.org/10.1128/jb.172.8.4238-4246.1990">https://doi.org/10.1128/jb.172.8.4238-4246.1990</a>.
+</div>
+<div id="ref-white1990" class="csl-entry" role="listitem">
+White, T. J., T. Bruns, S. Lee, and J. W. Taylor. 1990. <span>“Amplification and Direct Sequencing of Fungal Ribosomal <span>RNA</span> Genes for Phylogenetics.”</span> In <em><span>PCR</span> Protocols: A Guide to Methods and Applications</em>, edited by M. A. Innis, D. H. Gelfand, J. J. Sninsky, and T. J. White. Academic Press. <a href="https://doi.org/10.1016/B978-0-12-372180-8.50042-1">https://doi.org/10.1016/B978-0-12-372180-8.50042-1</a>.
+</div>
+</div>
 </section>
 
 </main> <!-- /main -->
@@ -976,66 +1152,234 @@ Important
   'use strict';
 
   var ANNOUNCEMENT_DISMISSED_KEY = 'bsc495-announcement-dismissed-v1';
+  var DEEP_READER_MODE_KEY = 'bsc495-deep-reader-mode';
+  var GLOSSARY_RETURN_KEY = 'bsc495-glossary-return';
+  var LISTEN_RATE_KEY = 'bsc495-listen-rate';
+
+  /* ─── Reduced motion helper ───────────────────────────────────────────── */
+  function prefersReducedMotion() {
+    return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  }
+
+  /* ─── Skip Link & ARIA Landmark Remediation ───────────────────────────── */
+  function setupAccessibilityLandmarks() {
+    var main = document.getElementById('quarto-document-content');
+    if (main && !main.hasAttribute('tabindex')) {
+      main.setAttribute('tabindex', '-1');
+    }
+
+    // Reuse Quarto's built-in skip link if present so we don't duplicate skip links
+    var existingSkipWrapper = document.getElementById('quarto-skip-link');
+    var existingSkip = existingSkipWrapper ? existingSkipWrapper.querySelector('a') : null;
+    if (existingSkipWrapper) {
+      existingSkipWrapper.setAttribute('role', 'region');
+      existingSkipWrapper.setAttribute('aria-label', 'Skip navigation');
+    }
+    if (existingSkip) {
+      existingSkip.classList.add('skip-link');
+      existingSkip.addEventListener('click', function (e) {
+        e.preventDefault();
+        main.focus({ preventScroll: false });
+        main.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' });
+      });
+    } else if (main && !document.querySelector('a.skip-link')) {
+      var skip = document.createElement('a');
+      skip.href = '#quarto-document-content';
+      skip.className = 'skip-link';
+      skip.textContent = 'Skip to main content';
+      skip.addEventListener('click', function (e) {
+        e.preventDefault();
+        main.focus({ preventScroll: false });
+        main.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' });
+      });
+      document.body.insertBefore(skip, document.body.firstChild);
+    }
+
+    // Wrap jolla about layout elements in a landmark and avoid duplicate banner role
+    var aboutJolla = document.querySelector('.quarto-about-jolla');
+    if (aboutJolla) {
+      aboutJolla.setAttribute('role', 'region');
+      aboutJolla.setAttribute('aria-label', 'Author profile');
+      var titleHeader = aboutJolla.querySelector('#title-block-header');
+      if (titleHeader && !titleHeader.closest('main')) {
+        titleHeader.setAttribute('role', 'none');
+      }
+    }
+
+    // Remove invalid role="menu" on Bootstrap navbar toggler
+    var toggler = document.querySelector('button.navbar-toggler');
+    if (toggler && toggler.getAttribute('role') === 'menu') {
+      toggler.removeAttribute('role');
+    }
+
+    // Ensure color scheme toggle has accessible name, valid switch role (supports aria-checked), and Space key support
+    document.querySelectorAll('.quarto-color-scheme-toggle').forEach(function (el) {
+      el.setAttribute('role', 'switch');
+      if (!el.getAttribute('aria-label')) {
+        el.setAttribute('aria-label', 'Toggle dark mode');
+      }
+      el.addEventListener('keyup', function (e) {
+        if (e.key === ' ') {
+          e.preventDefault();
+          el.click();
+        }
+      });
+      el.addEventListener('keydown', function (e) {
+        if (e.key === ' ') {
+          e.preventDefault();
+        }
+      });
+    });
+
+    // Ensure download/share navbar dropdown triggers have button semantics & accessible names
+    document.querySelectorAll('.quarto-navbar-tools a.dropdown-toggle').forEach(function (el) {
+      if (el.getAttribute('role') === 'link') {
+        el.setAttribute('role', 'button');
+      }
+      if (!el.getAttribute('aria-label') && el.getAttribute('title')) {
+        el.setAttribute('aria-label', el.getAttribute('title'));
+      }
+    });
+
+    // Fix secondary nav spacer anchor with invalid role="navigation"
+    document.querySelectorAll('.quarto-secondary-nav a[role="navigation"]').forEach(function (el) {
+      el.setAttribute('role', 'presentation');
+      el.setAttribute('aria-hidden', 'true');
+      el.setAttribute('tabindex', '-1');
+    });
+
+    // Give every <nav> landmark a unique accessible name
+    var navLabels = [
+      ['nav.navbar', 'Primary'],
+      ['nav.quarto-secondary-nav', 'Breadcrumb bar'],
+      ['nav#quarto-sidebar', 'Workbook chapters'],
+      ['nav.page-navigation', 'Page']
+    ];
+    navLabels.forEach(function (pair) {
+      var el = document.querySelector(pair[0]);
+      if (el && !el.getAttribute('aria-label') && !el.getAttribute('aria-labelledby')) {
+        el.setAttribute('aria-label', pair[1]);
+      }
+    });
+
+    var toc = document.getElementById('TOC');
+    var tocTitle = document.getElementById('toc-title');
+    if (toc && tocTitle && !toc.getAttribute('aria-labelledby')) {
+      toc.setAttribute('aria-labelledby', 'toc-title');
+    }
+
+    // Remove redundant role="img" on decorative empty icons
+    document.querySelectorAll('.navbar i.bi[role="img"]:not([aria-label])').forEach(function (icon) {
+      icon.removeAttribute('role');
+      icon.setAttribute('aria-hidden', 'true');
+    });
+
+    // Ensure tables have scope="col" headers and scrollable keyboard-accessible wrappers
+    var tableIdx = 0;
+    document.querySelectorAll('#quarto-document-content table').forEach(function (table) {
+      var ths = table.querySelectorAll('thead th');
+      ths.forEach(function (th) {
+        if (!th.getAttribute('scope')) {
+          th.setAttribute('scope', 'col');
+        }
+      });
+
+      if (ths.length >= 4 && !table.closest('.table-responsive-region')) {
+        tableIdx += 1;
+        var wrap = document.createElement('div');
+        wrap.className = 'table-responsive-region';
+        wrap.setAttribute('tabindex', '0');
+        wrap.setAttribute('role', 'region');
+        var caption = table.querySelector('caption');
+        var label = caption ? caption.textContent.trim() : ('Scrollable data table ' + tableIdx);
+        wrap.setAttribute('aria-label', label);
+        table.parentNode.insertBefore(wrap, table);
+        wrap.appendChild(table);
+      }
+    });
+
+    // Ensure all iframes have a descriptive title
+    var frameIdx = 0;
+    document.querySelectorAll('iframe').forEach(function (frame) {
+      if (!frame.getAttribute('title') || !frame.getAttribute('title').trim()) {
+        frameIdx += 1;
+        var src = frame.getAttribute('src') || '';
+        if (/youtube|youtu\.be/i.test(src)) {
+          frame.setAttribute('title', 'Embedded instructional video ' + frameIdx);
+        } else {
+          frame.setAttribute('title', 'Embedded content ' + frameIdx);
+        }
+      }
+    });
+  }
 
   /* ─── Announcement Banner ──────────────────────────────────────────────── */
   function insertBanner() {
     if (localStorage.getItem(ANNOUNCEMENT_DISMISSED_KEY) === 'true') return;
 
     var header = document.getElementById('quarto-header');
-    if (!header) return;
+    if (!header || document.getElementById('course-announcement-banner')) return;
 
     var banner = document.createElement('div');
     banner.id = 'course-announcement-banner';
     banner.setAttribute('role', 'region');
-    banner.setAttribute('aria-label', 'Course Announcement');
+    banner.setAttribute('aria-label', 'Course announcement');
     banner.innerHTML =
       '<div class="announcement-inner">' +
         '<span class="announcement-icon" aria-hidden="true">&#128226;</span>' +
         '<p class="announcement-text">' +
-          '<strong>Summer 2026 &nbsp;|&nbsp; BSC 495: The Hidden World\'s Code</strong>' +
-          ' &mdash; Welcome! The course schedule is posted on the ' +
-          '<a href="index.html">Overview</a> page. Reach out on the course discussion board with questions.' +
+          '<strong>BSC 495: The Hidden World\'s Code</strong>' +
+          ' &mdash; Welcome! Explore module slides, printable PDFs, and the <strong>Listen to this page</strong> audio option below. Check the ' +
+          '<a href="index.html">Overview</a> page for course outcomes and exports.' +
         '</p>' +
-        '<button class="announcement-close" aria-label="Dismiss announcement" title="Dismiss">' +
+        '<button type="button" class="announcement-close" aria-label="Dismiss announcement">' +
           '<span aria-hidden="true">&times;</span>' +
         '</button>' +
       '</div>';
 
-    banner.querySelector('.announcement-close').addEventListener('click', function () {
+    var closeBtn = banner.querySelector('.announcement-close');
+    closeBtn.addEventListener('click', function () {
       localStorage.setItem(ANNOUNCEMENT_DISMISSED_KEY, 'true');
-      banner.style.transition = 'opacity 0.3s ease, max-height 0.3s ease, padding 0.3s ease';
+      var main = document.getElementById('quarto-document-content');
+      if (prefersReducedMotion()) {
+        banner.remove();
+        if (main) main.focus();
+        return;
+      }
+      banner.style.transition = 'opacity 0.25s ease, max-height 0.25s ease, padding 0.25s ease';
       banner.style.opacity = '0';
       banner.style.maxHeight = '0';
       banner.style.padding = '0';
       banner.style.overflow = 'hidden';
       setTimeout(function () {
         banner.remove();
-      }, 320);
+        if (main) main.focus();
+      }, 260);
     });
 
     header.insertAdjacentElement('afterend', banner);
-    localStorage.setItem(ANNOUNCEMENT_DISMISSED_KEY, 'true');
   }
 
   /* ─── Floating reader-controls container ──────────────────────────────── */
-  // Shown when deep reader mode hides the navbar so the toggle stays reachable.
   function getFloatingContainer() {
     var c = document.getElementById('reader-controls-floating');
     if (!c) {
       c = document.createElement('div');
       c.id = 'reader-controls-floating';
+      c.setAttribute('role', 'region');
+      c.setAttribute('aria-label', 'Deep reader controls');
       document.body.appendChild(c);
     }
     return c;
   }
 
   /* ─── Deep Reader Mode ─────────────────────────────────────────────────── */
-  var DEEP_READER_MODE_KEY = 'bsc495-deep-reader-mode';
-
   function setupDeepReaderMode() {
     var btn = document.createElement('button');
+    btn.type = 'button';
     btn.id = 'deep-reader-mode-toggle';
     btn.setAttribute('aria-pressed', 'false');
+    btn.setAttribute('aria-label', 'Toggle Deep Reader Mode');
     btn.title = 'Toggle Deep Reader Mode';
     btn.innerHTML = '<i class="bi bi-layout-text-sidebar-reverse" aria-hidden="true"></i>';
 
@@ -1050,10 +1394,10 @@ Important
 
     function placeDeepBtn(isOn) {
       if (isOn) {
-        // Navbar is hidden in deep reader mode — move button to the floating overlay
+        btn.innerHTML = '<i class="bi bi-x-lg" aria-hidden="true"></i><span>Exit Reader</span>';
         getFloatingContainer().appendChild(btn);
       } else {
-        // Place the button as the last item in the right-side navbar list
+        btn.innerHTML = '<i class="bi bi-layout-text-sidebar-reverse" aria-hidden="true"></i>';
         var navList = getNavbarList();
         if (navList) {
           navItem.appendChild(btn);
@@ -1062,11 +1406,23 @@ Important
       }
     }
 
-    btn.addEventListener('click', function () {
-      var isOn = document.body.classList.toggle('deep-reader-mode');
+    function setDeepMode(isOn) {
+      document.body.classList.toggle('deep-reader-mode', isOn);
       btn.setAttribute('aria-pressed', isOn ? 'true' : 'false');
       localStorage.setItem(DEEP_READER_MODE_KEY, isOn ? 'on' : 'off');
       placeDeepBtn(isOn);
+    }
+
+    btn.addEventListener('click', function () {
+      var isOn = !document.body.classList.contains('deep-reader-mode');
+      setDeepMode(isOn);
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && document.body.classList.contains('deep-reader-mode')) {
+        setDeepMode(false);
+        btn.focus();
+      }
     });
 
     var initiallyOn = localStorage.getItem(DEEP_READER_MODE_KEY) === 'on';
@@ -1077,15 +1433,13 @@ Important
     placeDeepBtn(initiallyOn);
   }
 
-  /* ─── External Links In New Tab ──────────────────────────────────────── */
+  /* ─── External Links In New Tab (Accessible) ──────────────────────────── */
   function setupExternalLinks() {
     var links = document.querySelectorAll('a[href]');
 
     links.forEach(function (link) {
       var href = link.getAttribute('href');
       if (!href) return;
-
-      // Ignore hash links and non-http protocols.
       if (href.charAt(0) === '#') return;
       if (/^(mailto:|tel:|javascript:)/i.test(href)) return;
 
@@ -1098,25 +1452,482 @@ Important
 
       if (!/^https?:$/i.test(url.protocol)) return;
 
-      // External links are those on a different host than the current page.
       if (url.host !== window.location.host) {
         link.setAttribute('target', '_blank');
         link.setAttribute('rel', 'noopener noreferrer');
+
+        var ariaLabel = link.getAttribute('aria-label');
+        if (ariaLabel) {
+          if (!/new tab/i.test(ariaLabel)) {
+            link.setAttribute('aria-label', ariaLabel + ' (opens in new tab)');
+          }
+        } else if (!link.querySelector('.visually-hidden')) {
+          var hint = document.createElement('span');
+          hint.className = 'visually-hidden';
+          hint.textContent = ' (opens in new tab)';
+          link.appendChild(hint);
+        }
       }
     });
   }
 
-  /* ─── Init ─────────────────────────────────────────────────────────────── */
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', function () {
-      insertBanner();
-      setupDeepReaderMode();
-      setupExternalLinks();
+  /* ─── Record Glossary Return Context ──────────────────────────────────── */
+  function setupGlossaryLinkTracking() {
+    var currentFile = (window.location.pathname.split('/').pop() || 'index.html');
+    if (currentFile === 'glossary.html') return;
+
+    var h1 = document.querySelector('#quarto-document-content h1');
+    var pageTitle = h1 ? h1.textContent.trim() : document.title;
+
+    document.querySelectorAll('a[href*="glossary.html#gloss-"]').forEach(function (link) {
+      link.addEventListener('click', function () {
+        try {
+          sessionStorage.setItem(GLOSSARY_RETURN_KEY, JSON.stringify({
+            href: currentFile,
+            title: pageTitle
+          }));
+        } catch (e) { /* ignore storage errors */ }
+      });
     });
-  } else {
+  }
+
+  /* ─── Glossary Interactive Filter & Return Link ───────────────────────── */
+  function setupGlossaryPage() {
+    var currentFile = (window.location.pathname.split('/').pop() || '');
+    if (currentFile !== 'glossary.html') return;
+
+    // Show contextual return link if arriving from another workbook chapter
+    var returnData = null;
+    try {
+      var raw = sessionStorage.getItem(GLOSSARY_RETURN_KEY);
+      if (raw) returnData = JSON.parse(raw);
+    } catch (e) { returnData = null; }
+
+    if (!returnData && document.referrer) {
+      try {
+        var refUrl = new URL(document.referrer);
+        if (refUrl.host === window.location.host) {
+          var refFile = refUrl.pathname.split('/').pop() || '';
+          if (refFile && refFile !== 'glossary.html') {
+            returnData = {
+              href: refFile,
+              title: refFile.replace(/\.html$/, '').replace(/module(\d)/i, 'Module $1')
+            };
+          }
+        }
+      } catch (e) { /* ignore */ }
+    }
+
+    if (returnData && returnData.href) {
+      var returnSlot = document.getElementById('glossary-return-slot');
+      if (returnSlot) {
+        var banner = document.createElement('div');
+        banner.className = 'glossary-return-banner';
+        var backLink = document.createElement('a');
+        backLink.href = returnData.href;
+        backLink.textContent = 'Return to ' + returnData.title;
+        banner.appendChild(document.createTextNode('Reading context: '));
+        banner.appendChild(backLink);
+        returnSlot.appendChild(banner);
+      }
+
+      if (window.location.hash && window.location.hash.indexOf('#gloss-') === 0) {
+        var target = document.getElementById(window.location.hash.slice(1));
+        var entry = target ? target.closest('.glossary-entry') : null;
+        if (entry && !entry.querySelector('.glossary-entry-back')) {
+          var entryBack = document.createElement('a');
+          entryBack.className = 'glossary-entry-back';
+          entryBack.href = returnData.href;
+          entryBack.textContent = '← Return to ' + returnData.title;
+          entry.appendChild(entryBack);
+        }
+      }
+    }
+
+    // Wire up live search + category filter buttons
+    var input = document.getElementById('glossary-filter-input');
+    var status = document.getElementById('glossary-filter-status');
+    var catButtons = document.querySelectorAll('.glossary-cat-btn');
+    var entries = Array.prototype.slice.call(document.querySelectorAll('.glossary-entry'));
+    var letterSections = Array.prototype.slice.call(document.querySelectorAll('#quarto-document-content section.level2'));
+    var activeCategory = 'all';
+    var timer = null;
+
+    if (!input || !entries.length) return;
+
+    function applyFilter() {
+      var query = input.value.trim().toLowerCase();
+      var visibleCount = 0;
+
+      entries.forEach(function (entry) {
+        var cat = (entry.getAttribute('data-category') || '').toLowerCase();
+        var text = entry.textContent.toLowerCase();
+        var matchesCat = activeCategory === 'all' || cat.indexOf(activeCategory) !== -1;
+        var matchesQuery = !query || text.indexOf(query) !== -1;
+        var show = matchesCat && matchesQuery;
+        entry.hidden = !show;
+        if (show) visibleCount += 1;
+      });
+
+      letterSections.forEach(function (sec) {
+        var secEntries = sec.querySelectorAll('.glossary-entry');
+        if (!secEntries.length) return;
+        var anyVisible = Array.prototype.some.call(secEntries, function (el) { return !el.hidden; });
+        sec.hidden = !anyVisible;
+      });
+
+      if (status) {
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          status.textContent = 'Showing ' + visibleCount + ' of ' + entries.length + ' glossary terms' +
+            (query ? ' matching "' + input.value.trim() + '"' : '') +
+            (activeCategory !== 'all' ? ' in category filter' : '') + '.';
+        }, 120);
+      }
+    }
+
+    input.addEventListener('input', applyFilter);
+
+    catButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activeCategory = (btn.getAttribute('data-category') || 'all').toLowerCase();
+        catButtons.forEach(function (b) {
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+        });
+        applyFilter();
+      });
+    });
+
+    if (status) {
+      status.textContent = 'Showing ' + entries.length + ' of ' + entries.length + ' glossary terms.';
+    }
+  }
+
+  /* ─── "Listen to This Page" (Web Speech API) ───────────────────────────── */
+  function setupListenToolbar() {
+    var main = document.getElementById('quarto-document-content');
+    if (!main || document.querySelector('.page-listen-bar')) return;
+
+    var bar = document.createElement('section');
+    bar.className = 'page-listen-bar';
+    bar.setAttribute('aria-label', 'Listen to this page');
+    bar.innerHTML =
+      '<div class="listen-row">' +
+        '<span class="listen-heading"><i class="bi bi-volume-up-fill" aria-hidden="true"></i> Listen</span>' +
+        '<button type="button" class="listen-btn-primary" id="bsc495-listen-play" aria-pressed="false">Listen</button>' +
+        '<button type="button" id="bsc495-listen-stop" disabled>Stop</button>' +
+        '<button type="button" id="bsc495-listen-prev" aria-label="Previous section" disabled>&laquo; Prev</button>' +
+        '<button type="button" id="bsc495-listen-next" aria-label="Next section" disabled>Next &raquo;</button>' +
+        '<span class="listen-select-group">' +
+          '<label for="bsc495-listen-rate">Speed</label>' +
+          '<select id="bsc495-listen-rate">' +
+            '<option value="0.75">0.75x</option>' +
+            '<option value="1" selected>1x</option>' +
+            '<option value="1.25">1.25x</option>' +
+            '<option value="1.5">1.5x</option>' +
+            '<option value="2">2x</option>' +
+          '</select>' +
+        '</span>' +
+        '<span class="listen-select-group" id="bsc495-voice-wrap" hidden>' +
+          '<label for="bsc495-listen-voice">Voice</label>' +
+          '<select id="bsc495-listen-voice"></select>' +
+        '</span>' +
+      '</div>' +
+      '<div class="listen-progress-row">' +
+        '<progress id="bsc495-listen-progress" value="0" max="100" aria-label="Reading progress"></progress>' +
+        '<p class="listen-status" id="bsc495-listen-status" aria-live="polite"></p>' +
+      '</div>';
+
+    var titleHeader = main.querySelector('#title-block-header');
+    if (titleHeader) {
+      titleHeader.insertAdjacentElement('afterend', bar);
+    } else {
+      main.insertBefore(bar, main.firstChild);
+    }
+
+    var playBtn = bar.querySelector('#bsc495-listen-play');
+    var stopBtn = bar.querySelector('#bsc495-listen-stop');
+    var prevBtn = bar.querySelector('#bsc495-listen-prev');
+    var nextBtn = bar.querySelector('#bsc495-listen-next');
+    var rateSel = bar.querySelector('#bsc495-listen-rate');
+    var voiceWrap = bar.querySelector('#bsc495-voice-wrap');
+    var voiceSel = bar.querySelector('#bsc495-listen-voice');
+    var progressEl = bar.querySelector('#bsc495-listen-progress');
+    var statusEl = bar.querySelector('#bsc495-listen-status');
+
+    // Synced compact button for Deep Reader Mode floating bar
+    var floatBtn = document.createElement('button');
+    floatBtn.type = 'button';
+    floatBtn.id = 'floating-listen-toggle';
+    floatBtn.setAttribute('aria-pressed', 'false');
+    floatBtn.innerHTML = '<i class="bi bi-volume-up-fill" aria-hidden="true"></i><span>Listen</span>';
+    getFloatingContainer().appendChild(floatBtn);
+
+    var savedRate = localStorage.getItem(LISTEN_RATE_KEY);
+    if (savedRate && rateSel.querySelector('option[value="' + savedRate + '"]')) {
+      rateSel.value = savedRate;
+    }
+
+    if (!('speechSynthesis' in window) || typeof window.SpeechSynthesisUtterance === 'undefined') {
+      playBtn.disabled = true;
+      floatBtn.disabled = true;
+      statusEl.textContent = 'Text-to-speech is not supported in this browser.';
+      return;
+    }
+
+    var synth = window.speechSynthesis;
+    var voices = [];
+
+    function populateVoices() {
+      var all = synth.getVoices ? synth.getVoices() : [];
+      var en = all.filter(function (v) { return /^en\b/i.test(v.lang); });
+      voices = en.length ? en : all;
+      voiceSel.innerHTML = '';
+      if (voices.length > 1) {
+        voices.forEach(function (v, idx) {
+          var opt = document.createElement('option');
+          opt.value = String(idx);
+          opt.textContent = v.name + (v.lang ? ' (' + v.lang + ')' : '');
+          voiceSel.appendChild(opt);
+        });
+        voiceWrap.hidden = false;
+      } else {
+        voiceWrap.hidden = true;
+      }
+    }
+
+    populateVoices();
+    if ('onvoiceschanged' in synth) {
+      synth.onvoiceschanged = populateVoices;
+    }
+
+    function collectBlocks() {
+      var nodes = main.querySelectorAll('h1, h2, h3, h4, p, li, figcaption, blockquote');
+      var list = [];
+      nodes.forEach(function (el) {
+        if (el.closest('.page-listen-bar, .module-resource-bar, .glossary-controls, .glossary-az-nav, .glossary-return-banner, .print-module-banner, #TOC, .page-navigation')) {
+          return;
+        }
+        if (el.closest('[hidden], [aria-hidden="true"]')) return;
+        // Skip duplicate wrapper paragraphs inside blockquotes or list items containing block <p>
+        if (el.tagName === 'LI' && el.querySelector('p')) return;
+        if (el.tagName === 'BLOCKQUOTE' && el.querySelector('p')) return;
+        var text = (el.innerText || el.textContent || '').replace(/\s+/g, ' ').trim();
+        if (text.length < 2) return;
+        list.push({ el: el, text: text });
+      });
+      return list;
+    }
+
+    var blocks = [];
+    var currentIndex = 0;
+    var state = 'idle'; // 'idle' | 'playing' | 'paused'
+    var currentHighlighted = null;
+    var speakSessionId = 0;
+
+    function clearHighlight() {
+      if (currentHighlighted) {
+        currentHighlighted.removeAttribute('data-listening-active');
+        currentHighlighted = null;
+      }
+    }
+
+    function updateControlsUI(statusText) {
+      if (state === 'playing') {
+        playBtn.textContent = 'Pause';
+        playBtn.setAttribute('aria-pressed', 'true');
+        floatBtn.setAttribute('aria-pressed', 'true');
+        floatBtn.innerHTML = '<i class="bi bi-pause-fill" aria-hidden="true"></i><span>Pause</span>';
+        stopBtn.disabled = false;
+        prevBtn.disabled = currentIndex <= 0;
+        nextBtn.disabled = currentIndex >= blocks.length - 1;
+      } else if (state === 'paused') {
+        playBtn.textContent = 'Resume';
+        playBtn.setAttribute('aria-pressed', 'true');
+        floatBtn.setAttribute('aria-pressed', 'true');
+        floatBtn.innerHTML = '<i class="bi bi-play-fill" aria-hidden="true"></i><span>Resume</span>';
+        stopBtn.disabled = false;
+        prevBtn.disabled = currentIndex <= 0;
+        nextBtn.disabled = currentIndex >= blocks.length - 1;
+      } else {
+        playBtn.textContent = 'Listen';
+        playBtn.setAttribute('aria-pressed', 'false');
+        floatBtn.setAttribute('aria-pressed', 'false');
+        floatBtn.innerHTML = '<i class="bi bi-volume-up-fill" aria-hidden="true"></i><span>Listen</span>';
+        stopBtn.disabled = true;
+        prevBtn.disabled = true;
+        nextBtn.disabled = true;
+      }
+
+      if (blocks.length > 0) {
+        progressEl.max = blocks.length;
+        progressEl.value = state === 'idle' ? 0 : Math.min(currentIndex + 1, blocks.length);
+      }
+      if (statusText) statusEl.textContent = statusText;
+    }
+
+    function speakAt(idx) {
+      blocks = collectBlocks();
+      if (!blocks.length) {
+        state = 'idle';
+        updateControlsUI('No readable text found on this page.');
+        return;
+      }
+      if (idx < 0) idx = 0;
+      if (idx >= blocks.length) {
+        stopReading('Finished reading this page.');
+        return;
+      }
+
+      speakSessionId += 1;
+      var session = speakSessionId;
+      synth.cancel();
+
+      currentIndex = idx;
+      state = 'playing';
+      clearHighlight();
+
+      var item = blocks[currentIndex];
+      item.el.setAttribute('data-listening-active', 'true');
+      currentHighlighted = item.el;
+      item.el.scrollIntoView({
+        behavior: prefersReducedMotion() ? 'auto' : 'smooth',
+        block: 'center'
+      });
+
+      var utter = new SpeechSynthesisUtterance(item.text);
+      utter.rate = parseFloat(rateSel.value) || 1;
+      var vIdx = parseInt(voiceSel.value, 10);
+      if (!isNaN(vIdx) && voices[vIdx]) {
+        utter.voice = voices[vIdx];
+      }
+
+      utter.onend = function () {
+        if (session !== speakSessionId || state !== 'playing') return;
+        speakAt(currentIndex + 1);
+      };
+
+      utter.onerror = function () {
+        if (session !== speakSessionId) return;
+        stopReading('Playback stopped.');
+      };
+
+      updateControlsUI('Reading section ' + (currentIndex + 1) + ' of ' + blocks.length + '.');
+      synth.speak(utter);
+    }
+
+    function stopReading(msg) {
+      speakSessionId += 1;
+      synth.cancel();
+      clearHighlight();
+      state = 'idle';
+      currentIndex = 0;
+      updateControlsUI(msg || ('Ready to listen (' + collectBlocks().length + ' sections).'));
+    }
+
+    function handlePlayPause() {
+      if (state === 'idle') {
+        speakAt(0);
+      } else if (state === 'playing') {
+        synth.pause();
+        state = 'paused';
+        updateControlsUI('Paused at section ' + (currentIndex + 1) + ' of ' + blocks.length + '.');
+      } else if (state === 'paused') {
+        synth.resume();
+        state = 'playing';
+        updateControlsUI('Reading section ' + (currentIndex + 1) + ' of ' + blocks.length + '.');
+      }
+    }
+
+    playBtn.addEventListener('click', handlePlayPause);
+    floatBtn.addEventListener('click', handlePlayPause);
+    stopBtn.addEventListener('click', function () { stopReading('Stopped.'); });
+    prevBtn.addEventListener('click', function () { speakAt(Math.max(0, currentIndex - 1)); });
+    nextBtn.addEventListener('click', function () { speakAt(currentIndex + 1); });
+
+    rateSel.addEventListener('change', function () {
+      localStorage.setItem(LISTEN_RATE_KEY, rateSel.value);
+      if (state === 'playing') {
+        speakAt(currentIndex);
+      }
+    });
+
+    voiceSel.addEventListener('change', function () {
+      if (state === 'playing') {
+        speakAt(currentIndex);
+      }
+    });
+
+    window.addEventListener('pagehide', function () { synth.cancel(); });
+    window.addEventListener('beforeunload', function () { synth.cancel(); });
+
+    blocks = collectBlocks();
+    updateControlsUI('Ready to listen (' + blocks.length + ' sections).');
+  }
+
+  /* ─── Branded Print Banner Injection (for Module PDF exports) ─────────── */
+  function setupPrintBanner() {
+    var main = document.getElementById('quarto-document-content');
+    if (!main || document.querySelector('.print-module-banner')) return;
+    var h1 = main.querySelector('h1.title') || main.querySelector('h1');
+    var titleText = h1 ? h1.textContent.trim() : document.title;
+
+    var banner = document.createElement('div');
+    banner.className = 'print-module-banner';
+    banner.setAttribute('aria-hidden', 'true');
+    banner.innerHTML =
+      '<img src="BSC495logo-transparent.png" alt="" class="print-banner-logo">' +
+      '<div class="print-banner-text">' +
+        '<p class="print-banner-course">NC State University &middot; BSC 495: The Hidden World\'s Code</p>' +
+        '<p class="print-banner-title"></p>' +
+        '<p class="print-banner-meta">Adapted from the Myco-Ed Curriculum &middot; Carlos C. Goller, Ph.D. &middot; CC BY</p>' +
+      '</div>';
+    banner.querySelector('.print-banner-title').textContent = titleText;
+    main.insertBefore(banner, main.firstChild);
+  }
+
+  /* ─── Back-to-Top Control ─────────────────────────────────────────────── */
+  function setupBackToTop() {
+    if (document.getElementById('back-to-top-btn')) return;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.id = 'back-to-top-btn';
+    btn.setAttribute('aria-label', 'Back to top');
+    btn.innerHTML = '<i class="bi bi-arrow-up" aria-hidden="true"></i><span>Top</span>';
+    btn.hidden = true;
+
+    btn.addEventListener('click', function () {
+      var target = document.querySelector('#quarto-document-content h1') || document.getElementById('quarto-document-content');
+      window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
+      if (target) {
+        if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+        setTimeout(function () { target.focus({ preventScroll: true }); }, prefersReducedMotion() ? 0 : 250);
+      }
+    });
+
+    document.body.appendChild(btn);
+    window.addEventListener('scroll', function () {
+      btn.hidden = window.scrollY < 400;
+    }, { passive: true });
+  }
+
+  /* ─── Init ─────────────────────────────────────────────────────────────── */
+  function init() {
+    setupAccessibilityLandmarks();
     insertBanner();
     setupDeepReaderMode();
     setupExternalLinks();
+    setupGlossaryLinkTracking();
+    setupGlossaryPage();
+    setupListenToolbar();
+    setupPrintBanner();
+    setupBackToTop();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
   }
 }());
 </script>
@@ -1660,13 +2471,24 @@ Important
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>CC BY, Carlos C. Goller</p>
+<p>CC BY, Carlos C. Goller | NC State University — BSC 495</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
     <div class="nav-footer-right">
-      &nbsp;
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="./glossary.html">
+<p>Glossary</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="./references.html">
+<p>References</p>
+</a>
+  </li>  
+</ul>
     </div>
   </div>
 </footer>

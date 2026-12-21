@@ -6,8 +6,8 @@
 <script src="module1-slides_files/libs/quarto-html/tippy.umd.min.js"></script>
 <link href="module1-slides_files/libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="module1-slides_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="module1-slides_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.11.9">
+<link href="module1-slides_files/libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.10">
 
   <meta name="author" content="Carlos C. Goller">
   <title>Module 1: Fungal Sampling</title>
@@ -34,7 +34,26 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
-  </style>
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
   <link rel="stylesheet" href="module1-slides_files/libs/revealjs/dist/theme/quarto-00ad5a49dff614330cd349bcec985ec3.css">
   <link rel="stylesheet" href="module-slides.css">
   <link href="module1-slides_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
@@ -52,7 +71,6 @@
     }
     .reveal .slide:not(.center) {
       height: 100%;
-      overflow-y: auto;
     }
     .reveal .slide.scrollable {
       overflow-y: auto;
@@ -134,7 +152,7 @@
   <div class="reveal">
     <div class="slides">
 
-<section id="title-slide" class="quarto-title-block center">
+<section id="title-slide" data-background-color="#4156A1" class="quarto-title-block center">
   <h1 class="title">Module 1: Fungal Sampling</h1>
   <p class="subtitle">BSC 495 — The Hidden World’s Code</p>
 
@@ -147,394 +165,79 @@ Carlos C. Goller
 </div>
 
 </section>
+<section id="overview" class="slide level2">
+<h2>Overview</h2>
+<p>Module 1 guides you from host plant selection to initial culturing of foliar fungal endophytes:</p>
+<ol type="1">
+<li><strong>Module 1.1</strong> — Lab prep &amp; water agar plate recipe</li>
+<li><strong>Module 1.2</strong> — Sample naming, coordinates, elevation &amp; canopy metadata</li>
+<li><strong>Module 1.3</strong> — Using iNaturalist for host &amp; culture observations</li>
+<li><strong>Module 1.4</strong> — Leaf collection, surface sterilization &amp; water agar plating</li>
+</ol>
+</section>
 <section>
-<section id="module-1-fungal-sampling" class="title-slide slide level1 unnumbered center">
-<h1>Module 1: Fungal Sampling</h1>
-<div class="callout callout-tip callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>📽️ Open Slides</strong></p>
-</div>
-<div class="callout-content">
-<p><a href="module1-slides.html">Open Module 1 Slides</a></p>
-</div>
-</div>
-</div>
+<section id="module-1.1" class="title-slide slide level1 center" data-background-color="#4156A1">
+<h1>Module 1.1</h1>
+<p><span class="divider-subtitle">Lab Prep &amp; Water Agar Media</span></p>
 </section>
-<section id="module-1.1-lab-prep-overview" class="title-slide slide level2 center">
-<h2>Module 1.1 – Lab Prep Overview</h2>
-
-</section>
-<section id="laboratory-preparation-instructions" class="slide level3">
-<h3>Laboratory Preparation Instructions</h3>
-<h4 id="materials-and-equipment">Materials and Equipment</h4>
-<ul class="task-list">
-<li><label><input type="checkbox">Cellophane discs (rinsed and individually wrapped before autoclaving)</label></li>
-<li><label><input type="checkbox">150x10mm Petri dishes</label></li>
-<li><label><input type="checkbox">60x15mm Petri dishes</label></li>
-<li><label><input type="checkbox">Bacteriological agar</label></li>
-<li><label><input type="checkbox">Potato Dextrose Agar (PDA)</label></li>
-<li><label><input type="checkbox">Forceps</label></li>
-<li><label><input type="checkbox">Scalpels or metal hole punch</label></li>
-<li><label><input type="checkbox">Parafilm</label></li>
-<li><label><input type="checkbox">Bleach</label></li>
-<li><label><input type="checkbox">Ethanol</label></li>
-<li><label><input type="checkbox">Sterile water</label></li>
-<li><label><input type="checkbox">Streptomycin (50 mg/ml stock solution)</label></li>
-<li><label><input type="checkbox">Laminar flow hood or clean bench (if available)</label></li>
-<li><label><input type="checkbox">Autoclave or pressure cooker</label></li>
-<li><label><input type="checkbox">Refrigerator for storing plates</label></li>
+<section id="materials-sterility" class="slide level2">
+<h2>Materials &amp; Sterility</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><strong>Supplies</strong></p>
+<ul>
+<li>150×10 mm &amp; 60×15 mm Petri dishes</li>
+<li>Bacteriological agar &amp; PDA</li>
+<li>Cellophane discs (autoclaved)</li>
+<li>Forceps, scalpels / hole punch, Parafilm</li>
+<li>Bleach, 70% ethanol, sterile water</li>
 </ul>
-<p><strong>Lab Prep and Sterility</strong> We will be working at the bench and without Bunsen burners. <strong>Be very careful and do not leave plates open for long periods.</strong> First, clean your work area with bleach, and/or ethanol. We will use clean benches and laminar flow hoods when available, but this is a good alternative for those without access to these resources.</p>
-<div class="callout callout-warning callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Warning</strong></p>
-</div>
-<div class="callout-content">
-<p>We will be working with fungi, which are generally not harmful to humans, but can cause allergic reactions in some individuals. Always practice good sterile technique and handle all materials with care. If you have any concerns about allergies or sensitivities, please consult with your instructor before beginning the lab.</p>
-<p>Additionally, we may not be able to work in a laminar flow hood, which increases the risk of contamination. Be extra cautious with sterile technique and be prepared for some contamination in your plates. <strong>Work carefully and do not leave plates open for long periods of time.</strong></p>
-</div>
-</div>
-</div>
-<p><strong><a href="glossary.qmd#gloss-wateragar">Water Agar</a> Plates:</strong> Student scholars isolate fungal <a href="glossary.qmd#gloss-endophyte">endophytes</a> from leaves on water agar. We use one 100x15mm Petri dish to plate up to 6 leaf discs (<a href="#/fig-Wateragar" class="quarto-xref">Figure&nbsp;3</a>).</p>
-<p><strong>Water Agar Recipe:</strong> Suspend 39 grams bacteriological agar in 1000 mL (1 L) distilled water. Heat to boiling to dissolve the medium completely (in most cases, this step can be skipped as autoclaving will dissolve media). Sterilize by autoclaving at 15 lbs pressure at 121 °C for 15 minutes.</p>
-<p>When the media is cool enough to handle with autoclave gloves, pour 100x15mm plates in a sterile environment. Do not let it cool too long as the media will solidify. Each 100x15mm plate holds approximately 20 ml media. If plates will be used immediately smaller amounts of media can be poured into plates. If plates will be stored, use larger amounts. Store plates (agar side up)in the original dish sleeve in a refrigerator (~4 °C) until use.</p>
-<p><strong>Disposal:</strong> Place all Petri dishes in an autoclavable bag and sterilize at 15 lbs. pressure at 121 °C for 15 minutes. Follow institutional protocol for post-sterilization disposal. Be sure that the disposal of any heavy metals or other chemicals is properly handled.</p>
+</div><div class="column" style="width:50%;">
+<p><strong>Bench Safety</strong></p>
+<ul>
+<li>Work carefully at the bench — <strong>minimize open-plate time</strong></li>
+<li>Disinfect surfaces with bleach and/or 70% ethanol</li>
+<li>Fungi are generally low risk but can trigger <strong>allergies</strong></li>
+<li>Autoclave used plates at <strong>121 °C / 15 psi for 15 min</strong></li>
+</ul>
+</div></div>
 </section>
-
-<section id="module-1.2-metadata-directions" class="title-slide slide level2 center">
-<h2>Module 1.2 – Metadata Directions</h2>
-
-</section>
-<section id="metadata" class="slide level3">
-<h3>Metadata</h3>
-<p><strong><a href="glossary.qmd#gloss-metadata">Metadata</a></strong> is the data providing information about other data. In this project, metadata refers to information related to the fungi you will study, including information about the substrate (e.g., plant host for fungal endophytes), location (latitude and longitude), elevation, images, fungal species, growth rates, assay information, images, and other variables. This document guides you through capturing this data and where to document it.</p>
-<p>Once you have selected the plant(s) that you will isolate fungi from, upload an image of each plant to your course’s <a href="glossary.qmd#gloss-inaturalist">iNaturalist</a> Project page. This part of the larger MycoEd Fungal Genomics Education Project. The fungi you isolate from this plant and the data associated with the fungal isolates will be linked back to this observation. These data will then be freely available to you and any other researchers interested in investigating fungal endophyte ecology and genomics.</p>
-<p>Record metadata on the <a href="https://docs.google.com/spreadsheets/d/1mwfepj-iDCfE9ZHvsbBmc7eAuIUaboug/edit?usp=sharing&amp;ouid=105826871227022710667&amp;rtpof=true&amp;sd=true"><strong>Endophyte spreadsheet</strong></a>. We will continue adding to this spreadsheet as we collect more data on our fungal isolates. This spreadsheet will be shared with you and your instructor/TA.</p>
-</section>
-<section id="inaturalist-plant-observation" class="slide level3">
-<h3>iNaturalist Plant Observation</h3>
-<p><a href="https://www.inaturalist.org/projects/nc-state-myco-ed">NC State Myco Ed on iNaturalist</a></p>
-</section>
-<section id="sample-naming" class="slide level3">
-<h3>Sample Naming</h3>
-<p>Your individual fungal isolates will be identified using several identifiers. The first will be the unique <strong>Host ID number from iNaturalist</strong> that identifies the host for the fungi you isolate. Second will be <strong>your initials</strong>. Please use at least 3 initials since some large courses may have students with shared initials. Third, <strong>each individual leaf you cultured fungi from will be a separate number</strong>. If you take multiple samples from the same leaf, they will be identified by letters. For example, if you have one leaf or needle with 3 different sections, they would be 1a, 1b, and 1c.</p>
-<p><strong>Example:</strong> You have leaves collected from a maple tree on your campus. This tree was logged in iNaturalist and given a unique field number MycoED_004 (or whatever format the field numbers are provided in by your instructor/TA and iNaturalist). Let’s assume your initials are ABC. From this collection, you have three leaves that you culture from: leaf 1, leaf 2, and leaf 3. From each of these leaves, you take six segments or sections, so these are letters a-f.&nbsp;So, if you isolate a fungus from the second leaf, third section, and your initials are ABC, the name of the isolate would look like MycoED_004_ABC_2c.</p>
-<p>With this naming scheme, anyone can trace the 1) plant host, 2) the researcher, 3) and the leaf and leaf section the fungal isolate came from. No other fungus will have this precise labeling unless additional fungi were isolated from this leaf section. After that step you will need to add additional identifiers.</p>
-</section>
-<section id="sample-location" class="slide level3 scrollable">
-<h3>Sample Location</h3>
-<p>Record latitude and longitude in decimal format. On a computer, go to iNaturalist observation. On the map, click on details at the bottom.</p>
-<p>From the dropdown menu. The Lat/Long is now shown. Click the copy button and paste it into the <a href="https://docs.google.com/spreadsheets/d/1mwfepj-iDCfE9ZHvsbBmc7eAuIUaboug/edit?usp=sharing&amp;ouid=105826871227022710667&amp;rtpof=true&amp;sd=true">Endophyte spreadsheet</a>.</p>
-<p>You can also find latitude/longitude coordinates on Google Maps.</p>
-<h4 id="for-android-phones">For Android phones</h4>
-<ol type="1">
-<li>Tap on the location.</li>
-<li>Copy the latitutde/longitude coordinates.</li>
-<li>Paste the information. The text is automatically in decimal degree format.</li>
-</ol>
-<h4 id="for-iphones">For iPhones</h4>
-<ol type="1">
-<li>Open the Google Maps app. Tap the “black triangle in a circle” icon to zoom to your location.</li>
-<li>Long touch on your location. This should open a tab at the bottom of the screen.</li>
-<li>Scroll up. You should see the latitude and longitude coordinates of that position, looking something like this: (45.1234567, -122.1234567).</li>
-<li>Long touch the coordinates, tap copy and then paste into an email or text.</li>
-</ol>
-</section>
-<section id="elevation" class="slide level3">
-<h3>Elevation</h3>
-<p>Record the elevation of the plant in meters. On a computer, go to iNaturalist observation and again, click on details at the bottom. 1. On a computer, go to iNaturalist observation and again, click on details at the bottom. 2. At the bottom of the details window, click macrostrat. 3. The next window will display elevation in meters in the upper right. Record this elevation.</p>
-</section>
-<section id="canopy" class="slide level3">
-<h3>Canopy</h3>
-<p>Record the portion of the canopy where the leaf was collected:</p>
-<div id="tbl-canopy-location" class="quarto-float quarto-figure quarto-figure-center">
-<figure class="quarto-float quarto-float-tbl">
-<figcaption class="quarto-float-caption-top quarto-float-caption quarto-float-tbl" id="tbl-canopy-location-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Table&nbsp;1: Table 1. Canopy location of leaf sample collection.
-</figcaption>
-<div aria-describedby="tbl-canopy-location-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
+<section id="water-agar-recipe" class="slide level2">
+<h2>Water Agar Recipe</h2>
 <table class="caption-top">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
 <thead>
 <tr class="header">
-<th>Canopy Location</th>
-<th>Portion</th>
+<th>Step</th>
+<th>Action</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td><strong>L-lower</strong></td>
-<td>Lower 1/3 of plant</td>
+<td>Suspend</td>
+<td>39 g bacteriological agar in 1 L distilled water <em>(per course recipe)</em></td>
 </tr>
 <tr class="even">
-<td><strong>M-middle</strong></td>
-<td>Middle 1/3 of plant</td>
+<td>Dissolve</td>
+<td>Heat to boiling (or dissolve during autoclaving)</td>
 </tr>
 <tr class="odd">
-<td><strong>U-upper</strong></td>
-<td>Upper 1/3 of plant</td>
+<td>Sterilize</td>
+<td>Autoclave at <strong>121 °C / 15 psi for 15 min</strong></td>
+</tr>
+<tr class="even">
+<td>Pour</td>
+<td>~20 mL per 100×15 mm plate in sterile conditions</td>
+</tr>
+<tr class="odd">
+<td>Store</td>
+<td>Agar side up in sleeve at <strong>~4 °C</strong></td>
 </tr>
 </tbody>
 </table>
-</div>
-</figure>
-</div>
-</section>
-
-<section id="module-1.3-using-inaturalist" class="title-slide slide level2 center">
-<h2>Module 1.3 – Using iNaturalist</h2>
-
-</section>
-<section id="using-inaturalist" class="slide level3">
-<h3>Using iNaturalist</h3>
-<p>We will be sampling plant tissue and isolating endophytic fungi for an experiment in fungal genomics. Part of this research will include the collection of important meta-data which includes latitude and longitude information, sampled material/host, and taxonomic information. To facilitate this we are using iNaturalist.</p>
-<h4 id="homework-assignment-1-get-set-up-to-use-inaturalist">Homework Assignment 1: Get Set Up to Use iNaturalist</h4>
-<ul>
-<li>Go to <a href="https://www.inaturalist.org/">iNaturalist</a> and make an account if you don’t already have one.</li>
-<li>Download the iNaturalist App to your phone.</li>
-<li>Give your iNaturalist user ID to your course instructor or TA. They will need this to add you to the course project. Be sure to ask your instructor for the name of the course project.</li>
-<li>Join your course project. Within your iNaturalist account, go to: Community&gt;Projects Assuming you’re invited you should see the name of your course project. Join the project. If you don’t see it, send your iNaturalist user ID to your Instructor or TA to receive an invitation.</li>
-<li>Add your name to iNaturalist or coontact your instructor with the information you will want to use and share.
-<ul>
-<li>For your name to display properly you need it spelled out in your profile.</li>
-<li>Log into iNaturalist.</li>
-<li>Go to your profile icon in the top right.</li>
-<li>Select Account Settings.</li>
-<li>Type your real name into the space under Display Name.</li>
-</ul></li>
-<li>iNaturalist Application Settings on your phone.
-<ul>
-<li>Go to settings on your phone.</li>
-<li>Turn off “Automatic Upload” (recommended).</li>
-<li>Adjust settings as they suit you.</li>
-</ul></li>
-</ul>
-<p><strong>Learn how to use iNaturalist to make observations for scientific research.</strong> iNaturalist makes documenting samples easy through observations. We will use this to help collect the metadata on our specimens in the upcoming lab. To prepare yourself, please review the following resources.</p>
-<h4 id="homework-assignment-2-review-videos-on-how-to-document-fungi">Homework Assignment 2: Review Videos on How to Document Fungi</h4>
-<ul class="task-list">
-<li><label><input type="checkbox"><a href="https://www.inaturalist.org/pages/getting+started">Getting Started</a></label></li>
-<li><label><input type="checkbox"><a href="https://inaturalist.freshdesk.com/en/support/solutions/folders/151000547795">iNaturalist Videos</a></label></li>
-<li><label><input type="checkbox"><a href="https://youtu.be/EgZw37NjxkA">NAMA/FunDiS How To Collect Research Specimens</a></label></li>
-</ul>
-<iframe data-external="1" src="https://www.youtube.com/embed/EgZw37NjxkA" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe>
-<ul class="task-list">
-<li><label><input type="checkbox"><a href="https://fundis.org/get-started/photograph">FunDiS Photography</a></label></li>
-</ul>
-<p>Our protocol will be specific to our project, but we will borrow from any/all of the video guides shown above.</p>
-</section>
-<section id="making-observations-for-your-mycology-course-myco-ed" class="slide level3 scrollable">
-<h3>Making observations for your mycology course (Myco-Ed)</h3>
-<p>To make the best use of iNaturalist as a tool for this course, and the broader MycoEd Project, you need to make quality observations of plant hosts, and the fungal endophyte cultures that come from these plants.</p>
-<h4 id="observations-of-plant-hosts">Observations of Plant Hosts</h4>
-<ol type="1">
-<li>Open your iNaturalist Application.</li>
-<li>Make an observation of one host plant by taking a picture of it.
-<ol type="a">
-<li>Find the camera icon in the app and take a picture of your plant.</li>
-<li>Include one field label in an image of the plant. (review examples)</li>
-<li>Take images from multiple perspectives: whole plant, leaves, flowers &amp; fruits, branches, trunk…</li>
-</ol></li>
-<li>Alternatively, take images on your phone and upload them to iNaturalist. Again, make sure you are including a field label in your images.</li>
-<li>Before saving the observation, add it to your course project using the app.
-<ol type="a">
-<li>Go to “Projects”</li>
-<li>Select the course project.</li>
-</ol></li>
-</ol>
-<div class="callout callout-tip callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Tip</strong></p>
-</div>
-<div class="callout-content">
-<p>You must join the course project before this step. Refer to the third bullet point at the beginning of these instructions.</p>
-</div>
-</div>
-</div>
-<ol start="5" type="1">
-<li>Click Done to save your observation.</li>
-<li>Assuming you’ve turned “automatic upload” off, you will need to manually upload your observation. This will appear green on your phone until it is uploaded.</li>
-<li>Double-check your observation online.
-<ol type="a">
-<li>It will appear on your account if it was uploaded correctly.</li>
-</ol></li>
-<li>Add Myco-Ed ID. This will attach the field label ID number to this host observation.
-<ol type="a">
-<li>Under Observations Fields, on the lower right portion of the page, type “MycoEd”</li>
-<li>Select “MycoEd ID” from the dropdown that appears.</li>
-<li>Add the field label ID number assigned to this host in the blank field under MycoEd ID.</li>
-<li>Click “Add”.</li>
-</ol></li>
-</ol>
-<p>Under Project you should see the name for your course project. If not, click on the open field and the course project’s name should appear in the drop-down menu. Select the</p>
-<h4 id="observations-of-fungal-cultures">Observations of Fungal Cultures</h4>
-<p>Protocols for making observations of fungal cultures that follow the same steps as above with some added metadata that will go in as “Observation Fields”.</p>
-<ol start="9" type="1">
-<li>Open your iNaturalist Application.
-<ol type="a">
-<li>Alternatively, take images on your phone and upload them to iNaturalist.</li>
-</ol></li>
-<li>Make an observation of the fungal isolate by taking a picture of it.
-<ol type="a">
-<li>Take pictures from the top and bottom, including the label.</li>
-</ol></li>
-<li>Before saving the observation, add it to your course project using the app.
-<ol type="a">
-<li>Follow the instructions detailed above.</li>
-</ol></li>
-<li>Click Done to save your observation.</li>
-<li>Manually upload your observation. This will appear green on your phone until it is uploaded.</li>
-<li>Double-check your observation online.
-<ol type="a">
-<li>It will appear on your account if it was uploaded correctly.</li>
-</ol></li>
-</ol>
-<h4 id="adding-inaturalist-observation-fields">Adding iNaturalist Observation Fields</h4>
-<ol start="15" type="1">
-<li>Add MycoEd ID. This will attach the field label ID number to this host observation.
-<ol type="a">
-<li>Follow the above directions.</li>
-<li>The format of the MycoEd ID of fungal isolates should be in the form of: MycoEd Host ID_Your Initials_Leaf and Fragment number. Example: MycoEd_004_ABC_2c See: Myco-Ed Module 1.1 - Metadata, under the Sample Naming section</li>
-</ol></li>
-<li>Add other iNaturalist Observation Fields
-<ol type="a">
-<li>For ITS sequence data from fungal isolates, use DNA Sequence ITS</li>
-<li>To link to the host iNaturalist observation for this fungus, use the Host Observation Observation Field and add the URL to the host observation.</li>
-</ol></li>
-</ol>
-</section>
-
-<section id="module-1.4-fungal-sampling-and-culturing" class="title-slide slide level2 center">
-<h2>Module 1.4 – Fungal Sampling and Culturing</h2>
-
-</section>
-<section id="purpose" class="slide level3">
-<h3>Purpose</h3>
-<p>This lab session will introduce you to sterile/aseptic technique, culturing, isolating, and documenting fungal growth.</p>
-</section>
-<section id="introduction" class="slide level3">
-<h3>Introduction</h3>
-<p>Every species of plant surveyed to date hosts a multitude of fungal <strong>endophytes</strong>. These symbiotic fungi exist in all plant tissues, including leaves, bark, roots, and reproductive structures such as flowers and seeds. Observation of leaves can provide information on potential plant disesase, including fungal infections. This is illustrated in <a href="#/fig-leafpathologies" class="quarto-xref">Figure&nbsp;1</a>, which depicts a variety of leaf pathologies. Fungal endophytes can be cultured from healthy plant tissue, and these fungi can be important for plant health and fitness. These fungi can be mutualistic, commensal, or parasitic. They can also be latent pathogens that cause disease under certain conditions.</p>
-<p>All lineages of fungi contain endophytic species, however the majority of fungal endophytes described to date are Ascomycetes. Research has shown that fungal endophytes impact both plant species fitness and plant community fitness. Fungal endophytes can confer abiotic and biotic stress tolerance, influence biomass and water consumption, and alter resource allocation. The fungi live either between the plant cells, between the cell wall and the cell membrane, or sometimes even within the cell membrane. This project is part of the MycoEd Fungal Genomics Education Project. <strong>The goal of this long-term research project is to produce fungal reference genomes to better understand their biology.</strong></p>
-
-<img data-src="images/LeafPathologies.png" class="quarto-figure quarto-figure-center r-stretch" data-lightbox="true" alt="Illustration of several plant leaves of different shapes and sizes, showing common leaf pathologies such as spots and lesions." id="fig-leafpathologies"><p class="caption">
-Figure&nbsp;1: Fungal Sampling. Leaves have different shapes and sizes. Leaf pathologies and diseases can be identified by inspection of leaves. Figure created with BioRender.com.
-</p></section>
-<section id="learning-goals" class="slide level3 scrollable">
-<h3>Learning Goals</h3>
-<ol type="1">
-<li><strong>Document</strong> fungal isolation using iNaturalist</li>
-<li><strong>Practice</strong> sterile technique</li>
-<li><strong>Culture</strong> and <strong>isolate</strong> fungi</li>
-<li><strong>Investigate</strong> fungal endophytes</li>
-<li><strong>Characterize</strong> morphology of fungal cultures</li>
-</ol>
-</section>
-<section id="materials" class="slide level3">
-<h3>Materials</h3>
-<ul class="task-list">
-<li><label><input type="checkbox">3 large water agar Petri plates (150 x 10 mm)per student - these are for initial isolation</label></li>
-<li><label><input type="checkbox">Sharpie or marker for labeling plates</label></li>
-<li><label><input type="checkbox">Parafilm</label></li>
-<li><label><input type="checkbox">Paper towels</label></li>
-<li><label><input type="checkbox">Gloves</label></li>
-<li><label><input type="checkbox">Bleach</label></li>
-<li><label><input type="checkbox">Ethanol</label></li>
-<li><label><input type="checkbox">Scissors</label></li>
-<li><label><input type="checkbox">Metal hole punch</label></li>
-<li><label><input type="checkbox">Forceps</label></li>
-</ul>
-</section>
-<section id="instructions" class="slide level3 scrollable">
-<h3>Instructions</h3>
-<h4 id="isolation-of-fungi-from-leaves">Isolation of Fungi from Leaves</h4>
-<p>Before you begin, read through the entire instructions. Be sure to consult your instructor if you have any questions.</p>
-<p><strong>Formulate your Research Question</strong></p>
-<p>You will attempt to culture fungi from a total of 18 leaf sections. You may use any combination of plant species, individual plants, leaf portions, or leaf cuttings in your setup. Choose a combination that interests you. Are you interested in capturing the diversity within an individual plant? If so, are you interested in looking at the diversity of endophytes within the canopy of individual plants? For this question, you would plate leaves from lower, middle, and upper canopies. Are you interested in documenting the fungal endophyte diversity within a plant species? For this investigation, collect leaves from multiple individuals of the same species. Perhaps you want to compare species diversity between different plant species. To investigate this question, collect plant leaves from a variety of plant species.</p>
-<p><strong>Design your Experimental Setup</strong></p>
-<p>Once you have decided what endophyte communities you would like to explore, obtain green leaves from your target host plants. These can be from deciduous or evergreen plants, including needles from conifers. You should plate your leaves within 24 hours of collection. Refrigerate your leaves if you need to store them between collection and plating.</p>
-<p><strong>Metadata</strong></p>
-<p>Upload an image of the plants you have chosen to your course’s iNaturalist Project page. Follow the instructions in Module 1.1 - Metadata Directions to be sure you have documented all necessary metadata.</p>
-<p><strong>Sampling Endophytes</strong></p>
-<h4 id="materials-needed">Materials needed</h4>
-<ul class="task-list">
-<li><label><input type="checkbox">Your phone with iNaturalist.</label></li>
-<li><label><input type="checkbox">Sample labels with unique ID numbers.</label></li>
-<li><label><input type="checkbox">Paper bags for samples.</label></li>
-<li><label><input type="checkbox">Clippers, scissors, or a knife to sample leaves.</label></li>
-</ul>
-<h4 id="protocol">Protocol</h4>
-<ol type="1">
-<li>Find a tree, or other plant to sample. Ideally, one that has healthy leaves.</li>
-<li>Make an iNaturalist observation of the plant on your phone or device.
-<ol type="a">
-<li>Take multiple photos.
-<ol type="i">
-<li>At least one of the entire plant.</li>
-<li>Multiple closer pictures of the leaves, bark, any flowers or fruit…</li>
-<li>At least one observation must include one sample label with an ID number.</li>
-</ol></li>
-<li>Go to the projects section on iNaturalist.
-<ol type="i">
-<li>Select “Your iNaturalist Project.”</li>
-</ol></li>
-<li>Save the observation on iNaturalist.
-<ol type="i">
-<li>Follow instructions in Module 1.2 Using iNaturalist</li>
-</ol></li>
-</ol></li>
-<li>As indicated in <a href="#/fig-leafsampling" class="quarto-xref">Figure&nbsp;2</a>, place the label in a paper bag. Record your information on the label including the unique ID number, date, location, and any other relevant information. This will be important for tracking your samples and linking them to your iNaturalist observation.</li>
-<li>Sample up to three leaves using your cutting instrument.</li>
-<li>Put the leaf samples into the bag.</li>
-</ol>
-<div id="fig-leafsampling" class="quarto-float quarto-figure quarto-figure-center" data-fig-align="center" data-lightbox="Leaf sampling" alt="Fungal Sampling. Collect one sample/leaf per bag and complete the required information on each label.">
-<figure class="quarto-float quarto-float-fig">
-<div aria-describedby="fig-leafsampling-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img data-src="images/LeafSampling.png" class="quarto-figure quarto-figure-center" data-lightbox="Leaf sampling" alt="Fungal Sampling. Collect one sample/leaf per bag and complete the required information on each label.">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-leafsampling-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;2: Fungal Sampling. Collect one sample/leaf per bag and complete the required information on each label. Figure created with BioRender.com.
-</figcaption>
-</figure>
-</div>
-<h4 id="culturing-fungi-from-leaves">Culturing Fungi From Leaves</h4>
-<p>You have 3 larger (150x10mm) Petri dishes that contain water agar. Water agar media is more clear (whitish to translucent) than the smaller Petri dishes which contain Potato Dextrose Agar (PDA). These water agar plates will be used for Part I of this exercise. Section each of these into 6 regions as depicted in <a href="#/fig-Wateragar" class="quarto-xref">Figure&nbsp;3</a>. This will provide you space to culture 18 leaf sections.</p>
-<p>Gather all supplies including sterilized water, 70% ethanol, and 10% bleach solution. Label the Petri dishes and read through procedures before starting. Place bleach solution and sterile water in a container with enough space to dip leaf tissue. Use the provided scalpel or metal paper hole punch from your lab kit to take leaf subsamples.</p>
-<p>Label the <a href="#/fig-Wateragar" class="quarto-xref">Figure&nbsp;3</a> plate with your name and divide into six sections. Label each section with the unique ID number for the leaf sample you will be plating in that section. For example, if you are plating leaf 1a in the first section, label that section “1a”. If you are plating leaf 2b in the second section, label that section “2b”, and so on.</p>
-<div id="fig-Wateragar" class="quarto-float quarto-figure quarto-figure-center" data-fig-align="center" data-lightbox="true" alt="Water agar plate division into sections and labeling.">
-<figure class="quarto-float quarto-float-fig">
-<div aria-describedby="fig-Wateragar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img data-src="images/WaterAgar.png" class="quarto-figure quarto-figure-center" data-lightbox="true" alt="Water agar plate division into sections and labeling.">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-Wateragar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;3: Water Agar Plates. Take a large water agar plate and divide it into six sections using a ruler and marker. Label each section with the unique ID number for the leaf sample you will be plating in that section. Figure created with BioRender.com.
-</figcaption>
-</figure>
-</div>
-<ol type="1">
-<li>Sanitize/sterilize all work surfaces. Wipe surfaces with ethanol. Choose a working location with the least amount of airflow to prevent contamination.</li>
-<li>Sterilize tools (scalpel or hole punch and forceps). Use ethanol and allow to air dry.</li>
-<li>Cut leaf tissues. You may take as many cuttings from each leaf as desired. Be sure to label cuttings appropriately as described above. Cuttings should be ~1 cm.</li>
-<li><a href="glossary.qmd#gloss-surfacesterilization">Surface sterilize</a> leaf tissue. Using sterilized forceps (heat and cool as above), immerse each cutting in 10% bleach solution for 10 seconds.
-<ol type="a">
-<li>To prepare the bleach solution, sterilize water by boiling water for 10 minutes. You will need enough water for the bleach solution and rinse step. Distilled water is preferred. If unavailable, use tap water. Let water cool to room temperature before coming into contact with plant tissue.</li>
-<li>Mix 1ml (1/4 teaspoon) household bleach with 500 ml (2 cups) sterilized water.</li>
-</ol></li>
-<li>Rinse leaf tissue. Transfer leaf cutting from bleach solution using forceps and swirl in sterile water or 70% ethanol to rinse. Let excess water drip off leaf cutting or place on clean kimwipes to dry.</li>
-<li>Add tissue to water agar. Place up to 6 leaf cuttings per plate of water agar labeled as described <a href="#/fig-SamplesWaterAgar" class="quarto-xref">Figure&nbsp;4</a>. The water agar plates are the larger plates that contain clear to whitish media. Use sterile technique. Be sure to sterilize forceps (heat with flame and cool) in between each leaf transfer.</li>
-<li>Seal the Petri dish with Parafilm. This is a stretchy material similar to Saran Wrap. Cut a strip a little wider than the Petri dish. Remove the paper backing. Hold one end of the Parafilm strip on the lip of the Petri dish so that the gap between the lid and base is covered by the Parafilm. Keeping one end fixed with one hand, stretch and wrap the parafilm around the Petri dish, sealing the gap between the lid and base of the Petri dish. The stretching of the Parafilm will facilitate the seal, you will not need any tape to keep the Parafilm in place.</li>
-<li>Incubate at room temperature in the dark and examine for growth each day.</li>
-</ol>
 <div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
@@ -544,31 +247,175 @@ Figure&nbsp;3: Water Agar Plates. Take a large water agar plate and divide it in
 <p><strong>Note</strong></p>
 </div>
 <div class="callout-content">
-<p>In the summer of 2026 we incubated at 28 °C, but room temperature is fine. You should see fungal growth within 3-7 days. If you do not see growth after 7 days, you can try re-plating the leaf tissue on a fresh water agar plate. If you have access to a laminar flow hood or clean bench, you can also try plating on PDA media which may facilitate fungal growth.</p>
+<p>Water agar lacks added nutrients, encouraging endophytes to emerge slowly from inside the leaf tissue before subculturing onto nutrient-rich PDA.</p>
 </div>
 </div>
 </div>
-<div id="fig-SamplesWaterAgar" class="quarto-float quarto-figure quarto-figure-center" data-fig-align="center" data-lightbox="true" alt="Place leaf samples on water agar plates.">
-<figure class="quarto-float quarto-float-fig">
-<div aria-describedby="fig-SamplesWaterAgar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img data-src="images/LeafSamplesWaterAgar.png" class="quarto-figure quarto-figure-center" data-lightbox="true" alt="Place leaf samples on water agar plates.">
-</div>
-<figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-SamplesWaterAgar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-Figure&nbsp;4: Place Leaf Samples on Water Agar Plates. Take a large water agar plate and divide it into six sections using a ruler and marker. Place leaf samples in each section after surface sterilizing and rinsing in ethanol. Figure created with BioRender.com.
-</figcaption>
+</section></section>
+<section>
+<section id="module-1.2" class="title-slide slide level1 center" data-background-color="#4156A1">
+<h1>Module 1.2</h1>
+<p><span class="divider-subtitle">Metadata &amp; Sample Naming</span></p>
+</section>
+<section id="sample-naming-convention" class="slide level2">
+<h2>Sample Naming Convention</h2>
+<p>Every fungal isolate carries a <strong>traceable unique identifier</strong>:</p>
+<p><code>HostID_Initials_LeafNumberSection</code></p>
+<p>Example: <strong><code>MycoEd_004_ABC_2c</code></strong></p>
+<ul>
+<li><strong><code>MycoEd_004</code></strong> — Host plant field ID from iNaturalist</li>
+<li><strong><code>ABC</code></strong> — At least <strong>3 initials</strong> of the collector</li>
+<li><strong><code>2c</code></strong> — Leaf <code>2</code>, cutting/section <code>c</code> (<code>a</code>–<code>f</code>)</li>
+</ul>
+</section>
+<section id="recording-location-elevation-canopy" class="slide level2">
+<h2>Recording Location, Elevation &amp; Canopy</h2>
+<div class="columns">
+<div class="column" style="width:55%;">
+<p><strong>Location &amp; Elevation</strong></p>
+<ul>
+<li>Record <strong>latitude &amp; longitude</strong> in decimal degrees (via iNaturalist details or Google Maps)</li>
+<li>Retrieve <strong>elevation (m)</strong> via iNaturalist → Details → <strong>Macrostrat</strong></li>
+<li>Enter all metadata in the shared <strong>Endophyte Spreadsheet</strong></li>
+</ul>
+</div><div class="column" style="width:45%;">
+<p><strong>Canopy Zones</strong></p>
+<table class="caption-top">
+<thead>
+<tr class="header">
+<th>Code</th>
+<th>Portion of Plant</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>L</strong></td>
+<td>Lower 1/3 of plant</td>
+</tr>
+<tr class="even">
+<td><strong>M</strong></td>
+<td>Middle 1/3 of plant</td>
+</tr>
+<tr class="odd">
+<td><strong>U</strong></td>
+<td>Upper 1/3 of plant</td>
+</tr>
+</tbody>
+</table>
+</div></div>
+</section></section>
+<section>
+<section id="module-1.3" class="title-slide slide level1 center" data-background-color="#4156A1">
+<h1>Module 1.3</h1>
+<p><span class="divider-subtitle">Documenting with iNaturalist</span></p>
+</section>
+<section id="host-culture-observation-workflow" class="slide level2">
+<h2>Host &amp; Culture Observation Workflow</h2>
+<ol type="1">
+<li>Create an iNaturalist account, install the app, and <strong>disable Automatic Upload</strong></li>
+<li>Join your course <strong>Traditional Project</strong> (using your real Display Name)</li>
+<li><strong>Host plants:</strong> photograph whole plant, leaves, bark/fruit, <strong>plus a field label</strong></li>
+<li><strong>Fungal cultures:</strong> photograph top and bottom of labeled plates</li>
+<li>Attach required Observation Fields:
+<ul>
+<li><strong><code>MycoEd ID</code></strong> (host ID or isolate ID)</li>
+<li><strong><code>Host Observation</code></strong> URL (links isolate back to host)</li>
+<li><strong><code>DNA Sequence ITS</code></strong> (added after Module 4)</li>
+</ul></li>
+</ol>
+</section></section>
+<section>
+<section id="module-1.4" class="title-slide slide level1 center" data-background-color="#4156A1">
+<h1>Module 1.4</h1>
+<p><span class="divider-subtitle">Sampling &amp; Culturing Fungal Endophytes</span></p>
+</section>
+<section id="why-study-foliar-endophytes" class="slide level2">
+<h2>Why Study Foliar Endophytes?</h2>
+<ul>
+<li><strong>Every plant species</strong> surveyed hosts diverse fungal endophytes <span class="citation" data-cites="rodriguez2009 arnold2007">(<a href="#/references" role="doc-biblioref" onclick="">Rodriguez et al. 2009</a>; <a href="#/references" role="doc-biblioref" onclick="">Arnold and Lutzoni 2007</a>)</span></li>
+<li>Most cultured foliar endophytes belong to the phylum <strong>Ascomycota</strong> <span class="citation" data-cites="arnold2007">(<a href="#/references" role="doc-biblioref" onclick="">Arnold and Lutzoni 2007</a>)</span></li>
+<li>Roles range from <strong>mutualistic</strong> (stress tolerance) to commensal or latent pathogens <span class="citation" data-cites="rodriguez2009">(<a href="#/references" role="doc-biblioref" onclick="">Rodriguez et al. 2009</a>)</span></li>
+<li>Myco-Ed builds open reference genomes to study endophyte ecology <span class="citation" data-cites="branco2025">(<a href="#/references" role="doc-biblioref" onclick="">Branco et al. 2025</a>)</span></li>
+</ul>
+</section>
+<section id="inspecting-leaf-health-pathologies" class="slide level2">
+<h2>Inspecting Leaf Health &amp; Pathologies</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="images/LeafPathologies.png" alt="Diagram comparing healthy and diseased plant leaves of varied shapes and sizes, illustrating common pathologies including spots, blotches, lesions, yellowing, and rust-like pustules." height="440"></p>
+<figcaption>Diagram comparing healthy and diseased plant leaves of varied shapes and sizes, illustrating common pathologies including spots, blotches, lesions, yellowing, and rust-like pustules.</figcaption>
 </figure>
 </div>
 </section>
-<section class="slide level3">
-
+<section id="field-collection-protocol" class="slide level2">
+<h2>Field Collection Protocol</h2>
+<div class="columns">
+<div class="column" style="width:45%;">
+<ol type="1">
+<li>Choose a plant &amp; design your sampling question (canopy, species, or individuals)</li>
+<li>Log host plant on <strong>iNaturalist</strong> with field label</li>
+<li>Place label + <strong>1 leaf per paper bag</strong> (collect up to 3 leaves)</li>
+<li>Plate within <strong>24 hours</strong> (refrigerate if storing)</li>
+</ol>
+</div><div class="column" style="width:55%;">
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="images/LeafSampling.png" alt="Step-by-step illustration showing a collector placing one sampled leaf per labeled paper bag, with required metadata fields including sample ID, date, location, and host information." height="400"></p>
+<figcaption>Step-by-step illustration showing a collector placing one sampled leaf per labeled paper bag, with required metadata fields including sample ID, date, location, and host information.</figcaption>
+</figure>
+</div>
+</div></div>
 </section>
-
-<section id="continue-in-workbook" class="title-slide slide level2 center">
+<section id="labeling-water-agar-plates" class="slide level2">
+<h2>Labeling Water Agar Plates</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="images/WaterAgar.png" alt="Illustration of a large circular water agar Petri dish divided with marker lines into six equal pie-wedge sections labeled 1a through 1f for organizing individual leaf cuttings." height="440"></p>
+<figcaption>Illustration of a large circular water agar Petri dish divided with marker lines into six equal pie-wedge sections labeled 1a through 1f for organizing individual leaf cuttings.</figcaption>
+</figure>
+</div>
+<p>Divide each of 3 water agar plates into <strong>6 wedges</strong> = <strong>18 leaf cuttings</strong> per student.</p>
+</section>
+<section id="surface-sterilization-plating-steps" class="slide level2">
+<h2>Surface Sterilization &amp; Plating Steps</h2>
+<ol type="1">
+<li>Sanitize bench with ethanol; sterilize tools and air dry</li>
+<li>Cut <strong>~1 cm</strong> leaf segments (or punch discs) and track labels</li>
+<li>Immerse in <strong>10% bleach for 10 seconds</strong> <em>(1 mL bleach + 500 mL cooled boiled water)</em></li>
+<li>Rinse in <strong>sterile water or 70% ethanol</strong>; blot dry on Kimwipe</li>
+<li>Transfer up to <strong>6 cuttings per water agar plate</strong> with sterile forceps</li>
+<li>Seal with <strong>Parafilm</strong> and incubate in the dark (<strong>room temp or 28 °C</strong>) for <strong>3–7 days</strong></li>
+</ol>
+</section>
+<section id="plating-leaf-discs-on-water-agar" class="slide level2">
+<h2>Plating Leaf Discs on Water Agar</h2>
+<div class="quarto-figure quarto-figure-center">
+<figure>
+<p><img data-src="images/LeafSamplesWaterAgar.png" alt="Illustration showing surface-sterilized leaf discs transferred with forceps into the six labeled wedge sections of a water agar Petri dish before sealing with Parafilm." height="440"></p>
+<figcaption>Illustration showing surface-sterilized leaf discs transferred with forceps into the six labeled wedge sections of a water agar Petri dish before sealing with Parafilm.</figcaption>
+</figure>
+</div>
+</section>
+<section id="references" class="slide level2 smaller scrollable">
+<h2>References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-arnold2007" class="csl-entry" role="listitem">
+Arnold, A. E., and F. Lutzoni. 2007. <span>“Diversity and Host Range of Foliar Fungal Endophytes: Are Tropical Leaves Biodiversity Hotspots?”</span> <em>Ecology</em> 88 (3): 541–49. <a href="https://doi.org/10.1890/05-1459">https://doi.org/10.1890/05-1459</a>.
+</div>
+<div id="ref-branco2025" class="csl-entry" role="listitem">
+Branco, S., P. G. Avis, K. Barry, et al. 2025. <span>“<span>Myco-Ed</span>: Mycological Curriculum for Education and Discovery.”</span> <em>PLOS Pathogens</em> 21 (7): e1013303. <a href="https://doi.org/10.1371/journal.ppat.1013303">https://doi.org/10.1371/journal.ppat.1013303</a>.
+</div>
+<div id="ref-rodriguez2009" class="csl-entry" role="listitem">
+Rodriguez, R. J., Jr. White J. F., A. E. Arnold, and R. S. Redman. 2009. <span>“Fungal Endophytes: Diversity and Functional Roles.”</span> <em>New Phytologist</em> 182 (2): 314–30. <a href="https://doi.org/10.1111/j.1469-8137.2009.02773.x">https://doi.org/10.1111/j.1469-8137.2009.02773.x</a>.
+</div>
+</div>
+</section>
+<section id="continue-in-workbook" class="slide level2 center">
 <h2>Continue in Workbook</h2>
-<p><a href="module1.html" class="back-to-module">Back to Module 1 Workbook</a></p>
+<p>Watch the FunDiS collection video and review full procedures in the workbook.</p>
+<p><a href="module1.html" class="back-to-module">Back to Module 1 Workbook</a> <a href="pdf/module1-slides.pdf" class="back-to-module pdf-btn">Download Slides PDF</a></p>
 
-</section>
-</section>
+</section></section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <p><img src="BSC495logo-transparent.png" class="slide-logo"></p>
@@ -751,9 +598,9 @@ Figure&nbsp;4: Place Leaf Samples on Water Agar Plates. Take a large water agar 
         // The "normal" size of the presentation, aspect ratio will be preserved
         // when the presentation is scaled to fit different resolutions. Can be
         // specified using percentage units.
-        width: 1050,
+        width: 1280,
 
-        height: 700,
+        height: 720,
 
         // Factor of the display size that should remain empty around the content
         margin: 0.1,
@@ -784,6 +631,124 @@ Figure&nbsp;4: Place Leaf Samples on Water Agar Plates. Take a large water agar 
           RevealZoom
         ]
       });
+    </script>
+    <script>
+      (function () {
+        function cloneLogosIntoPdfPages() {
+          if (!window.location.search.includes('print-pdf')) return;
+          var origLogo = document.querySelector('img.slide-logo');
+          if (!origLogo) return;
+          var src = origLogo.getAttribute('src');
+          document.querySelectorAll('.reveal .pdf-page').forEach(function (pdfPage) {
+            if (pdfPage.querySelector('img.slide-logo')) return;
+            var clone = document.createElement('img');
+            clone.src = src;
+            clone.className = 'slide-logo pdf-page-logo';
+            clone.setAttribute('alt', "BSC 495: The Hidden World's Code logo");
+            pdfPage.appendChild(clone);
+          });
+        }
+
+        function enhanceSlidesAccessibility() {
+          // Ensure brand logo has meaningful alternative text
+          document.querySelectorAll('img.slide-logo').forEach(function (img) {
+            img.setAttribute('alt', "BSC 495: The Hidden World's Code logo");
+          });
+
+          // Fix RevealJS slide menu plugin accessible name and focusable scrollable panel
+          document.querySelectorAll('.slide-menu-button a').forEach(function (a) {
+            a.setAttribute('role', 'button');
+            if (!a.getAttribute('aria-label')) {
+              a.setAttribute('aria-label', 'Open slide menu');
+            }
+          });
+
+          document.querySelectorAll('.slide-menu-panel').forEach(function (panel) {
+            if (!panel.hasAttribute('tabindex')) {
+              panel.setAttribute('tabindex', '0');
+            }
+            if (!panel.getAttribute('aria-label')) {
+              panel.setAttribute('aria-label', 'Slide navigation menu');
+            }
+          });
+
+          // Ensure table headers declare column scope
+          document.querySelectorAll('.reveal table thead th').forEach(function (th) {
+            if (!th.hasAttribute('scope')) {
+              th.setAttribute('scope', 'col');
+            }
+          });
+
+          // Ensure external links open safely and announce new tab behavior
+          document.querySelectorAll('.reveal a[href^="http"]').forEach(function (link) {
+            try {
+              var url = new URL(link.href, window.location.href);
+              if (url.origin !== window.location.origin) {
+                link.setAttribute('target', '_blank');
+                link.setAttribute('rel', 'noopener noreferrer');
+                if (!link.querySelector('.sr-new-tab-note')) {
+                  var note = document.createElement('span');
+                  note.className = 'visually-hidden sr-new-tab-note';
+                  note.textContent = ' (opens in new tab)';
+                  link.appendChild(note);
+                }
+              }
+            } catch (_err) {
+              // Ignore malformed URLs
+            }
+          });
+
+          // Label RevealJS navigation controls and slide container if present
+          var revealEl = document.querySelector('.reveal');
+          if (revealEl && !revealEl.hasAttribute('aria-label')) {
+            revealEl.setAttribute('aria-label', document.title || 'Module presentation slides');
+          }
+
+          document.querySelectorAll('.reveal .slide-number a').forEach(function (a) {
+            if (!a.hasAttribute('aria-label')) {
+              a.setAttribute('aria-label', 'Slide number');
+            }
+          });
+
+          // Ensure print-pdf mode disables animations and clones logo onto each page
+          if (window.location.search.includes('print-pdf') && revealEl) {
+            revealEl.classList.add('pdf-export');
+            cloneLogosIntoPdfPages();
+          }
+
+          // Label each slide section clearly for assistive technologies
+          document.querySelectorAll('.reveal .slides section').forEach(function (sec, idx) {
+            if (!sec.hasAttribute('aria-label')) {
+              var heading = sec.querySelector('h1, h2, h3, h4');
+              var label = heading
+                ? heading.textContent.replace(/\s+/g, ' ').trim()
+                : 'Slide ' + (idx + 1);
+              if (label) {
+                sec.setAttribute('aria-label', label);
+              }
+            }
+          });
+        }
+
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', enhanceSlidesAccessibility);
+        } else {
+          enhanceSlidesAccessibility();
+        }
+
+        window.addEventListener('load', function () {
+          enhanceSlidesAccessibility();
+          if (window.Reveal && typeof window.Reveal.on === 'function') {
+            window.Reveal.on('ready', function () {
+              enhanceSlidesAccessibility();
+              setTimeout(cloneLogosIntoPdfPages, 150);
+            });
+            window.Reveal.on('pdf-ready', cloneLogosIntoPdfPages);
+            window.Reveal.on('slidechanged', enhanceSlidesAccessibility);
+          }
+          setTimeout(cloneLogosIntoPdfPages, 500);
+        });
+      })();
     </script>
     <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {

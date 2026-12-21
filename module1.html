@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.11.9">
+<meta name="generator" content="quarto-1.11.10">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -27,7 +27,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -47,14 +66,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-447e42e69aaa9833c0ba1b986f430b20.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-a458ab7ecb5fe874abb54ddc106601a9.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-7fe555d854e8980bd564935dcf13452d.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-a458ab7ecb5fe874abb54ddc106601a9.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-b0f41271549f2685acc36611f5a0d3ff.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-389bd37d0d59b3dee671af37f51d053d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-b0f41271549f2685acc36611f5a0d3ff.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-d8116e00d6a1d50f70e16f7192c731d9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f60d1d792196c9a88b729d17599d5889.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-d8116e00d6a1d50f70e16f7192c731d9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -81,6 +100,10 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Search"
   }
 }</script>
+<meta name="color-scheme" content="light dark">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Roboto+Mono:wght@400;500;700&amp;family=Roboto:ital,wght@0,300;0,400;0,500;0,700;1,400;1,700&amp;display=swap" rel="stylesheet">
 
 
 </head>
@@ -276,10 +299,57 @@ ul.task-list li input[type="checkbox"] {
 </i> 
 <span class="menu-text">Home</span></a>
   </li>  
+  <li class="nav-item dropdown ">
+    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-modules" role="link" data-bs-toggle="dropdown" aria-expanded="false">
+ <span class="menu-text">Modules</span>
+    </a>
+    <ul class="dropdown-menu" aria-labelledby="nav-menu-modules">    
+        <li>
+    <a class="dropdown-item" href="./module0.html">
+ <span class="dropdown-text">Module 0: Getting Started</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module1.html">
+ <span class="dropdown-text">Module 1: Fungal Sampling</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module2.html">
+ <span class="dropdown-text">Module 2: Fungal Isolation</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module3.html">
+ <span class="dropdown-text">Module 3: Phenotypic Assays</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module4.html">
+ <span class="dropdown-text">Module 4: DNA Sequencing</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module5.html">
+ <span class="dropdown-text">Module 5: Tissue Preparation</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module6.html">
+ <span class="dropdown-text">Module 6: Sample Submission</span></a>
+  </li>  
+        <li>
+    <a class="dropdown-item" href="./module7.html">
+ <span class="dropdown-text">Module 7: Genomic Analyses</span></a>
+  </li>  
+    </ul>
+  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="./glossary.html"> 
+<span class="menu-text">Glossary</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./references.html"> 
+<span class="menu-text">References</span></a>
+  </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/BSC495-HWC"> <i class="bi bi-github" role="img" aria-label="GitHub">
+    <a class="nav-link" href="https://github.com/BSC495-HWC"> <i class="bi bi-github" role="img" aria-label="BSC 495 GitHub Organization">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
@@ -293,12 +363,6 @@ ul.task-list li input[type="checkbox"] {
             <a class="dropdown-item quarto-navbar-tools-item" href="./BSC-495--The-Hidden-World-s-Code.pdf">
               <i class="bi bi-file-pdf pe-1"></i>
             Download PDF
-            </a>
-          </li>
-          <li>
-            <a class="dropdown-item quarto-navbar-tools-item" href="./BSC-495--The-Hidden-World-s-Code.epub">
-              <i class="bi bi-journal pe-1"></i>
-            Download ePub
             </a>
           </li>
           <li>
@@ -319,7 +383,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./module1.html">Module 1: Fungal Sampling</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./module0.html">Laboratory Modules</a></li><li class="breadcrumb-item"><a href="./module1.html">Module 1: Fungal Sampling</a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -331,8 +395,8 @@ ul.task-list li input[type="checkbox"] {
   <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation floating overflow-auto" aria-label="Section">
     <div class="pt-lg-2 mt-2 text-left sidebar-header sidebar-header-stacked">
       <a href="./index.html" class="sidebar-logo-link">
-      <img src="./BSC495logo-transparent.png" alt="The Hidden World's Code" class="sidebar-logo light-content py-0 d-lg-inline d-none">
-      <img src="./BSC495logo-transparent.png" alt="The Hidden World's Code" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
+      <img src="./BSC495logo-transparent.png" alt="BSC 495: The Hidden World's Code course logo" class="sidebar-logo light-content py-0 d-lg-inline d-none">
+      <img src="./BSC495logo-transparent.png" alt="BSC 495: The Hidden World's Code course logo" class="sidebar-logo dark-content py-0 d-lg-inline d-none">
       </a>
       </div>
     <div class="sidebar-menu-container"> 
@@ -349,78 +413,94 @@ ul.task-list li input[type="checkbox"] {
  <span class="menu-text">Introduction</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" aria-controls="quarto-sidebar-section-1" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-1-label">Laboratory Modules</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-1" aria-labelledby="quarto-sidebar-section-1-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./module0.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Module 0: Getting Started and Data Management</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./module1.html" class="sidebar-item-text sidebar-link active">
  <span class="menu-text">Module 1: Fungal Sampling</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./module2.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Module 2: Fungal Isolation</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./module3.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Module 3: Phenotypic Assays</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./module4.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Module 4: DNA Sequencing</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./module5.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Module 5: Tissue Preparation</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./module6.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Module 6: Sample Submission</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./module7.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Module 7: Genomic Analyses</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <button type="button" class="sidebar-item-text sidebar-item-toggle sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" aria-controls="quarto-sidebar-section-2" aria-expanded="true">
+ <span class="menu-text" id="quarto-sidebar-section-2-label">Course Resources</span><i class="bi bi-chevron-right" aria-hidden="true"></i></button>
+      </div>
+      <ul id="quarto-sidebar-section-2" aria-labelledby="quarto-sidebar-section-2-label" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./summary.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Summary</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./about.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">Carlos C. Goller</span></span></a>
+ <span class="menu-text"><span class="chapter-number">1</span>&nbsp; <span class="chapter-title">About the Author</span></span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./glossary.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">Glossary</span></a>
   </div>
 </li>
-        <li class="sidebar-item">
+          <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./references.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">References</span></a>
   </div>
 </li>
+      </ul>
+  </li>
     </ul>
     </div>
 </nav>
@@ -428,7 +508,7 @@ ul.task-list li input[type="checkbox"] {
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
         <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">Table of contents</h2>
+    <h2 id="toc-title">On this page</h2>
    
   <ul>
   <li><a href="#module-1.1-lab-prep-overview" id="toc-module-1.1-lab-prep-overview" class="nav-link active" data-scroll-target="#module-1.1-lab-prep-overview">Module 1.1 – Lab Prep Overview</a>
@@ -464,7 +544,7 @@ ul.task-list li input[type="checkbox"] {
 <main class="content" id="quarto-document-content" tabindex="-1">
 
 
-<header id="title-block-header" class="quarto-title-block default">
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./module0.html">Laboratory Modules</a></li><li class="breadcrumb-item"><a href="./module1.html">Module 1: Fungal Sampling</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Module 1: Fungal Sampling</h1>
 </div>
@@ -483,18 +563,8 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<div class="callout callout-style-default callout-tip callout-titled">
-<div class="callout-header d-flex align-content-center">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<div class="callout-title-container flex-fill">
-<span class="screen-reader-only">Tip</span>📽️ Open Slides
-</div>
-</div>
-<div class="callout-body-container callout-body">
-<p><a href="module1-slides.html">Open Module 1 Slides</a></p>
-</div>
+<div class="module-resource-bar" role="region" aria-label="Module 1 slides and PDF downloads">
+<p><span class="module-resource-label">Module 1 Resources:</span> <a href="module1-slides.html" class="resource-pill resource-pill-primary">Open Slides (HTML)</a> <a href="pdf/module1-slides.pdf" class="resource-pill">Slides PDF</a> <a href="pdf/module1.pdf" class="resource-pill resource-pill-green">Module PDF</a></p>
 </div>
 <section id="module-1.1-lab-prep-overview" class="level2">
 <h2 class="anchored" data-anchor-id="module-1.1-lab-prep-overview">Module 1.1 – Lab Prep Overview</h2>
@@ -516,7 +586,7 @@ ul.task-list li input[type="checkbox"] {
 <li><label><input type="checkbox">Sterile water</label></li>
 <li><label><input type="checkbox">Streptomycin (50 mg/ml stock solution)</label></li>
 <li><label><input type="checkbox">Laminar flow hood or clean bench (if available)</label></li>
-<li><label><input type="checkbox">Autoclave or pressure cooker</label></li>
+<li><label><input type="checkbox"><a href="./glossary.html#gloss-autoclave">Autoclave</a> or pressure cooker</label></li>
 <li><label><input type="checkbox">Refrigerator for storing plates</label></li>
 </ul>
 <p><strong>Lab Prep and Sterility</strong> We will be working at the bench and without Bunsen burners. <strong>Be very careful and do not leave plates open for long periods.</strong> First, clean your work area with bleach, and/or ethanol. We will use clean benches and laminar flow hoods when available, but this is a good alternative for those without access to these resources.</p>
@@ -536,7 +606,7 @@ Warning
 </div>
 <p><strong><a href="./glossary.html#gloss-wateragar">Water Agar</a> Plates:</strong> Student scholars isolate fungal <a href="./glossary.html#gloss-endophyte">endophytes</a> from leaves on water agar. We use one 100x15mm Petri dish to plate up to 6 leaf discs (<a href="#fig-Wateragar" class="quarto-xref">Figure&nbsp;<span>3</span></a>).</p>
 <p><strong>Water Agar Recipe:</strong> Suspend 39 grams bacteriological agar in 1000 mL (1 L) distilled water. Heat to boiling to dissolve the medium completely (in most cases, this step can be skipped as autoclaving will dissolve media). Sterilize by autoclaving at 15 lbs pressure at 121 °C for 15 minutes.</p>
-<p>When the media is cool enough to handle with autoclave gloves, pour 100x15mm plates in a sterile environment. Do not let it cool too long as the media will solidify. Each 100x15mm plate holds approximately 20 ml media. If plates will be used immediately smaller amounts of media can be poured into plates. If plates will be stored, use larger amounts. Store plates (agar side up)in the original dish sleeve in a refrigerator (~4 °C) until use.</p>
+<p>When the media is cool enough to handle with autoclave gloves, pour 100x15mm plates in a sterile environment. Do not let it cool too long as the media will solidify. Each 100x15mm plate holds approximately 20 ml media. If plates will be used immediately smaller amounts of media can be poured into plates. If plates will be stored, use larger amounts. Store plates (agar side up) in the original dish sleeve in a refrigerator (~4 °C) until use.</p>
 <p><strong>Disposal:</strong> Place all Petri dishes in an autoclavable bag and sterilize at 15 lbs. pressure at 121 °C for 15 minutes. Follow institutional protocol for post-sterilization disposal. Be sure that the disposal of any heavy metals or other chemicals is properly handled.</p>
 </section>
 </section>
@@ -568,7 +638,7 @@ Warning
 <h4 class="anchored" data-anchor-id="for-android-phones">For Android phones</h4>
 <ol type="1">
 <li>Tap on the location.</li>
-<li>Copy the latitutde/longitude coordinates.</li>
+<li>Copy the latitude/longitude coordinates.</li>
 <li>Paste the information. The text is automatically in decimal degree format.</li>
 </ol>
 </section>
@@ -584,7 +654,12 @@ Warning
 </section>
 <section id="elevation" class="level3">
 <h3 class="anchored" data-anchor-id="elevation">Elevation</h3>
-<p>Record the elevation of the plant in meters. On a computer, go to iNaturalist observation and again, click on details at the bottom. 1. On a computer, go to iNaturalist observation and again, click on details at the bottom. 2. At the bottom of the details window, click macrostrat. 3. The next window will display elevation in meters in the upper right. Record this elevation.</p>
+<p>Record the elevation of the plant in meters.</p>
+<ol type="1">
+<li>On a computer, go to iNaturalist observation and again, click on details at the bottom.</li>
+<li>At the bottom of the details window, click macrostrat.</li>
+<li>The next window will display elevation in meters in the upper right. Record this elevation.</li>
+</ol>
 </section>
 <section id="canopy" class="level3">
 <h3 class="anchored" data-anchor-id="canopy">Canopy</h3>
@@ -626,15 +701,15 @@ Table&nbsp;1: Table 1. Canopy location of leaf sample collection.
 <h2 class="anchored" data-anchor-id="module-1.3-using-inaturalist">Module 1.3 – Using iNaturalist</h2>
 <section id="using-inaturalist" class="level3">
 <h3 class="anchored" data-anchor-id="using-inaturalist">Using iNaturalist</h3>
-<p>We will be sampling plant tissue and isolating endophytic fungi for an experiment in fungal genomics. Part of this research will include the collection of important meta-data which includes latitude and longitude information, sampled material/host, and taxonomic information. To facilitate this we are using iNaturalist.</p>
+<p>We will be sampling plant tissue and isolating endophytic fungi for an experiment in fungal genomics. Part of this research will include the collection of important metadata which includes latitude and longitude information, sampled material/host, and taxonomic information. To facilitate this we are using iNaturalist.</p>
 <section id="homework-assignment-1-get-set-up-to-use-inaturalist" class="level4">
 <h4 class="anchored" data-anchor-id="homework-assignment-1-get-set-up-to-use-inaturalist">Homework Assignment 1: Get Set Up to Use iNaturalist</h4>
 <ul>
 <li>Go to <a href="https://www.inaturalist.org/">iNaturalist</a> and make an account if you don’t already have one.</li>
 <li>Download the iNaturalist App to your phone.</li>
 <li>Give your iNaturalist user ID to your course instructor or TA. They will need this to add you to the course project. Be sure to ask your instructor for the name of the course project.</li>
-<li>Join your course project. Within your iNaturalist account, go to: Community&gt;Projects Assuming you’re invited you should see the name of your course project. Join the project. If you don’t see it, send your iNaturalist user ID to your Instructor or TA to receive an invitation.</li>
-<li>Add your name to iNaturalist or coontact your instructor with the information you will want to use and share.
+<li>Join your course project. Within your iNaturalist account, go to: Community&gt;Projects. Assuming you’re invited you should see the name of your course project. Join the project. If you don’t see it, send your iNaturalist user ID to your Instructor or TA to receive an invitation.</li>
+<li>Add your name to iNaturalist or contact your instructor with the information you will want to use and share.
 <ul>
 <li>For your name to display properly you need it spelled out in your profile.</li>
 <li>Log into iNaturalist.</li>
@@ -658,7 +733,7 @@ Table&nbsp;1: Table 1. Canopy location of leaf sample collection.
 <li><label><input type="checkbox"><a href="https://inaturalist.freshdesk.com/en/support/solutions/folders/151000547795">iNaturalist Videos</a></label></li>
 <li><label><input type="checkbox"><a href="https://youtu.be/EgZw37NjxkA">NAMA/FunDiS How To Collect Research Specimens</a></label></li>
 </ul>
-<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/EgZw37NjxkA" title="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
+<div class="quarto-video ratio ratio-16x9"><iframe data-external="1" src="https://www.youtube.com/embed/EgZw37NjxkA" title="NAMA and FunDiS video guide: How to Collect Research Specimens" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen=""></iframe></div>
 <ul class="task-list">
 <li><label><input type="checkbox"><a href="https://fundis.org/get-started/photograph">FunDiS Photography</a></label></li>
 </ul>
@@ -667,7 +742,7 @@ Table&nbsp;1: Table 1. Canopy location of leaf sample collection.
 </section>
 <section id="making-observations-for-your-mycology-course-myco-ed" class="level3">
 <h3 class="anchored" data-anchor-id="making-observations-for-your-mycology-course-myco-ed">Making observations for your mycology course (Myco-Ed)</h3>
-<p>To make the best use of iNaturalist as a tool for this course, and the broader MycoEd Project, you need to make quality observations of plant hosts, and the fungal endophyte cultures that come from these plants.</p>
+<p>To make the best use of iNaturalist as a tool for this course, and the broader Myco-Ed Project <span class="citation" data-cites="branco2025">(<a href="references.html#ref-branco2025" role="doc-biblioref">Branco et al. 2025</a>)</span>, you need to make quality observations of plant hosts, and the fungal endophyte cultures that come from these plants.</p>
 <section id="observations-of-plant-hosts" class="level4">
 <h4 class="anchored" data-anchor-id="observations-of-plant-hosts">Observations of Plant Hosts</h4>
 <ol type="1">
@@ -713,7 +788,7 @@ Tip
 <li>Click “Add”.</li>
 </ol></li>
 </ol>
-<p>Under Project you should see the name for your course project. If not, click on the open field and the course project’s name should appear in the drop-down menu. Select the</p>
+<p>Under Project you should see the name for your course project. If not, click on the open field and the course project’s name should appear in the drop-down menu. Select the course project from the drop-down menu.</p>
 </section>
 <section id="observations-of-fungal-cultures" class="level4">
 <h4 class="anchored" data-anchor-id="observations-of-fungal-cultures">Observations of Fungal Cultures</h4>
@@ -764,12 +839,12 @@ Tip
 </section>
 <section id="introduction" class="level3">
 <h3 class="anchored" data-anchor-id="introduction">Introduction</h3>
-<p>Every species of plant surveyed to date hosts a multitude of fungal <strong>endophytes</strong>. These symbiotic fungi exist in all plant tissues, including leaves, bark, roots, and reproductive structures such as flowers and seeds. Observation of leaves can provide information on potential plant disesase, including fungal infections. This is illustrated in <a href="#fig-leafpathologies" class="quarto-xref">Figure&nbsp;<span>1</span></a>, which depicts a variety of leaf pathologies. Fungal endophytes can be cultured from healthy plant tissue, and these fungi can be important for plant health and fitness. These fungi can be mutualistic, commensal, or parasitic. They can also be latent pathogens that cause disease under certain conditions.</p>
-<p>All lineages of fungi contain endophytic species, however the majority of fungal endophytes described to date are Ascomycetes. Research has shown that fungal endophytes impact both plant species fitness and plant community fitness. Fungal endophytes can confer abiotic and biotic stress tolerance, influence biomass and water consumption, and alter resource allocation. The fungi live either between the plant cells, between the cell wall and the cell membrane, or sometimes even within the cell membrane. This project is part of the MycoEd Fungal Genomics Education Project. <strong>The goal of this long-term research project is to produce fungal reference genomes to better understand their biology.</strong></p>
-<div id="fig-leafpathologies" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Illustration of several plant leaves of different shapes and sizes, showing common leaf pathologies such as spots and lesions." data-fig-align="center" data-lightbox="true">
+<p>Every species of plant surveyed to date hosts a multitude of fungal <strong><a href="./glossary.html#gloss-endophyte">endophytes</a></strong> <span class="citation" data-cites="rodriguez2009 arnold2007">(<a href="references.html#ref-rodriguez2009" role="doc-biblioref">Rodriguez et al. 2009</a>; <a href="references.html#ref-arnold2007" role="doc-biblioref">Arnold and Lutzoni 2007</a>)</span>. These symbiotic fungi exist in all plant tissues, including leaves, bark, roots, and reproductive structures such as flowers and seeds. Observation of leaves can provide information on potential plant disease, including fungal infections. This is illustrated in <a href="#fig-leafpathologies" class="quarto-xref">Figure&nbsp;<span>1</span></a>, which depicts a variety of leaf pathologies. Fungal endophytes can be cultured from healthy plant tissue, and these fungi can be important for plant health and fitness. These fungi can be mutualistic, commensal, or parasitic. They can also be latent pathogens that cause disease under certain conditions <span class="citation" data-cites="rodriguez2009">(<a href="references.html#ref-rodriguez2009" role="doc-biblioref">Rodriguez et al. 2009</a>)</span>.</p>
+<p>All lineages of fungi contain endophytic species; however, the majority of foliar fungal endophytes described to date are <a href="./glossary.html#gloss-ascomycota">Ascomycota</a> (Ascomycetes) <span class="citation" data-cites="arnold2007">(<a href="references.html#ref-arnold2007" role="doc-biblioref">Arnold and Lutzoni 2007</a>)</span>. Research has shown that fungal endophytes impact both plant species fitness and plant community fitness. Fungal endophytes can confer abiotic and biotic stress tolerance, influence biomass and water consumption, and alter resource allocation <span class="citation" data-cites="rodriguez2009">(<a href="references.html#ref-rodriguez2009" role="doc-biblioref">Rodriguez et al. 2009</a>)</span>. The fungi live either between the plant cells, between the cell wall and the cell membrane, or sometimes even within the cell membrane. This project is part of the <a href="./glossary.html#gloss-mycoed">Myco-Ed</a> Fungal Genomics Education Project <span class="citation" data-cites="branco2025">(<a href="references.html#ref-branco2025" role="doc-biblioref">Branco et al. 2025</a>)</span>. <strong>The goal of this long-term research project is to produce fungal reference genomes to better understand their biology.</strong></p>
+<div id="fig-leafpathologies" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Diagram comparing healthy and diseased plant leaves of varied shapes and sizes, illustrating common pathologies including spots, blotches, lesions, yellowing, and rust-like pustules." data-fig-align="center" data-lightbox="true">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-leafpathologies-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/LeafPathologies.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-lightbox="true" alt="Illustration of several plant leaves of different shapes and sizes, showing common leaf pathologies such as spots and lesions.">
+<img src="images/LeafPathologies.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-lightbox="true" alt="Diagram comparing healthy and diseased plant leaves of varied shapes and sizes, illustrating common pathologies including spots, blotches, lesions, yellowing, and rust-like pustules.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-leafpathologies-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;1: Fungal Sampling. Leaves have different shapes and sizes. Leaf pathologies and diseases can be identified by inspection of leaves. Figure created with BioRender.com.
@@ -780,8 +855,8 @@ Figure&nbsp;1: Fungal Sampling. Leaves have different shapes and sizes. Leaf pat
 <section id="learning-goals" class="level3">
 <h3 class="anchored" data-anchor-id="learning-goals">Learning Goals</h3>
 <ol type="1">
-<li><strong>Document</strong> fungal isolation using iNaturalist</li>
-<li><strong>Practice</strong> sterile technique</li>
+<li><strong>Document</strong> fungal isolation using <a href="./glossary.html#gloss-inaturalist">iNaturalist</a></li>
+<li><strong>Practice</strong> <a href="./glossary.html#gloss-aseptic">aseptic technique</a></li>
 <li><strong>Culture</strong> and <strong>isolate</strong> fungi</li>
 <li><strong>Investigate</strong> fungal endophytes</li>
 <li><strong>Characterize</strong> morphology of fungal cultures</li>
@@ -790,7 +865,7 @@ Figure&nbsp;1: Fungal Sampling. Leaves have different shapes and sizes. Leaf pat
 <section id="materials" class="level3">
 <h3 class="anchored" data-anchor-id="materials">Materials</h3>
 <ul class="task-list">
-<li><label><input type="checkbox">3 large water agar Petri plates (150 x 10 mm)per student - these are for initial isolation</label></li>
+<li><label><input type="checkbox">3 large water agar Petri plates (150 x 10 mm) per student - these are for initial isolation</label></li>
 <li><label><input type="checkbox">Sharpie or marker for labeling plates</label></li>
 <li><label><input type="checkbox">Parafilm</label></li>
 <li><label><input type="checkbox">Paper towels</label></li>
@@ -812,7 +887,7 @@ Figure&nbsp;1: Fungal Sampling. Leaves have different shapes and sizes. Leaf pat
 <p><strong>Design your Experimental Setup</strong></p>
 <p>Once you have decided what endophyte communities you would like to explore, obtain green leaves from your target host plants. These can be from deciduous or evergreen plants, including needles from conifers. You should plate your leaves within 24 hours of collection. Refrigerate your leaves if you need to store them between collection and plating.</p>
 <p><strong>Metadata</strong></p>
-<p>Upload an image of the plants you have chosen to your course’s iNaturalist Project page. Follow the instructions in Module 1.1 - Metadata Directions to be sure you have documented all necessary metadata.</p>
+<p>Upload an image of the plants you have chosen to your course’s iNaturalist Project page. Follow the instructions in Module 1.2 - Metadata Directions to be sure you have documented all necessary metadata.</p>
 <p><strong>Sampling Endophytes</strong></p>
 </section>
 <section id="materials-needed" class="level4">
@@ -842,17 +917,17 @@ Figure&nbsp;1: Fungal Sampling. Leaves have different shapes and sizes. Leaf pat
 </ol></li>
 <li>Save the observation on iNaturalist.
 <ol type="i">
-<li>Follow instructions in Module 1.2 Using iNaturalist</li>
+<li>Follow instructions in Module 1.3 – Using iNaturalist</li>
 </ol></li>
 </ol></li>
 <li>As indicated in <a href="#fig-leafsampling" class="quarto-xref">Figure&nbsp;<span>2</span></a>, place the label in a paper bag. Record your information on the label including the unique ID number, date, location, and any other relevant information. This will be important for tracking your samples and linking them to your iNaturalist observation.</li>
 <li>Sample up to three leaves using your cutting instrument.</li>
 <li>Put the leaf samples into the bag.</li>
 </ol>
-<div id="fig-leafsampling" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Fungal Sampling. Collect one sample/leaf per bag and complete the required information on each label." data-fig-align="center" data-lightbox="Leaf sampling">
+<div id="fig-leafsampling" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Step-by-step illustration showing a collector placing one sampled leaf per labeled paper bag, with required metadata fields including sample ID, date, location, and host information." data-fig-align="center" data-lightbox="Leaf sampling">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-leafsampling-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/LeafSampling.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-lightbox="Leaf sampling" alt="Fungal Sampling. Collect one sample/leaf per bag and complete the required information on each label.">
+<img src="images/LeafSampling.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-lightbox="Leaf sampling" alt="Step-by-step illustration showing a collector placing one sampled leaf per labeled paper bag, with required metadata fields including sample ID, date, location, and host information.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-leafsampling-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;2: Fungal Sampling. Collect one sample/leaf per bag and complete the required information on each label. Figure created with BioRender.com.
@@ -865,10 +940,10 @@ Figure&nbsp;2: Fungal Sampling. Collect one sample/leaf per bag and complete the
 <p>You have 3 larger (150x10mm) Petri dishes that contain water agar. Water agar media is more clear (whitish to translucent) than the smaller Petri dishes which contain Potato Dextrose Agar (PDA). These water agar plates will be used for Part I of this exercise. Section each of these into 6 regions as depicted in <a href="#fig-Wateragar" class="quarto-xref">Figure&nbsp;<span>3</span></a>. This will provide you space to culture 18 leaf sections.</p>
 <p>Gather all supplies including sterilized water, 70% ethanol, and 10% bleach solution. Label the Petri dishes and read through procedures before starting. Place bleach solution and sterile water in a container with enough space to dip leaf tissue. Use the provided scalpel or metal paper hole punch from your lab kit to take leaf subsamples.</p>
 <p>Label the <a href="#fig-Wateragar" class="quarto-xref">Figure&nbsp;<span>3</span></a> plate with your name and divide into six sections. Label each section with the unique ID number for the leaf sample you will be plating in that section. For example, if you are plating leaf 1a in the first section, label that section “1a”. If you are plating leaf 2b in the second section, label that section “2b”, and so on.</p>
-<div id="fig-Wateragar" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Water agar plate division into sections and labeling." data-fig-align="center" data-lightbox="true">
+<div id="fig-Wateragar" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Illustration of a large circular water agar Petri dish divided with marker lines into six equal pie-wedge sections labeled 1a through 1f for organizing individual leaf cuttings." data-fig-align="center" data-lightbox="true">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-Wateragar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/WaterAgar.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-lightbox="true" alt="Water agar plate division into sections and labeling.">
+<img src="images/WaterAgar.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-lightbox="true" alt="Illustration of a large circular water agar Petri dish divided with marker lines into six equal pie-wedge sections labeled 1a through 1f for organizing individual leaf cuttings.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-Wateragar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;3: Water Agar Plates. Take a large water agar plate and divide it into six sections using a ruler and marker. Label each section with the unique ID number for the leaf sample you will be plating in that section. Figure created with BioRender.com.
@@ -902,10 +977,10 @@ Note
 <p>In the summer of 2026 we incubated at 28 °C, but room temperature is fine. You should see fungal growth within 3-7 days. If you do not see growth after 7 days, you can try re-plating the leaf tissue on a fresh water agar plate. If you have access to a laminar flow hood or clean bench, you can also try plating on PDA media which may facilitate fungal growth.</p>
 </div>
 </div>
-<div id="fig-SamplesWaterAgar" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Place leaf samples on water agar plates." data-fig-align="center" data-lightbox="true">
+<div id="fig-SamplesWaterAgar" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Illustration showing surface-sterilized leaf discs transferred with forceps into the six labeled wedge sections of a water agar Petri dish before sealing with Parafilm." data-fig-align="center" data-lightbox="true">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-SamplesWaterAgar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="images/LeafSamplesWaterAgar.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-lightbox="true" alt="Place leaf samples on water agar plates.">
+<img src="images/LeafSamplesWaterAgar.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-lightbox="true" alt="Illustration showing surface-sterilized leaf discs transferred with forceps into the six labeled wedge sections of a water agar Petri dish before sealing with Parafilm.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-SamplesWaterAgar-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;4: Place Leaf Samples on Water Agar Plates. Take a large water agar plate and divide it into six sections using a ruler and marker. Place leaf samples in each section after surface sterilizing and rinsing in ethanol. Figure created with BioRender.com.
@@ -914,6 +989,17 @@ Figure&nbsp;4: Place Leaf Samples on Water Agar Plates. Take a large water agar 
 </div>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-arnold2007" class="csl-entry" role="listitem">
+Arnold, A. E., and F. Lutzoni. 2007. <span>“Diversity and Host Range of Foliar Fungal Endophytes: Are Tropical Leaves Biodiversity Hotspots?”</span> <em>Ecology</em> 88 (3): 541–49. <a href="https://doi.org/10.1890/05-1459">https://doi.org/10.1890/05-1459</a>.
+</div>
+<div id="ref-branco2025" class="csl-entry" role="listitem">
+Branco, S., P. G. Avis, K. Barry, et al. 2025. <span>“<span>Myco-Ed</span>: Mycological Curriculum for Education and Discovery.”</span> <em>PLOS Pathogens</em> 21 (7): e1013303. <a href="https://doi.org/10.1371/journal.ppat.1013303">https://doi.org/10.1371/journal.ppat.1013303</a>.
+</div>
+<div id="ref-rodriguez2009" class="csl-entry" role="listitem">
+Rodriguez, R. J., Jr. White J. F., A. E. Arnold, and R. S. Redman. 2009. <span>“Fungal Endophytes: Diversity and Functional Roles.”</span> <em>New Phytologist</em> 182 (2): 314–30. <a href="https://doi.org/10.1111/j.1469-8137.2009.02773.x">https://doi.org/10.1111/j.1469-8137.2009.02773.x</a>.
+</div>
+</div>
 </section>
 </section>
 </section>
@@ -924,66 +1010,234 @@ Figure&nbsp;4: Place Leaf Samples on Water Agar Plates. Take a large water agar 
   'use strict';
 
   var ANNOUNCEMENT_DISMISSED_KEY = 'bsc495-announcement-dismissed-v1';
+  var DEEP_READER_MODE_KEY = 'bsc495-deep-reader-mode';
+  var GLOSSARY_RETURN_KEY = 'bsc495-glossary-return';
+  var LISTEN_RATE_KEY = 'bsc495-listen-rate';
+
+  /* ─── Reduced motion helper ───────────────────────────────────────────── */
+  function prefersReducedMotion() {
+    return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  }
+
+  /* ─── Skip Link & ARIA Landmark Remediation ───────────────────────────── */
+  function setupAccessibilityLandmarks() {
+    var main = document.getElementById('quarto-document-content');
+    if (main && !main.hasAttribute('tabindex')) {
+      main.setAttribute('tabindex', '-1');
+    }
+
+    // Reuse Quarto's built-in skip link if present so we don't duplicate skip links
+    var existingSkipWrapper = document.getElementById('quarto-skip-link');
+    var existingSkip = existingSkipWrapper ? existingSkipWrapper.querySelector('a') : null;
+    if (existingSkipWrapper) {
+      existingSkipWrapper.setAttribute('role', 'region');
+      existingSkipWrapper.setAttribute('aria-label', 'Skip navigation');
+    }
+    if (existingSkip) {
+      existingSkip.classList.add('skip-link');
+      existingSkip.addEventListener('click', function (e) {
+        e.preventDefault();
+        main.focus({ preventScroll: false });
+        main.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' });
+      });
+    } else if (main && !document.querySelector('a.skip-link')) {
+      var skip = document.createElement('a');
+      skip.href = '#quarto-document-content';
+      skip.className = 'skip-link';
+      skip.textContent = 'Skip to main content';
+      skip.addEventListener('click', function (e) {
+        e.preventDefault();
+        main.focus({ preventScroll: false });
+        main.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' });
+      });
+      document.body.insertBefore(skip, document.body.firstChild);
+    }
+
+    // Wrap jolla about layout elements in a landmark and avoid duplicate banner role
+    var aboutJolla = document.querySelector('.quarto-about-jolla');
+    if (aboutJolla) {
+      aboutJolla.setAttribute('role', 'region');
+      aboutJolla.setAttribute('aria-label', 'Author profile');
+      var titleHeader = aboutJolla.querySelector('#title-block-header');
+      if (titleHeader && !titleHeader.closest('main')) {
+        titleHeader.setAttribute('role', 'none');
+      }
+    }
+
+    // Remove invalid role="menu" on Bootstrap navbar toggler
+    var toggler = document.querySelector('button.navbar-toggler');
+    if (toggler && toggler.getAttribute('role') === 'menu') {
+      toggler.removeAttribute('role');
+    }
+
+    // Ensure color scheme toggle has accessible name, valid switch role (supports aria-checked), and Space key support
+    document.querySelectorAll('.quarto-color-scheme-toggle').forEach(function (el) {
+      el.setAttribute('role', 'switch');
+      if (!el.getAttribute('aria-label')) {
+        el.setAttribute('aria-label', 'Toggle dark mode');
+      }
+      el.addEventListener('keyup', function (e) {
+        if (e.key === ' ') {
+          e.preventDefault();
+          el.click();
+        }
+      });
+      el.addEventListener('keydown', function (e) {
+        if (e.key === ' ') {
+          e.preventDefault();
+        }
+      });
+    });
+
+    // Ensure download/share navbar dropdown triggers have button semantics & accessible names
+    document.querySelectorAll('.quarto-navbar-tools a.dropdown-toggle').forEach(function (el) {
+      if (el.getAttribute('role') === 'link') {
+        el.setAttribute('role', 'button');
+      }
+      if (!el.getAttribute('aria-label') && el.getAttribute('title')) {
+        el.setAttribute('aria-label', el.getAttribute('title'));
+      }
+    });
+
+    // Fix secondary nav spacer anchor with invalid role="navigation"
+    document.querySelectorAll('.quarto-secondary-nav a[role="navigation"]').forEach(function (el) {
+      el.setAttribute('role', 'presentation');
+      el.setAttribute('aria-hidden', 'true');
+      el.setAttribute('tabindex', '-1');
+    });
+
+    // Give every <nav> landmark a unique accessible name
+    var navLabels = [
+      ['nav.navbar', 'Primary'],
+      ['nav.quarto-secondary-nav', 'Breadcrumb bar'],
+      ['nav#quarto-sidebar', 'Workbook chapters'],
+      ['nav.page-navigation', 'Page']
+    ];
+    navLabels.forEach(function (pair) {
+      var el = document.querySelector(pair[0]);
+      if (el && !el.getAttribute('aria-label') && !el.getAttribute('aria-labelledby')) {
+        el.setAttribute('aria-label', pair[1]);
+      }
+    });
+
+    var toc = document.getElementById('TOC');
+    var tocTitle = document.getElementById('toc-title');
+    if (toc && tocTitle && !toc.getAttribute('aria-labelledby')) {
+      toc.setAttribute('aria-labelledby', 'toc-title');
+    }
+
+    // Remove redundant role="img" on decorative empty icons
+    document.querySelectorAll('.navbar i.bi[role="img"]:not([aria-label])').forEach(function (icon) {
+      icon.removeAttribute('role');
+      icon.setAttribute('aria-hidden', 'true');
+    });
+
+    // Ensure tables have scope="col" headers and scrollable keyboard-accessible wrappers
+    var tableIdx = 0;
+    document.querySelectorAll('#quarto-document-content table').forEach(function (table) {
+      var ths = table.querySelectorAll('thead th');
+      ths.forEach(function (th) {
+        if (!th.getAttribute('scope')) {
+          th.setAttribute('scope', 'col');
+        }
+      });
+
+      if (ths.length >= 4 && !table.closest('.table-responsive-region')) {
+        tableIdx += 1;
+        var wrap = document.createElement('div');
+        wrap.className = 'table-responsive-region';
+        wrap.setAttribute('tabindex', '0');
+        wrap.setAttribute('role', 'region');
+        var caption = table.querySelector('caption');
+        var label = caption ? caption.textContent.trim() : ('Scrollable data table ' + tableIdx);
+        wrap.setAttribute('aria-label', label);
+        table.parentNode.insertBefore(wrap, table);
+        wrap.appendChild(table);
+      }
+    });
+
+    // Ensure all iframes have a descriptive title
+    var frameIdx = 0;
+    document.querySelectorAll('iframe').forEach(function (frame) {
+      if (!frame.getAttribute('title') || !frame.getAttribute('title').trim()) {
+        frameIdx += 1;
+        var src = frame.getAttribute('src') || '';
+        if (/youtube|youtu\.be/i.test(src)) {
+          frame.setAttribute('title', 'Embedded instructional video ' + frameIdx);
+        } else {
+          frame.setAttribute('title', 'Embedded content ' + frameIdx);
+        }
+      }
+    });
+  }
 
   /* ─── Announcement Banner ──────────────────────────────────────────────── */
   function insertBanner() {
     if (localStorage.getItem(ANNOUNCEMENT_DISMISSED_KEY) === 'true') return;
 
     var header = document.getElementById('quarto-header');
-    if (!header) return;
+    if (!header || document.getElementById('course-announcement-banner')) return;
 
     var banner = document.createElement('div');
     banner.id = 'course-announcement-banner';
     banner.setAttribute('role', 'region');
-    banner.setAttribute('aria-label', 'Course Announcement');
+    banner.setAttribute('aria-label', 'Course announcement');
     banner.innerHTML =
       '<div class="announcement-inner">' +
         '<span class="announcement-icon" aria-hidden="true">&#128226;</span>' +
         '<p class="announcement-text">' +
-          '<strong>Summer 2026 &nbsp;|&nbsp; BSC 495: The Hidden World\'s Code</strong>' +
-          ' &mdash; Welcome! The course schedule is posted on the ' +
-          '<a href="index.html">Overview</a> page. Reach out on the course discussion board with questions.' +
+          '<strong>BSC 495: The Hidden World\'s Code</strong>' +
+          ' &mdash; Welcome! Explore module slides, printable PDFs, and the <strong>Listen to this page</strong> audio option below. Check the ' +
+          '<a href="index.html">Overview</a> page for course outcomes and exports.' +
         '</p>' +
-        '<button class="announcement-close" aria-label="Dismiss announcement" title="Dismiss">' +
+        '<button type="button" class="announcement-close" aria-label="Dismiss announcement">' +
           '<span aria-hidden="true">&times;</span>' +
         '</button>' +
       '</div>';
 
-    banner.querySelector('.announcement-close').addEventListener('click', function () {
+    var closeBtn = banner.querySelector('.announcement-close');
+    closeBtn.addEventListener('click', function () {
       localStorage.setItem(ANNOUNCEMENT_DISMISSED_KEY, 'true');
-      banner.style.transition = 'opacity 0.3s ease, max-height 0.3s ease, padding 0.3s ease';
+      var main = document.getElementById('quarto-document-content');
+      if (prefersReducedMotion()) {
+        banner.remove();
+        if (main) main.focus();
+        return;
+      }
+      banner.style.transition = 'opacity 0.25s ease, max-height 0.25s ease, padding 0.25s ease';
       banner.style.opacity = '0';
       banner.style.maxHeight = '0';
       banner.style.padding = '0';
       banner.style.overflow = 'hidden';
       setTimeout(function () {
         banner.remove();
-      }, 320);
+        if (main) main.focus();
+      }, 260);
     });
 
     header.insertAdjacentElement('afterend', banner);
-    localStorage.setItem(ANNOUNCEMENT_DISMISSED_KEY, 'true');
   }
 
   /* ─── Floating reader-controls container ──────────────────────────────── */
-  // Shown when deep reader mode hides the navbar so the toggle stays reachable.
   function getFloatingContainer() {
     var c = document.getElementById('reader-controls-floating');
     if (!c) {
       c = document.createElement('div');
       c.id = 'reader-controls-floating';
+      c.setAttribute('role', 'region');
+      c.setAttribute('aria-label', 'Deep reader controls');
       document.body.appendChild(c);
     }
     return c;
   }
 
   /* ─── Deep Reader Mode ─────────────────────────────────────────────────── */
-  var DEEP_READER_MODE_KEY = 'bsc495-deep-reader-mode';
-
   function setupDeepReaderMode() {
     var btn = document.createElement('button');
+    btn.type = 'button';
     btn.id = 'deep-reader-mode-toggle';
     btn.setAttribute('aria-pressed', 'false');
+    btn.setAttribute('aria-label', 'Toggle Deep Reader Mode');
     btn.title = 'Toggle Deep Reader Mode';
     btn.innerHTML = '<i class="bi bi-layout-text-sidebar-reverse" aria-hidden="true"></i>';
 
@@ -998,10 +1252,10 @@ Figure&nbsp;4: Place Leaf Samples on Water Agar Plates. Take a large water agar 
 
     function placeDeepBtn(isOn) {
       if (isOn) {
-        // Navbar is hidden in deep reader mode — move button to the floating overlay
+        btn.innerHTML = '<i class="bi bi-x-lg" aria-hidden="true"></i><span>Exit Reader</span>';
         getFloatingContainer().appendChild(btn);
       } else {
-        // Place the button as the last item in the right-side navbar list
+        btn.innerHTML = '<i class="bi bi-layout-text-sidebar-reverse" aria-hidden="true"></i>';
         var navList = getNavbarList();
         if (navList) {
           navItem.appendChild(btn);
@@ -1010,11 +1264,23 @@ Figure&nbsp;4: Place Leaf Samples on Water Agar Plates. Take a large water agar 
       }
     }
 
-    btn.addEventListener('click', function () {
-      var isOn = document.body.classList.toggle('deep-reader-mode');
+    function setDeepMode(isOn) {
+      document.body.classList.toggle('deep-reader-mode', isOn);
       btn.setAttribute('aria-pressed', isOn ? 'true' : 'false');
       localStorage.setItem(DEEP_READER_MODE_KEY, isOn ? 'on' : 'off');
       placeDeepBtn(isOn);
+    }
+
+    btn.addEventListener('click', function () {
+      var isOn = !document.body.classList.contains('deep-reader-mode');
+      setDeepMode(isOn);
+    });
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && document.body.classList.contains('deep-reader-mode')) {
+        setDeepMode(false);
+        btn.focus();
+      }
     });
 
     var initiallyOn = localStorage.getItem(DEEP_READER_MODE_KEY) === 'on';
@@ -1025,15 +1291,13 @@ Figure&nbsp;4: Place Leaf Samples on Water Agar Plates. Take a large water agar 
     placeDeepBtn(initiallyOn);
   }
 
-  /* ─── External Links In New Tab ──────────────────────────────────────── */
+  /* ─── External Links In New Tab (Accessible) ──────────────────────────── */
   function setupExternalLinks() {
     var links = document.querySelectorAll('a[href]');
 
     links.forEach(function (link) {
       var href = link.getAttribute('href');
       if (!href) return;
-
-      // Ignore hash links and non-http protocols.
       if (href.charAt(0) === '#') return;
       if (/^(mailto:|tel:|javascript:)/i.test(href)) return;
 
@@ -1046,25 +1310,482 @@ Figure&nbsp;4: Place Leaf Samples on Water Agar Plates. Take a large water agar 
 
       if (!/^https?:$/i.test(url.protocol)) return;
 
-      // External links are those on a different host than the current page.
       if (url.host !== window.location.host) {
         link.setAttribute('target', '_blank');
         link.setAttribute('rel', 'noopener noreferrer');
+
+        var ariaLabel = link.getAttribute('aria-label');
+        if (ariaLabel) {
+          if (!/new tab/i.test(ariaLabel)) {
+            link.setAttribute('aria-label', ariaLabel + ' (opens in new tab)');
+          }
+        } else if (!link.querySelector('.visually-hidden')) {
+          var hint = document.createElement('span');
+          hint.className = 'visually-hidden';
+          hint.textContent = ' (opens in new tab)';
+          link.appendChild(hint);
+        }
       }
     });
   }
 
-  /* ─── Init ─────────────────────────────────────────────────────────────── */
-  if (document.readyState === 'loading') {
-    document.addEventListener('DOMContentLoaded', function () {
-      insertBanner();
-      setupDeepReaderMode();
-      setupExternalLinks();
+  /* ─── Record Glossary Return Context ──────────────────────────────────── */
+  function setupGlossaryLinkTracking() {
+    var currentFile = (window.location.pathname.split('/').pop() || 'index.html');
+    if (currentFile === 'glossary.html') return;
+
+    var h1 = document.querySelector('#quarto-document-content h1');
+    var pageTitle = h1 ? h1.textContent.trim() : document.title;
+
+    document.querySelectorAll('a[href*="glossary.html#gloss-"]').forEach(function (link) {
+      link.addEventListener('click', function () {
+        try {
+          sessionStorage.setItem(GLOSSARY_RETURN_KEY, JSON.stringify({
+            href: currentFile,
+            title: pageTitle
+          }));
+        } catch (e) { /* ignore storage errors */ }
+      });
     });
-  } else {
+  }
+
+  /* ─── Glossary Interactive Filter & Return Link ───────────────────────── */
+  function setupGlossaryPage() {
+    var currentFile = (window.location.pathname.split('/').pop() || '');
+    if (currentFile !== 'glossary.html') return;
+
+    // Show contextual return link if arriving from another workbook chapter
+    var returnData = null;
+    try {
+      var raw = sessionStorage.getItem(GLOSSARY_RETURN_KEY);
+      if (raw) returnData = JSON.parse(raw);
+    } catch (e) { returnData = null; }
+
+    if (!returnData && document.referrer) {
+      try {
+        var refUrl = new URL(document.referrer);
+        if (refUrl.host === window.location.host) {
+          var refFile = refUrl.pathname.split('/').pop() || '';
+          if (refFile && refFile !== 'glossary.html') {
+            returnData = {
+              href: refFile,
+              title: refFile.replace(/\.html$/, '').replace(/module(\d)/i, 'Module $1')
+            };
+          }
+        }
+      } catch (e) { /* ignore */ }
+    }
+
+    if (returnData && returnData.href) {
+      var returnSlot = document.getElementById('glossary-return-slot');
+      if (returnSlot) {
+        var banner = document.createElement('div');
+        banner.className = 'glossary-return-banner';
+        var backLink = document.createElement('a');
+        backLink.href = returnData.href;
+        backLink.textContent = 'Return to ' + returnData.title;
+        banner.appendChild(document.createTextNode('Reading context: '));
+        banner.appendChild(backLink);
+        returnSlot.appendChild(banner);
+      }
+
+      if (window.location.hash && window.location.hash.indexOf('#gloss-') === 0) {
+        var target = document.getElementById(window.location.hash.slice(1));
+        var entry = target ? target.closest('.glossary-entry') : null;
+        if (entry && !entry.querySelector('.glossary-entry-back')) {
+          var entryBack = document.createElement('a');
+          entryBack.className = 'glossary-entry-back';
+          entryBack.href = returnData.href;
+          entryBack.textContent = '← Return to ' + returnData.title;
+          entry.appendChild(entryBack);
+        }
+      }
+    }
+
+    // Wire up live search + category filter buttons
+    var input = document.getElementById('glossary-filter-input');
+    var status = document.getElementById('glossary-filter-status');
+    var catButtons = document.querySelectorAll('.glossary-cat-btn');
+    var entries = Array.prototype.slice.call(document.querySelectorAll('.glossary-entry'));
+    var letterSections = Array.prototype.slice.call(document.querySelectorAll('#quarto-document-content section.level2'));
+    var activeCategory = 'all';
+    var timer = null;
+
+    if (!input || !entries.length) return;
+
+    function applyFilter() {
+      var query = input.value.trim().toLowerCase();
+      var visibleCount = 0;
+
+      entries.forEach(function (entry) {
+        var cat = (entry.getAttribute('data-category') || '').toLowerCase();
+        var text = entry.textContent.toLowerCase();
+        var matchesCat = activeCategory === 'all' || cat.indexOf(activeCategory) !== -1;
+        var matchesQuery = !query || text.indexOf(query) !== -1;
+        var show = matchesCat && matchesQuery;
+        entry.hidden = !show;
+        if (show) visibleCount += 1;
+      });
+
+      letterSections.forEach(function (sec) {
+        var secEntries = sec.querySelectorAll('.glossary-entry');
+        if (!secEntries.length) return;
+        var anyVisible = Array.prototype.some.call(secEntries, function (el) { return !el.hidden; });
+        sec.hidden = !anyVisible;
+      });
+
+      if (status) {
+        clearTimeout(timer);
+        timer = setTimeout(function () {
+          status.textContent = 'Showing ' + visibleCount + ' of ' + entries.length + ' glossary terms' +
+            (query ? ' matching "' + input.value.trim() + '"' : '') +
+            (activeCategory !== 'all' ? ' in category filter' : '') + '.';
+        }, 120);
+      }
+    }
+
+    input.addEventListener('input', applyFilter);
+
+    catButtons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        activeCategory = (btn.getAttribute('data-category') || 'all').toLowerCase();
+        catButtons.forEach(function (b) {
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+        });
+        applyFilter();
+      });
+    });
+
+    if (status) {
+      status.textContent = 'Showing ' + entries.length + ' of ' + entries.length + ' glossary terms.';
+    }
+  }
+
+  /* ─── "Listen to This Page" (Web Speech API) ───────────────────────────── */
+  function setupListenToolbar() {
+    var main = document.getElementById('quarto-document-content');
+    if (!main || document.querySelector('.page-listen-bar')) return;
+
+    var bar = document.createElement('section');
+    bar.className = 'page-listen-bar';
+    bar.setAttribute('aria-label', 'Listen to this page');
+    bar.innerHTML =
+      '<div class="listen-row">' +
+        '<span class="listen-heading"><i class="bi bi-volume-up-fill" aria-hidden="true"></i> Listen</span>' +
+        '<button type="button" class="listen-btn-primary" id="bsc495-listen-play" aria-pressed="false">Listen</button>' +
+        '<button type="button" id="bsc495-listen-stop" disabled>Stop</button>' +
+        '<button type="button" id="bsc495-listen-prev" aria-label="Previous section" disabled>&laquo; Prev</button>' +
+        '<button type="button" id="bsc495-listen-next" aria-label="Next section" disabled>Next &raquo;</button>' +
+        '<span class="listen-select-group">' +
+          '<label for="bsc495-listen-rate">Speed</label>' +
+          '<select id="bsc495-listen-rate">' +
+            '<option value="0.75">0.75x</option>' +
+            '<option value="1" selected>1x</option>' +
+            '<option value="1.25">1.25x</option>' +
+            '<option value="1.5">1.5x</option>' +
+            '<option value="2">2x</option>' +
+          '</select>' +
+        '</span>' +
+        '<span class="listen-select-group" id="bsc495-voice-wrap" hidden>' +
+          '<label for="bsc495-listen-voice">Voice</label>' +
+          '<select id="bsc495-listen-voice"></select>' +
+        '</span>' +
+      '</div>' +
+      '<div class="listen-progress-row">' +
+        '<progress id="bsc495-listen-progress" value="0" max="100" aria-label="Reading progress"></progress>' +
+        '<p class="listen-status" id="bsc495-listen-status" aria-live="polite"></p>' +
+      '</div>';
+
+    var titleHeader = main.querySelector('#title-block-header');
+    if (titleHeader) {
+      titleHeader.insertAdjacentElement('afterend', bar);
+    } else {
+      main.insertBefore(bar, main.firstChild);
+    }
+
+    var playBtn = bar.querySelector('#bsc495-listen-play');
+    var stopBtn = bar.querySelector('#bsc495-listen-stop');
+    var prevBtn = bar.querySelector('#bsc495-listen-prev');
+    var nextBtn = bar.querySelector('#bsc495-listen-next');
+    var rateSel = bar.querySelector('#bsc495-listen-rate');
+    var voiceWrap = bar.querySelector('#bsc495-voice-wrap');
+    var voiceSel = bar.querySelector('#bsc495-listen-voice');
+    var progressEl = bar.querySelector('#bsc495-listen-progress');
+    var statusEl = bar.querySelector('#bsc495-listen-status');
+
+    // Synced compact button for Deep Reader Mode floating bar
+    var floatBtn = document.createElement('button');
+    floatBtn.type = 'button';
+    floatBtn.id = 'floating-listen-toggle';
+    floatBtn.setAttribute('aria-pressed', 'false');
+    floatBtn.innerHTML = '<i class="bi bi-volume-up-fill" aria-hidden="true"></i><span>Listen</span>';
+    getFloatingContainer().appendChild(floatBtn);
+
+    var savedRate = localStorage.getItem(LISTEN_RATE_KEY);
+    if (savedRate && rateSel.querySelector('option[value="' + savedRate + '"]')) {
+      rateSel.value = savedRate;
+    }
+
+    if (!('speechSynthesis' in window) || typeof window.SpeechSynthesisUtterance === 'undefined') {
+      playBtn.disabled = true;
+      floatBtn.disabled = true;
+      statusEl.textContent = 'Text-to-speech is not supported in this browser.';
+      return;
+    }
+
+    var synth = window.speechSynthesis;
+    var voices = [];
+
+    function populateVoices() {
+      var all = synth.getVoices ? synth.getVoices() : [];
+      var en = all.filter(function (v) { return /^en\b/i.test(v.lang); });
+      voices = en.length ? en : all;
+      voiceSel.innerHTML = '';
+      if (voices.length > 1) {
+        voices.forEach(function (v, idx) {
+          var opt = document.createElement('option');
+          opt.value = String(idx);
+          opt.textContent = v.name + (v.lang ? ' (' + v.lang + ')' : '');
+          voiceSel.appendChild(opt);
+        });
+        voiceWrap.hidden = false;
+      } else {
+        voiceWrap.hidden = true;
+      }
+    }
+
+    populateVoices();
+    if ('onvoiceschanged' in synth) {
+      synth.onvoiceschanged = populateVoices;
+    }
+
+    function collectBlocks() {
+      var nodes = main.querySelectorAll('h1, h2, h3, h4, p, li, figcaption, blockquote');
+      var list = [];
+      nodes.forEach(function (el) {
+        if (el.closest('.page-listen-bar, .module-resource-bar, .glossary-controls, .glossary-az-nav, .glossary-return-banner, .print-module-banner, #TOC, .page-navigation')) {
+          return;
+        }
+        if (el.closest('[hidden], [aria-hidden="true"]')) return;
+        // Skip duplicate wrapper paragraphs inside blockquotes or list items containing block <p>
+        if (el.tagName === 'LI' && el.querySelector('p')) return;
+        if (el.tagName === 'BLOCKQUOTE' && el.querySelector('p')) return;
+        var text = (el.innerText || el.textContent || '').replace(/\s+/g, ' ').trim();
+        if (text.length < 2) return;
+        list.push({ el: el, text: text });
+      });
+      return list;
+    }
+
+    var blocks = [];
+    var currentIndex = 0;
+    var state = 'idle'; // 'idle' | 'playing' | 'paused'
+    var currentHighlighted = null;
+    var speakSessionId = 0;
+
+    function clearHighlight() {
+      if (currentHighlighted) {
+        currentHighlighted.removeAttribute('data-listening-active');
+        currentHighlighted = null;
+      }
+    }
+
+    function updateControlsUI(statusText) {
+      if (state === 'playing') {
+        playBtn.textContent = 'Pause';
+        playBtn.setAttribute('aria-pressed', 'true');
+        floatBtn.setAttribute('aria-pressed', 'true');
+        floatBtn.innerHTML = '<i class="bi bi-pause-fill" aria-hidden="true"></i><span>Pause</span>';
+        stopBtn.disabled = false;
+        prevBtn.disabled = currentIndex <= 0;
+        nextBtn.disabled = currentIndex >= blocks.length - 1;
+      } else if (state === 'paused') {
+        playBtn.textContent = 'Resume';
+        playBtn.setAttribute('aria-pressed', 'true');
+        floatBtn.setAttribute('aria-pressed', 'true');
+        floatBtn.innerHTML = '<i class="bi bi-play-fill" aria-hidden="true"></i><span>Resume</span>';
+        stopBtn.disabled = false;
+        prevBtn.disabled = currentIndex <= 0;
+        nextBtn.disabled = currentIndex >= blocks.length - 1;
+      } else {
+        playBtn.textContent = 'Listen';
+        playBtn.setAttribute('aria-pressed', 'false');
+        floatBtn.setAttribute('aria-pressed', 'false');
+        floatBtn.innerHTML = '<i class="bi bi-volume-up-fill" aria-hidden="true"></i><span>Listen</span>';
+        stopBtn.disabled = true;
+        prevBtn.disabled = true;
+        nextBtn.disabled = true;
+      }
+
+      if (blocks.length > 0) {
+        progressEl.max = blocks.length;
+        progressEl.value = state === 'idle' ? 0 : Math.min(currentIndex + 1, blocks.length);
+      }
+      if (statusText) statusEl.textContent = statusText;
+    }
+
+    function speakAt(idx) {
+      blocks = collectBlocks();
+      if (!blocks.length) {
+        state = 'idle';
+        updateControlsUI('No readable text found on this page.');
+        return;
+      }
+      if (idx < 0) idx = 0;
+      if (idx >= blocks.length) {
+        stopReading('Finished reading this page.');
+        return;
+      }
+
+      speakSessionId += 1;
+      var session = speakSessionId;
+      synth.cancel();
+
+      currentIndex = idx;
+      state = 'playing';
+      clearHighlight();
+
+      var item = blocks[currentIndex];
+      item.el.setAttribute('data-listening-active', 'true');
+      currentHighlighted = item.el;
+      item.el.scrollIntoView({
+        behavior: prefersReducedMotion() ? 'auto' : 'smooth',
+        block: 'center'
+      });
+
+      var utter = new SpeechSynthesisUtterance(item.text);
+      utter.rate = parseFloat(rateSel.value) || 1;
+      var vIdx = parseInt(voiceSel.value, 10);
+      if (!isNaN(vIdx) && voices[vIdx]) {
+        utter.voice = voices[vIdx];
+      }
+
+      utter.onend = function () {
+        if (session !== speakSessionId || state !== 'playing') return;
+        speakAt(currentIndex + 1);
+      };
+
+      utter.onerror = function () {
+        if (session !== speakSessionId) return;
+        stopReading('Playback stopped.');
+      };
+
+      updateControlsUI('Reading section ' + (currentIndex + 1) + ' of ' + blocks.length + '.');
+      synth.speak(utter);
+    }
+
+    function stopReading(msg) {
+      speakSessionId += 1;
+      synth.cancel();
+      clearHighlight();
+      state = 'idle';
+      currentIndex = 0;
+      updateControlsUI(msg || ('Ready to listen (' + collectBlocks().length + ' sections).'));
+    }
+
+    function handlePlayPause() {
+      if (state === 'idle') {
+        speakAt(0);
+      } else if (state === 'playing') {
+        synth.pause();
+        state = 'paused';
+        updateControlsUI('Paused at section ' + (currentIndex + 1) + ' of ' + blocks.length + '.');
+      } else if (state === 'paused') {
+        synth.resume();
+        state = 'playing';
+        updateControlsUI('Reading section ' + (currentIndex + 1) + ' of ' + blocks.length + '.');
+      }
+    }
+
+    playBtn.addEventListener('click', handlePlayPause);
+    floatBtn.addEventListener('click', handlePlayPause);
+    stopBtn.addEventListener('click', function () { stopReading('Stopped.'); });
+    prevBtn.addEventListener('click', function () { speakAt(Math.max(0, currentIndex - 1)); });
+    nextBtn.addEventListener('click', function () { speakAt(currentIndex + 1); });
+
+    rateSel.addEventListener('change', function () {
+      localStorage.setItem(LISTEN_RATE_KEY, rateSel.value);
+      if (state === 'playing') {
+        speakAt(currentIndex);
+      }
+    });
+
+    voiceSel.addEventListener('change', function () {
+      if (state === 'playing') {
+        speakAt(currentIndex);
+      }
+    });
+
+    window.addEventListener('pagehide', function () { synth.cancel(); });
+    window.addEventListener('beforeunload', function () { synth.cancel(); });
+
+    blocks = collectBlocks();
+    updateControlsUI('Ready to listen (' + blocks.length + ' sections).');
+  }
+
+  /* ─── Branded Print Banner Injection (for Module PDF exports) ─────────── */
+  function setupPrintBanner() {
+    var main = document.getElementById('quarto-document-content');
+    if (!main || document.querySelector('.print-module-banner')) return;
+    var h1 = main.querySelector('h1.title') || main.querySelector('h1');
+    var titleText = h1 ? h1.textContent.trim() : document.title;
+
+    var banner = document.createElement('div');
+    banner.className = 'print-module-banner';
+    banner.setAttribute('aria-hidden', 'true');
+    banner.innerHTML =
+      '<img src="BSC495logo-transparent.png" alt="" class="print-banner-logo">' +
+      '<div class="print-banner-text">' +
+        '<p class="print-banner-course">NC State University &middot; BSC 495: The Hidden World\'s Code</p>' +
+        '<p class="print-banner-title"></p>' +
+        '<p class="print-banner-meta">Adapted from the Myco-Ed Curriculum &middot; Carlos C. Goller, Ph.D. &middot; CC BY</p>' +
+      '</div>';
+    banner.querySelector('.print-banner-title').textContent = titleText;
+    main.insertBefore(banner, main.firstChild);
+  }
+
+  /* ─── Back-to-Top Control ─────────────────────────────────────────────── */
+  function setupBackToTop() {
+    if (document.getElementById('back-to-top-btn')) return;
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.id = 'back-to-top-btn';
+    btn.setAttribute('aria-label', 'Back to top');
+    btn.innerHTML = '<i class="bi bi-arrow-up" aria-hidden="true"></i><span>Top</span>';
+    btn.hidden = true;
+
+    btn.addEventListener('click', function () {
+      var target = document.querySelector('#quarto-document-content h1') || document.getElementById('quarto-document-content');
+      window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? 'auto' : 'smooth' });
+      if (target) {
+        if (!target.hasAttribute('tabindex')) target.setAttribute('tabindex', '-1');
+        setTimeout(function () { target.focus({ preventScroll: true }); }, prefersReducedMotion() ? 0 : 250);
+      }
+    });
+
+    document.body.appendChild(btn);
+    window.addEventListener('scroll', function () {
+      btn.hidden = window.scrollY < 400;
+    }, { passive: true });
+  }
+
+  /* ─── Init ─────────────────────────────────────────────────────────────── */
+  function init() {
+    setupAccessibilityLandmarks();
     insertBanner();
     setupDeepReaderMode();
     setupExternalLinks();
+    setupGlossaryLinkTracking();
+    setupGlossaryPage();
+    setupListenToolbar();
+    setupPrintBanner();
+    setupBackToTop();
+  }
+
+  if (document.readyState === 'loading') {
+    document.addEventListener('DOMContentLoaded', init);
+  } else {
+    init();
   }
 }());
 </script>
@@ -1608,13 +2329,24 @@ Figure&nbsp;4: Place Leaf Samples on Water Agar Plates. Take a large water agar 
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>CC BY, Carlos C. Goller</p>
+<p>CC BY, Carlos C. Goller | NC State University — BSC 495</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
     </div>
     <div class="nav-footer-right">
-      &nbsp;
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="./glossary.html">
+<p>Glossary</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="./references.html">
+<p>References</p>
+</a>
+  </li>  
+</ul>
     </div>
   </div>
 </footer>

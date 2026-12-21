@@ -6,8 +6,8 @@
 <script src="module4-slides_files/libs/quarto-html/tippy.umd.min.js"></script>
 <link href="module4-slides_files/libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="module4-slides_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="module4-slides_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.11.9">
+<link href="module4-slides_files/libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.10">
 
   <meta name="author" content="Carlos C. Goller">
   <title>Module 4: DNA Sequencing</title>
@@ -34,7 +34,26 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
-  </style>
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
   <link rel="stylesheet" href="module4-slides_files/libs/revealjs/dist/theme/quarto-00ad5a49dff614330cd349bcec985ec3.css">
   <link rel="stylesheet" href="module-slides.css">
   <link href="module4-slides_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
@@ -52,7 +71,6 @@
     }
     .reveal .slide:not(.center) {
       height: 100%;
-      overflow-y: auto;
     }
     .reveal .slide.scrollable {
       overflow-y: auto;
@@ -134,7 +152,7 @@
   <div class="reveal">
     <div class="slides">
 
-<section id="title-slide" class="quarto-title-block center">
+<section id="title-slide" data-background-color="#4156A1" class="quarto-title-block center">
   <h1 class="title">Module 4: DNA Sequencing</h1>
   <p class="subtitle">BSC 495 — The Hidden World’s Code</p>
 
@@ -147,178 +165,90 @@ Carlos C. Goller
 </div>
 
 </section>
+<section id="overview" class="slide level2">
+<h2>Overview</h2>
+<p>Module 4 connects fungal culturing to molecular identification and long-read sequencing:</p>
+<ol type="1">
+<li><strong>Module 4.1</strong> — Lab prep, primers &amp; extraction reagents</li>
+<li><strong>Module 4.2</strong> — Fungal <strong>ITS</strong> barcoding via PCR, gel electrophoresis &amp; Exo-CIP</li>
+<li><strong>Module 4.3</strong> — High-molecular-weight gDNA &amp; Oxford Nanopore MinION sequencing</li>
+<li><strong>Module 4.4–4.5</strong> — Sanger sequence BLAST analysis &amp; iNaturalist documentation</li>
+</ol>
+</section>
 <section>
-<section id="module-4-dna-sequencing" class="title-slide slide level1 unnumbered center">
-<h1>Module 4: DNA Sequencing</h1>
-<div class="callout callout-tip callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>📽️ Open Slides</strong></p>
-</div>
-<div class="callout-content">
-<p><a href="module4-slides.html">Open Module 4 Slides</a></p>
-</div>
-</div>
-</div>
+<section id="module-4.1" class="title-slide slide level1 center" data-background-color="#4156A1">
+<h1>Module 4.1</h1>
+<p><span class="divider-subtitle">Primers &amp; Reagents</span></p>
 </section>
-<section id="module-4.1-lab-prep-overview" class="slide level2">
-<h2>Module 4.1 – Lab Prep Overview</h2>
-<h3 id="laboratory-preparation-instructions">Laboratory Preparation Instructions</h3>
-<h4 id="materials-and-equipment">Materials and Equipment</h4>
-<p>This list may vary depending on your preferred extraction, amplification, and sequencing protocols.</p>
-<ul class="task-list">
-<li><label><input type="checkbox">Gloves</label></li>
-<li><label><input type="checkbox">Sharpie or marker for labeling tubes</label></li>
-<li><label><input type="checkbox">Thermal cycler</label></li>
-<li><label><input type="checkbox">Vortex</label></li>
-<li><label><input type="checkbox">Centrifuge for <a href="glossary.qmd#gloss-pcr">PCR</a> and microfuge tubes</label></li>
-<li><label><input type="checkbox">Heat block/thermomixer for 1.5-2.0 ml microfuge tubes</label></li>
-<li><label><input type="checkbox">1.5 mL microcentrifuge tubes (Eppendorf DNA LoBind)</label></li>
-<li><label><input type="checkbox">0.2 mL PCR tubes</label></li>
-<li><label><input type="checkbox">Microfuge and PCR tube racks</label></li>
-<li><label><input type="checkbox">Labeling tape</label></li>
-<li><label><input type="checkbox">Monarch® Spin gDNA Extraction Kit (New England BioLabs, T3010S)</label></li>
-<li><label><input type="checkbox">MetaPolyzyme, DNA free (Millipore Sigma, MAC4LDF-5X1VL)</label></li>
-<li><label><input type="checkbox">Q5® High-Fidelity 2X Master Mix (New England BioLabs, M0492)</label></li>
-<li><label><input type="checkbox">TE Buffer</label></li>
-<li><label><input type="checkbox"><a href="glossary.qmd#gloss-ctab">CTAB</a> solution (100 ml, Promega, MC1411)</label></li>
-<li><label><input type="checkbox">Parafilm</label></li>
-<li><label><input type="checkbox">70% ETOH</label></li>
-<li><label><input type="checkbox">1-10, 20-200, and 100-1000 µL micropipettors</label></li>
-<li><label><input type="checkbox">1-10, 20-200, and 100-1000 µL micropipette tips (preferably filtered)</label></li>
-<li><label><input type="checkbox">Kimwipes and/or paper towels</label></li>
-<li><label><input type="checkbox">PCR <a href="glossary.qmd#gloss-primer">primers</a> (ITS1f, ITS4, 5.8SR, fITS7) ordered from Integrated DNA Technologies (IDT) or similar supplier, normalized to 100 µM in TE buffer. The following primers are commonly used for fungal DNA barcoding:</label>
-<ul>
-<li>ITS1f: 5’-CTTGGTCATTTAGAGGAAGTAA-3’</li>
-<li>ITS4: 5’-TCCTCCGCTTATTGATATGC-3’</li>
-</ul></li>
-<li><label><input type="checkbox">Q5® Hot Start High-Fidelity 2X Master Mix - 100 reactions(New England BioLabs, M0494S)</label></li>
-<li><label><input type="checkbox">PCR water (New England BioLabs, B1500S)</label></li>
-<li><label><input type="checkbox">Exo-CIP Rapid PCR Cleanup Kit - 100 reactions (New England BioLabs, E1050S)</label></li>
-<li><label><input type="checkbox">E-Gel system with 1.2% agarose gels (ThermoFisher, G4010010) or similar <a href="glossary.qmd#gloss-gel">gel electrophoresis</a> system</label></li>
-<li><label><input type="checkbox">E-Gel™ 1kb Plus DNA Ladder (ThermoFisher, 10488018) or similar DNA ladder</label></li>
-<li><label><input type="checkbox">E-Gel™ Loading Dye (ThermoFisher, 10488100)</label></li>
-<li><label><input type="checkbox">DNA quantification system (for example, Qubit Fluorometer with dsDNA HS Assay Kit, ThermoFisher, Q32851)</label></li>
-<li><label><input type="checkbox">Access to Sanger sequencing services (for example, Genewiz, Eurofins, Eton, or similar provider).</label></li>
-<li><label><input type="checkbox">Rapid Barcoding Kit v14 (Oxford Nanopore Technologies), SQK-RBK114.24 or similar kit for long-read sequencing (optional)</label></li>
-<li><label><input type="checkbox">MinION sequencing device</label></li>
-<li><label><input type="checkbox">MinION flow cells (R10.4.1 or similar, Oxford Nanopore Technologies, FLO-MIN114)</label></li>
-<li><label><input type="checkbox">Ultrapure BSA 50 mg/ml (ThermoFisher, AM2616) for long-read sequencing</label></li>
-<li><label><input type="checkbox">1.5 mL microcentrifuge tubes (Eppendorf DNA LoBind) for long-read sequencing</label></li>
-<li><label><input type="checkbox">Magnetic rack for 1.5ml microcentrifuge tubes (for example, ThermoFisher DynaMag-2, 12321D) for long-read sequencing</label></li>
-<li><label><input type="checkbox">Nuclease-free water and 100% ethanol to prepare 80% ethanol for long-read sequencing</label></li>
-</ul>
-<p><strong>Dilute and Prepare PCR Primers</strong></p>
-<ul class="task-list">
-<li><label><input type="checkbox">Verify the primers are correct and received at 100 µM. Label the tubes as “Primer Stocks.”</label></li>
-<li><label><input type="checkbox">Label the tube according to the primer being added.</label></li>
-<li><label><input type="checkbox">Make 10 µM working stocks by diluting 20 µl of primer stock into 180 µl nuclease water.</label></li>
-</ul>
-<p><strong>Prepare Metapolyzyme and DNA Extraction Reagents</strong></p>
-<ul class="task-list">
-<li><label><input type="checkbox">Dissolve Metapolyzyme vial in 100 µl of DNA-free PBS. Note that 10 µl of metapolyzyme is used per sample. You may need more than one vial.</label></li>
-<li><label><input type="checkbox">Distribute spin columns, Lo-bind tubes, collection tubes, TE buffer, PBS, and elution buffer to each group (enough for the number of samples per group)</label></li>
-<li><label><input type="checkbox">Prepare gel electrophoresis systems, loading dye, and DNA ladder as needed.</label></li>
-<li><label><input type="checkbox">Prepare PCR cleanup or NEB Exo-CIP™ Rapid PCR Cleanup Kit.</label></li>
-<li><label><input type="checkbox">Prepare materials for Sanger sequencing.</label></li>
-<li><label><input type="checkbox">Prepare Oxford Nanopore Technologies (ONT) device, flow cell(s), and kit.</label></li>
-</ul>
-</section>
-<section id="module-4.2-its-amplification-for-sanger-sequencing" class="slide level2 scrollable">
-<h2>Module 4.2 – ITS Amplification for Sanger Sequencing</h2>
-<h3 id="purpose">Purpose</h3>
-<p>The purpose of this module is to identify fungal isolates using the Internal Transcribed Spacer <strong>(ITS)</strong> rDNA region, also known as the fungal barcode. You will extract genomic DNA (gDNA) from your isolates, amplify the <a href="glossary.qmd#gloss-its">ITS</a> rDNA using polymerase chain reaction (PCR), clean the PCR product, Sanger sequence the PCR product, and use the DNA sequence to obtain a name for your isolate.</p>
-<h3 id="learning-goals">Learning Goals</h3>
-<ol type="1">
-<li>Practice extracting fungal DNA</li>
-<li>Successfully PCR amplify fungal ITS</li>
-<li>Learn to <a href="glossary.qmd#gloss-blast">BLAST</a> ITS sequence to identify fungal isolates</li>
-</ol>
-<h3 id="part-i-amplification-of-the-its-rdna-region-using-pcr">Part I: Amplification of the ITS rDNA Region using PCR</h3>
-<h4 id="introduction">Introduction</h4>
-<p>We can use DNA sequencing of the fungal barcode region (ITS rDNA) to identify our isolates. To do this, you must: 1. extract gDNA from a pure culture of your fungal isolate; 2. specifically amplify (make millions of copies!) a portion of the ITS rDNA region using polymerase chain reaction (PCR); 3. sequence the PCR product using Sanger sequencing (we will use a commercial service for this); and 4. submit your sequences for comparison against an online gene database (NCBI’s GenBank).</p>
-<p>In this part of the module, you will extract DNA from your fungal isolates. There are many ways to isolate DNA from fungi. Here we will use a very simple approach: high heat to disrupt cells and release gDNA.</p>
-<h4 id="materials-and-equipment-1">Materials and Equipment</h4>
-<ul class="task-list">
-<li><label><input type="checkbox">Fungal isolates</label></li>
-<li><label><input type="checkbox">P1000 micropipette tips (sterile)</label></li>
-<li><label><input type="checkbox">0.2 mL PCR tubes</label></li>
-<li><label><input type="checkbox">P10, P20, P200, and P1000 micropipettes with tips</label></li>
-<li><label><input type="checkbox">Q5 Hot Start High-Fidelity 2X Master Mix (New England BioLabs, M0494S)</label></li>
-<li><label><input type="checkbox">DNA extraction kit (New England BioLabs, Monarch® Spin gDNA Extraction Kit, T3010S)</label></li>
-<li><label><input type="checkbox">Sterile loops</label></li>
-<li><label><input type="checkbox">DNA quantification system (for example, Qubit Fluorometer with dsDNA HS Assay Kit, ThermoFisher, Q32851)</label></li>
-<li><label><input type="checkbox">Nuclease-free water</label></li>
-<li><label><input type="checkbox">NEB Exo-Cip™ Rapid PCR Cleanup Kit (New England BioLabs, E1050S)</label></li>
-<li><label><input type="checkbox">Thermocycler capable of reaching 95 °C</label></li>
-</ul>
-<h4 id="procedures">Procedures</h4>
-<p>The polymerase chain reaction <strong>(PCR)</strong>, developed in the mid-1980s, amplifies a specific DNA region by creating millions or billions of copies by ‘in vitro DNA replication’. It uses a thermostable form of bacterial DNA polymerase, the enzyme that copies DNA, isolated from <em>Thermus aquaticum</em>, a thermophilic bacterium isolated from a Yellowstone hot spring. This enzyme, ‘Taq polymerase’, is active at 72 °C and can withstand brief heating to 95 °C. Thus, the PCR reaction is an example of how environmental microbes have benefited biotechnology and revolutionized biology.</p>
-<p>The PCR reaction consists of mixing your template DNA with two primers: short sequences of DNA that are complementary to the ends of the region you want to amplify. The forward primer binds to one strand at the beginning of the region, and the reverse primer binds to the complementary strand at the end of the region. Primers are designed using computer databases of gene sequences, and synthesized chemically. In addition to the primers, Taq polymerase (or a synthetic polymerase enzyme), and your DNA, the PCR reaction also needs a buffer containing MgCl2 and dNTPs (the four bases of DNA). The reaction is run on a machine called a thermal cycler, which automatically heats the reaction first to 95 °C to melt the double-stranded DNA (break H-bonds between strands), then to about 53 °C to allow the primers to anneal to the template DNA, and finally to 72 °C to allow the polymerase to add dNTPs and extend the product. Typically, scientists run 25-35 cycles of this reaction, producing 225 - 235 copies of the target region.</p>
-<p>The rDNA region containing the variable regions ITS-1 and ITS-2. Our forward primer <strong>(ITS-1F)</strong> will target a portion of the SSU and our reverse primer <strong>(ITS4)</strong> will target a portion of the LSU. Thereby, amplifying both variable regions and the 5.8S subunit.</p>
-<ol type="1">
-<li>Using a P1000 tip, gently scratch the fungal culture to collect a small amount of mycelium.</li>
-<li>Transfer the collected mycelium to a PCR tube with 50.00 ul of water. Repeat this procedure for each of your isolates. Be sure to label your tubes with the name of the isolate and your name.</li>
-<li>Vortex to mix and then centrifuge briefly to collect the sample at the bottom of the tube.</li>
-<li>Place the tube in a thermocycler at 95 °C for 10 minutes and then 4 °C for 5 minutes. This will lyse the cells and release the DNA into the solution.</li>
-<li>Centrifuge the tube at maximum speed for 1 minute to pellet the cell debris.</li>
-<li>Carefully transfer 5.00 µl of the supernatant (which contains the DNA) to a new labeled PCR tube.</li>
-<li>Create a mastermix with your group that includes the following components for each reaction (50.00 µL total volume):</li>
-</ol>
+<section id="fungal-its-barcoding-primers" class="slide level2">
+<h2>Fungal ITS Barcoding Primers</h2>
+<p>The Internal Transcribed Spacer (<strong>ITS</strong>) region is the universal fungal DNA barcode <span class="citation" data-cites="schoch2012">(<a href="#/references" role="doc-biblioref" onclick="">Schoch et al. 2012</a>)</span>.</p>
 <table class="caption-top">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
 <thead>
 <tr class="header">
-<th>Component</th>
-<th>50 µL Reaction</th>
-<th>Final Concentration</th>
+<th>Primer</th>
+<th>Direction</th>
+<th>Sequence (5′ → 3′)</th>
+<th>Reference</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<td>Q5 Hot Start High-Fidelity 2X Master Mix</td>
-<td>25.00 µL</td>
-<td>1X</td>
+<td><strong>ITS1f</strong></td>
+<td>Forward (SSU/18S)</td>
+<td><code>CTTGGTCATTTAGAGGAAGTAA</code></td>
+<td><span class="citation" data-cites="gardes1993">Gardes and Bruns (<a href="#/references" role="doc-biblioref" onclick="">1993</a>)</span></td>
 </tr>
 <tr class="even">
-<td>ITS 1 Forward Primer</td>
-<td>2.50 µL</td>
-<td>10 µM</td>
+<td><strong>ITS4</strong></td>
+<td>Reverse (LSU/28S)</td>
+<td><code>TCCTCCGCTTATTGATATGC</code></td>
+<td><span class="citation" data-cites="white1990">White et al. (<a href="#/references" role="doc-biblioref" onclick="">1990</a>)</span></td>
 </tr>
 <tr class="odd">
-<td>ITS 4 Reverse Primer</td>
-<td>2.50 µL</td>
-<td>10 µM</td>
-</tr>
-<tr class="even">
-<td>Nuclease-Free Water</td>
-<td>15.00 µL</td>
-<td>-</td>
+<td><strong>5.8SR / fITS7</strong></td>
+<td>Alternative set</td>
+<td>Fungal-specific internal primers</td>
+<td><span class="citation" data-cites="vilgalys1990">Vilgalys and Hester (<a href="#/references" role="doc-biblioref" onclick="">1990</a>)</span>; <span class="citation" data-cites="ihrmark2012">Ihrmark et al. (<a href="#/references" role="doc-biblioref" onclick="">2012</a>)</span></td>
 </tr>
 </tbody>
 </table>
-<div class="callout callout-tip callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Mastermix Preparation Tips</strong></p>
-</div>
-<div class="callout-content">
 <ul>
-<li>Always prepare a mastermix for multiple reactions to minimize pipetting errors and ensure consistency across samples.</li>
-<li>Prepare a mastermix for 10 reactions, even if you have fewer samples (two isolates per group member = 2x4), to account for pipetting errors and to have extra volume for troubleshooting if needed.</li>
-<li>Mix the mastermix thoroughly by pipetting up and down or vortexing gently, and then briefly centrifuge to collect the liquid at the bottom of the tube before aliquoting into PCR tubes.</li>
+<li>Normalize primer stocks to <strong>100 µM</strong> in TE buffer</li>
+<li>Prepare <strong>10 µM working stocks</strong> (<code>20 µL</code> stock + <code>180 µL</code> nuclease-free water)</li>
 </ul>
+</section></section>
+<section>
+<section id="module-4.2" class="title-slide slide level1 center" data-background-color="#4156A1">
+<h1>Module 4.2</h1>
+<p><span class="divider-subtitle">ITS PCR &amp; Gel Electrophoresis</span></p>
+</section>
+<section id="rapid-dna-release-pcr-concept" class="slide level2">
+<h2>Rapid DNA Release &amp; PCR Concept</h2>
+<ul>
+<li><strong>PCR</strong> amplifies target DNA exponentially (<span class="math inline">\(2^{25}\)</span>–<span class="math inline">\(2^{35}\)</span> copies) using thermostable <em>Taq</em> polymerase from <em>Thermus aquaticus</em> <span class="citation" data-cites="saiki1988">(<a href="#/references" role="doc-biblioref" onclick="">Saiki et al. 1988</a>)</span></li>
+<li>Quick heat lysis workflow:
+<ol type="1">
+<li>Scrape small amount of mycelium into <strong>50 µL water</strong></li>
+<li>Heat at <strong>95 °C for 10 min</strong>, cool at <strong>4 °C for 5 min</strong></li>
+<li>Spin at max speed for <strong>1 min</strong>; transfer <strong>5 µL supernatant</strong> as template</li>
+</ol></li>
+</ul>
+</section>
+<section id="pcr-mastermix-q5-hot-start-2x" class="slide level2">
+<h2>PCR Mastermix (Q5 Hot Start 2X)</h2>
 <table class="caption-top">
 <thead>
 <tr class="header">
 <th>Component</th>
-<th>50 µL Reaction</th>
-<th>Volume for 10 Reactions</th>
+<th>1 Reaction</th>
+<th>10 Reactions</th>
 </tr>
 </thead>
 <tbody>
@@ -328,12 +258,12 @@ Carlos C. Goller
 <td>250.00 µL</td>
 </tr>
 <tr class="even">
-<td>ITS 1 Forward Primer</td>
+<td>ITS1f Forward Primer (10 µM stock)</td>
 <td>2.50 µL</td>
 <td>25.00 µL</td>
 </tr>
 <tr class="odd">
-<td>ITS 4 Reverse Primer</td>
+<td>ITS4 Reverse Primer (10 µM stock)</td>
 <td>2.50 µL</td>
 <td>25.00 µL</td>
 </tr>
@@ -342,270 +272,174 @@ Carlos C. Goller
 <td>15.00 µL</td>
 <td>150.00 µL</td>
 </tr>
+<tr class="odd">
+<td><strong>Template DNA</strong> <em>(added per tube)</em></td>
+<td><strong>5.00 µL</strong></td>
+<td>—</td>
+</tr>
 </tbody>
 </table>
-</div>
-</div>
-</div>
-<ol start="8" type="1">
-<li>Aliquot 45.00 µL of your prepared mastermix into 0.2 mL snap-cap PCR tubes.</li>
-<li>Add 5.00 µL of your extracted DNA to the PCR tube containing the mastermix. Be sure to use a new pipette tip for each sample to avoid cross-contamination.</li>
-<li>Place the tubes in the thermocycler and run the following program:</li>
-</ol>
+<p>Aliquot <strong>45 µL</strong> mastermix per 0.2 mL PCR tube, then add <strong>5 µL</strong> DNA template.</p>
+</section>
+<section id="thermocycler-program" class="slide level2">
+<h2>Thermocycler Program</h2>
 <table class="caption-top">
 <thead>
 <tr class="header">
 <th>Step</th>
-<th>Temperature (°C)</th>
+<th>Temperature</th>
 <th>Time</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td>Initial Denaturation</td>
-<td>98°C</td>
-<td>30 seconds</td>
+<td><strong>98 °C</strong></td>
+<td>30 s</td>
 </tr>
 <tr class="even">
-<td>Denaturation (25-35 cycles)</td>
-<td>98°C</td>
-<td>10 seconds</td>
+<td>Denaturation (25–35×)</td>
+<td><strong>98 °C</strong></td>
+<td>10 s</td>
 </tr>
 <tr class="odd">
-<td>Annealing (25-35 cycles)</td>
-<td>60°C</td>
-<td>30 seconds</td>
+<td>Annealing (25–35×)</td>
+<td><strong>60 °C</strong></td>
+<td>30 s</td>
 </tr>
 <tr class="even">
-<td>Extension (25-35 cycles)</td>
-<td>72°C</td>
-<td>30 seconds</td>
+<td>Extension (25–35×)</td>
+<td><strong>72 °C</strong></td>
+<td>30 s</td>
 </tr>
 <tr class="odd">
 <td>Final Extension</td>
-<td>72°C</td>
-<td>2 minutes</td>
+<td><strong>72 °C</strong></td>
+<td>2 min</td>
 </tr>
 </tbody>
 </table>
-<ol start="11" type="1">
-<li>After the PCR program is complete, follow the Exo-CIP protocol to prepare your DNA for Sanger sequencing. Then, store your PCR products at -20 °C.</li>
-<li>Transfer 5.00 µl of PCR product to a new PCR tube and add 1.00 µl of Exo-CIP A and 1.00 µl of Exo-CIP B, respectively. The final volume is 7.00 µl. Mix thoroughly and briefly centrifuge at 1000 x g. <strong>Perform this step in a clean area to avoid contamination of your PCR product. Prepare duplicate reactions for a forward and reverse primer set.</strong></li>
-<li>Incubate the reaction tube for 4 minutes at 37°C followed by 1 minute at 80°C. This will degrade the remaining primers and nucleotides and inactivate the Exo-CIP enzymes.</li>
-<li>Submit 7.00 µl of treated PCR product for sequencing with <a href="https://www.etonbio.com/">Eton Biosciences</a>. Include 10 uM of the forward and reverse primers in separate tubes for sequencing. Be sure to label your tubes clearly with the name of your isolate and your name.</li>
-</ol>
-<div class="callout callout-important callout-titled callout-style-default">
+<div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
-<p><strong>Important</strong></p>
+<p><strong>Note</strong></p>
 </div>
 <div class="callout-content">
-<p><strong>Troubleshooting PCR</strong> 1. No amplification on any samples: check primers, polymerase, and other reagents. 2. Positive control OK, but samples show no amplification: Try dilutions of samples to check for inhibitors. Try a control with a primer set for common organisms to check that you can PCR something. Check the DNA amount. 3. Weak or multiple bands, smear: mispriming from the incorrect program. Check primer concentration: an imbalance of primers can lead to multiple bands.</p>
-</div>
-</div>
-</div>
-<h3 id="part-ii-gel-electrophoresis-and-pcr-cleanup">Part II: Gel Electrophoresis and PCR Cleanup</h3>
-<p>Gel electrophoresis is a technique used to separate and analyze DNA based on fragment sizes and to verify the success of PCR. Gel electrophoresis separates DNA molecules based on size by applying an electrical current to either side of the gel. Since DNA is negatively charged, we load our DNA on the positive side of the gel to allow it to run toward the positive side of the gel when power is applied. The agarose gel allows the separation of DNA fragments based on size as the polysaccharide matrix acts as a sieve allowing small fragments to migrate faster and larger fragments slower.</p>
-<p>Today, we will use gel electrophoresis to verify the success of our PCR reaction. We are looking for PCR product bands between</p>
-<h4 id="prepare-the-e-gel-and-gel-electrophoresis-system">Prepare the E-Gel and Gel Electrophoresis System</h4>
-<h4 id="materials-and-equipment-2">Materials and Equipment</h4>
-<ul class="task-list">
-<li><label><input type="checkbox">1% E-Gel™ EX precast gels (or 1.2% E-Gel) to visualize PCR products</label></li>
-<li><label><input type="checkbox">E-Gel™ 1kb Plus DNA Ladder (ThermoFisher, 10488018) or similar DNA ladder</label></li>
-<li><label><input type="checkbox">E-Gel™ Loading Dye (ThermoFisher, 10488100) or similar loading dye</label></li>
-<li><label><input type="checkbox">P20 micropipette with tips</label></li>
-</ul>
-<h4 id="gel-loading">Gel Loading</h4>
-<div class="callout callout-tip callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Tip</strong></p>
-</div>
-<div class="callout-content">
-<p>Watch this <a href="https://youtu.be/6_TtIGAm45w">video demonstrating how to load a gel</a>.</p>
-</div>
-</div>
-</div>
-<ol type="1">
-<li>In clean PCR strip tubes, combine 5 μL of your PCR product with 15 μL of loading dye. Mix by pipetting up and down. Be sure to use a new pipette tip for each sample to avoid cross-contamination.</li>
-<li>Label your tubes and make a map of your samples in your gel.</li>
-<li>Load 20 μL of the DNA ladder into the first well of the gel. This will allow you to estimate the size of your PCR products.</li>
-<li>Load 20 μL of your PCR product into the remaining wells of the gel.</li>
-<li>Dip pipette tip into the well very carefully, without piercing through the gel. Depress the pipette slowly. Too much pressure or speed will force the sample out of the well. Without releasing the plunger, draw out the pipette. If you release the plunger, you will draw your sample back into the pipette.</li>
-<li>Be sure to reserve one well per row for a standardized DNA ladder.</li>
-<li>Run for about 10 minutes.</li>
-<li>Visualize and check the migration of your PCR product across the gel every few minutes to ensure it doesn’t run off the other end of the gel. You should see a band between 500-700 bp, which is the expected size of the ITS region.</li>
-<li>Take an image of your gel using the UV backlight. Be sure to include the DNA ladder in the image for size reference.</li>
-</ol>
-<div class="callout callout-caution callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Caution</strong></p>
-</div>
-<div class="callout-content">
-<p>Periodically check the migration of your PCR product across the gel to ensure it doesn’t run off the other end of the gel.</p>
-</div>
-</div>
-</div>
-<ol start="7" type="1">
-<li>Visualize with UV backlight and take a photograph of your gel. You should see a band between 500-700 bp, which is the expected size of the ITS region.</li>
-</ol>
-<div class="callout callout-important callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Important</strong></p>
-</div>
-<div class="callout-content">
-<p>If you do not see a band, or if you see multiple bands, you may need to troubleshoot your PCR reaction. See the troubleshooting section above. Nevertheless, document your results and move on to the next step. You can still submit your PCR product for sequencing, but be sure to note the results of your gel electrophoresis in your lab notebook.</p>
+<p>Clean amplicons for <strong>Sanger sequencing</strong> <span class="citation" data-cites="sanger1977">(<a href="#/references" role="doc-biblioref" onclick="">Sanger et al. 1977</a>)</span> with <strong>Exo-CIP</strong> (<code>5 µL</code> PCR + <code>1 µL</code> A + <code>1 µL</code> B): <strong>37 °C for 4 min</strong>, then <strong>80 °C for 1 min</strong>.</p>
 </div>
 </div>
 </div>
 </section>
-<section id="module-4.3-dna-isolation-for-nanopore-sequencing" class="slide level2 scrollable">
-<h2>Module 4.3 – DNA Isolation for Nanopore Sequencing</h2>
-<p>We will use the recommended protocol for the Rapid Barcoding Kit v14 (SQK-RBK114.24) from Oxford Nanopore Technologies (ONT) to prepare our DNA for long-read sequencing on the MinION device. This protocol is designed for high-quality, high-molecular-weight DNA, so we will use the Monarch® Spin gDNA Extraction Kit (New England BioLabs, T3010S) to extract DNA from our fungal isolates.</p>
-<h3 id="part-i-dna-extraction-for-nanopore-sequencing">Part I: DNA Extraction for Nanopore Sequencing</h3>
-<p>Follow the <a href="https://nanoporetech.com/document/extraction-method/fungi-gdna-no-miss">manufacturer’s instructions for fungal DNA extraction</a>, and then proceed with the Rapid Barcoding Kit protocol for library preparation and sequencing on the MinION device.</p>
-<p>You will perform the DNA extraction for your team’s selected isolate in quadruplicate to ensure you have enough DNA for sequencing and to account for any potential issues during the extraction process.</p>
-<p>You may have to use a swab to collect mycelium from your fungal culture and then transfer it to the extraction tube. Be sure to label your tubes clearly with the name of your isolate and your name.</p>
-<p>After extraction, you will quantify your DNA using a Qubit Fluorometer with the dsDNA HS Assay Kit to ensure you have sufficient DNA for library preparation. We will then decide whether to concentrate the DNA using a quick kit or to proceed directly to library preparation based on the DNA concentration and quality.</p>
-<div class="callout callout-important callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Important</strong></p>
-</div>
-<div class="callout-content">
-<p>This protocol has numerous steps and requires careful attention to detail. Follow each step carefully to ensure the best possible results. Work with your team to divide the tasks and support each other throughout the process. If you encounter any issues or have questions, don’t hesitate to ask for help from your instructor or peers. Carefully check your work at each step to ensure that you are following the protocol correctly and to catch any potential errors early on.</p>
-</div>
-</div>
-</div>
-<h3 id="part-ii-dna-quantification-and-quality-assessment">Part II: DNA Quantification and Quality Assessment</h3>
-<p>After extracting DNA from your fungal isolates, it is crucial to quantify the DNA concentration and assess its quality before proceeding with library preparation for sequencing. This step ensures that you have sufficient DNA for successful sequencing and that the DNA is of good quality, which can impact the sequencing results.</p>
-<h4 id="materials-and-equipment-3">Materials and Equipment</h4>
-<ul class="task-list">
-<li><label><input type="checkbox">Qubit Fluorometer (ThermoFisher, Q33238) or similar DNA quantification device</label></li>
-<li><label><input type="checkbox">Quibit tubes and standards for the dsDNA HS Assay Kit</label></li>
-<li><label><input type="checkbox">Qubit dsDNA HS Assay Kit (ThermoFisher, Q32851) or similar high-sensitivity DNA quantification kit</label></li>
-<li><label><input type="checkbox">Nuclease-free water<br>
-</label></li>
-<li><label><input type="checkbox">1.5 mL microcentrifuge tubes (Eppendorf DNA LoBind) for dilutions</label></li>
-<li><label><input type="checkbox">P10, P20, and P200 micropipette with tips for accurate pipetting of small volumes</label></li>
+<section id="gel-electrophoresis-check" class="slide level2">
+<h2>Gel Electrophoresis Check</h2>
+<ul>
+<li>DNA is <strong>negatively charged</strong> — load on the <strong>negative (cathode)</strong> side so fragments migrate toward the <strong>positive (anode)</strong> side</li>
+<li>Combine <code>5 µL</code> PCR product + <code>15 µL</code> loading dye; include <strong>1 kb Plus ladder</strong></li>
+<li>Run 1–1.2% E-Gel for <strong>~10 min</strong> and monitor migration closely</li>
+<li>Expected fungal <strong>ITS amplicon size: 500–700 bp</strong> <span class="citation" data-cites="schoch2012">(<a href="#/references" role="doc-biblioref" onclick="">Schoch et al. 2012</a>)</span></li>
 </ul>
-<h4 id="procedures-1">Procedures</h4>
-<ol type="1">
-<li>Prepare the Qubit working solution according to the manufacturer’s instructions for the dsDNA HS Assay Kit. This typically involves diluting the Qubit reagent in the provided buffer to create a working solution.</li>
-<li>Prepare the Qubit standards by diluting the provided DNA standards to create a standard curve for quantification. This involves creating two standards.</li>
-<li>Quantify 1.00 µL of each of your DNA samples using the Qubit fluorometer by combining with 199.00 µL of 1X Qubit working solution.</li>
-</ol>
-<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout callout-warning callout-titled callout-style-default">
 <div class="callout-body">
 <div class="callout-title">
 <div class="callout-icon-container">
 <i class="callout-icon"></i>
 </div>
-<p><strong>Tip</strong></p>
+<p><strong>Warning</strong></p>
 </div>
 <div class="callout-content">
-<p>Carefully pipette the small volume of DNA sample (1.00 µL) to ensure accuracy in quantification. Use a P10 micropipette for this step, and make sure to mix the sample with the working solution thoroughly before measurement.</p>
+<p>No band or multiple bands? Check primers, polymerase, template dilutions (inhibitors), and annealing temperature.</p>
 </div>
 </div>
 </div>
-<ol start="4" type="1">
-<li>Vortex the for 2-3 seconds and place in a dark drawer for 2 minutes to allow the dye to bind to the DNA.</li>
-<li>Measure the fluorescence of each sample using the Qubit fluorometer, and record the DNA concentration in ng/µL for each sample.</li>
-<li>Record the DNA concentration for each sample in your lab notebook and class spreadsheet. This information will be important for determining whether you need to concentrate your DNA before library preparation and for troubleshooting any issues that may arise during sequencing.</li>
-<li>Use the nanospectrophotometer to assess the purity of your DNA samples by measuring the absorbance at 260 nm and 280 nm. The A260/A280 ratio should ideally be around 1.8 for pure DNA. Record these values in your lab notebook and class spreadsheet as well. Remember to blank the spectrophotometer with the appropriate buffer (NEB Elution Buffer) before measuring 1.00 µL of your samples.</li>
-</ol>
-<h3 id="part-iii-library-preparation-and-sequencing">Part III: Library Preparation and Sequencing</h3>
-<p>Follow the Rapid Barcoding Kit v14 (SQK-RBK114.24) protocol from Oxford Nanopore Technologies for library preparation and sequencing on the MinION device. This protocol includes steps for DNA fragmentation, end repair, barcoding, and loading the library onto the flow cell for sequencing. Be sure to follow each step carefully and to use the appropriate controls and standards as recommended by the manufacturer.</p>
-<p>We will “barcode” our samples using the Rapid Barcoding Kit, which allows us to multiplex multiple samples on a single flow cell. This means that we can sequence multiple fungal isolates in the same run and then demultiplex the data later to separate the sequences by sample based on their unique barcodes. Keep track of the barcodes you use for each sample, as this information will be crucial for data analysis after sequencing.</p>
-<p>We will run the MinION device for 48-72 hours to generate long-read sequencing data for our fungal isolates. After sequencing, we will analyze the data to assemble the genomes and analyze the ITS region. We will then compare sequences to reference sequences in databases for species identification.</p>
-<p><strong>Protocols can be accessed here:</strong> - <a href="https://nanoporetech.com/document/protocols/rapid-barcoding-kit-v14-protocol">Rapid Barcoding Kit v14 Protocol</a> - <a href="https://nanoporetech.com/document/extraction-method/fungi-gdna-no-miss">Fungal DNA Extraction Protocol</a></p>
+</section></section>
+<section>
+<section id="module-4.3" class="title-slide slide level1 center" data-background-color="#4156A1">
+<h1>Module 4.3</h1>
+<p><span class="divider-subtitle">Nanopore Long-Read Sequencing</span></p>
 </section>
-<section id="module-4.4-sanger-sequence-analysis-and-species-identification" class="slide level2 scrollable">
-<h2>Module 4.4 – Sanger Sequence Analysis and Species Identification</h2>
-<p>Your cleaned PCR product will be sent to an external facility for Sanger sequencing.</p>
-<h3 id="identify-your-sequence-data-using-blast">Identify your sequence data using BLAST</h3>
-<p>To identify the sequence you’ve produced and determine if it represents the specimen you’ve sequenced and not some other contaminant, you can compare the sequence to a database of reference sequences. This is from the National Center for Biotechnology Information’s (NCBI) Genbank database.</p>
-<ol type="1">
-<li>Go to <a href="https://www.ncbi.nlm.nih.gov/">NCBI</a>.</li>
-<li>Click on “BLAST” in the right-hand column under “Popular Resources.”
+<section id="hmw-dna-extraction-qc-minion-run" class="slide level2">
+<h2>HMW DNA Extraction, QC &amp; MinION Run</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><strong>Extraction &amp; Quantification</strong></p>
 <ul>
-<li>BLAST = Basic Local Alignment Search Tool</li>
-</ul></li>
-<li>Click on the Nucleotide BLAST image.
-<ul>
-<li>There are numerous BLAST options depending on the data you are working with. The two basics are nucleotides and amino acid (=Protein) sequence BLASTS. The blastx and blastn options allow you to convert these sequences into the complementary format.</li>
-</ul></li>
-<li>Paste your sequence data into the big space under “Enter Query Sequence”.
-<ul>
-<li>Open your .seq file and select your sequences. Select sequences without “Ns”. Ns represent bases that could not be identified during sequencing and will not be useful for BLAST comparisons.</li>
-</ul></li>
-<li>Under Choose Search Set you can keep it under “Standard databases (nr etc.)”.
-<ul>
-<li>You can come back and re-perform the BLAST using the “rRNA/ITS databases”. After selecting this, choose “Internal transcribed spacer region (ITS) from Fungi type and reference material”. This will be a much narrower database and set of comparisons, but the confidence in the results providing a correct ID will be <em>MUCH</em> higher.</li>
-</ul></li>
-<li>Select the “BLAST” button at the end.
-<ul>
-<li>Genbank will then begin to query your sequence against sequences in the database. The top hit that comes back will be the sequence that is most like your sequence based on several stats.</li>
-<li>Percent Identity = What percent of your sequence (query sequence) is identical to the matched sequence.</li>
-<li>Query Cover = How much of the query sequence covers the matched sequence.</li>
-<li>E value = The probability that this match occurred by chance in the provided database.</li>
-</ul></li>
-<li>Review the results.
-<ul>
-<li>What is the “top hit”?</li>
-<li>How much support is provided for this hit given the current database used?</li>
-<li>What is the taxonomic ID of this result? What kind of fungi are these?</li>
-<li>You may Google the names and search under Wikipedia to get a better understanding of these organisms and what is known.</li>
-</ul></li>
-</ol>
-<div class="callout callout-important callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Important</strong></p>
-</div>
-<div class="callout-content">
-<p><strong>Important Note on BLAST Results</strong> Document your findings and update your spreadsheet with the following information: - Isolate name - ITS sequence - BLAST top hit - BLAST percent identity<br>
-- BLAST query cover - BLAST E value - Notes on the BLAST results (e.g., what kind of fungi are these?)</p>
-</div>
-</div>
-</div>
-</section>
-<section id="module-4.5-data-management---spreadsheets-and-inaturalist" class="slide level2">
-<h2>Module 4.5 – Data Management - Spreadsheets and iNaturalist</h2>
-<p>Update your spreadsheet with the following information:</p>
-<ul>
-<li>Isolate name</li>
-<li>ITS sequence</li>
-<li>BLAST top hit</li>
-<li>BLAST percent identity</li>
-<li>BLAST query cover</li>
-<li>BLAST E value</li>
-<li>Notes on the BLAST results (e.g., what kind of fungi are these?)</li>
+<li><strong>Monarch® Spin gDNA Kit</strong> (<code>T3010S</code>) in quadruplicate</li>
+<li>Quantify <code>1 µL</code> DNA + <code>199 µL</code> <strong>Qubit dsDNA HS</strong> working solution</li>
+<li>Vortex 2–3 s; incubate <strong>2 min in dark</strong></li>
+<li>Check purity via nanospectrophotometer (<strong>A260/A280 ≈ 1.8</strong>)</li>
 </ul>
+</div><div class="column" style="width:50%;">
+<p><strong>MinION Barcoding <span class="citation" data-cites="jain2016">(<a href="#/references" role="doc-biblioref" onclick="">Jain et al. 2016</a>)</span></strong></p>
+<ul>
+<li><strong>Rapid Barcoding Kit v14</strong> (<code>SQK-RBK114.24</code>)</li>
+<li>Assign unique barcodes to <strong>multiplex</strong> team isolates on one flow cell</li>
+<li>Run MinION <strong>48–72 hours</strong></li>
+<li><strong>Demultiplex</strong> reads later by barcode ID</li>
+</ul>
+</div></div>
+</section></section>
+<section>
+<section id="module-4.44.5" class="title-slide slide level1 center" data-background-color="#4156A1">
+<h1>Module 4.4–4.5</h1>
+<p><span class="divider-subtitle">BLAST Identification &amp; Data Records</span></p>
+</section>
+<section id="identifying-fungal-isolates-via-ncbi-blast" class="slide level2">
+<h2>Identifying Fungal Isolates via NCBI BLAST</h2>
+<ol type="1">
+<li>Open <a href="https://www.ncbi.nlm.nih.gov/">NCBI BLAST</a> → <strong>Nucleotide BLAST (<code>blastn</code>)</strong> <span class="citation" data-cites="altschul1990">(<a href="#/references" role="doc-biblioref" onclick="">Altschul et al. 1990</a>)</span></li>
+<li>Paste trimmed <code>.seq</code> / <strong>FASTA</strong> sequence (remove ambiguous <strong><code>N</code></strong> bases)</li>
+<li>Search <strong><code>nr</code></strong>, then refine with <strong>Fungi ITS type &amp; reference material</strong> <span class="citation" data-cites="schoch2014">(<a href="#/references" role="doc-biblioref" onclick="">Schoch et al. 2014</a>)</span></li>
+<li>Record in your spreadsheet <strong>and iNaturalist</strong>:
+<ul>
+<li>Isolate name &amp; ITS sequence</li>
+<li>Top hit &amp; taxonomic ID</li>
+<li><strong>Percent Identity</strong>, <strong>Query Cover</strong>, and <strong>E-value</strong></li>
+<li>Ecological/biological notes</li>
+</ul></li>
+</ol>
+</section>
+<section id="references" class="slide level2 smaller scrollable">
+<h2>References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-altschul1990" class="csl-entry" role="listitem">
+Altschul, S. F., W. Gish, W. Miller, E. W. Myers, and D. J. Lipman. 1990. <span>“Basic Local Alignment Search Tool.”</span> <em>Journal of Molecular Biology</em> 215 (3): 403–10. <a href="https://doi.org/10.1016/S0022-2836(05)80360-2">https://doi.org/10.1016/S0022-2836(05)80360-2</a>.
+</div>
+<div id="ref-gardes1993" class="csl-entry" role="listitem">
+Gardes, M., and T. D. Bruns. 1993. <span>“<span>ITS</span> Primers with Enhanced Specificity for Basidiomycetes—Application to the Identification of Mycorrhizae and Rusts.”</span> <em>Molecular Ecology</em> 2 (2): 113–18. <a href="https://doi.org/10.1111/j.1365-294X.1993.tb00005.x">https://doi.org/10.1111/j.1365-294X.1993.tb00005.x</a>.
+</div>
+<div id="ref-ihrmark2012" class="csl-entry" role="listitem">
+Ihrmark, K., I. T. M. Bödeker, K. Cruz-Martinez, et al. 2012. <span>“New Primers to Amplify the Fungal <span>ITS2</span> Region – Evaluation by 454-Sequencing of Artificial and Natural Communities.”</span> <em>FEMS Microbiology Ecology</em> 82 (3): 666–77. <a href="https://doi.org/10.1111/j.1574-6941.2012.01437.x">https://doi.org/10.1111/j.1574-6941.2012.01437.x</a>.
+</div>
+<div id="ref-jain2016" class="csl-entry" role="listitem">
+Jain, M., H. E. Olsen, B. Paten, and M. Akeson. 2016. <span>“The <span>Oxford Nanopore MinION</span>: Delivery of Nanopore Sequencing to the Genomics Community.”</span> <em>Genome Biology</em> 17 (1): 239. <a href="https://doi.org/10.1186/s13059-016-1103-0">https://doi.org/10.1186/s13059-016-1103-0</a>.
+</div>
+<div id="ref-saiki1988" class="csl-entry" role="listitem">
+Saiki, R. K., D. H. Gelfand, S. Stoffel, et al. 1988. <span>“Primer-Directed Enzymatic Amplification of <span>DNA</span> with a Thermostable <span>DNA</span> Polymerase.”</span> <em>Science</em> 239 (4839): 487–91. <a href="https://doi.org/10.1126/science.2448875">https://doi.org/10.1126/science.2448875</a>.
+</div>
+<div id="ref-sanger1977" class="csl-entry" role="listitem">
+Sanger, F., S. Nicklen, and A. R. Coulson. 1977. <span>“<span>DNA</span> Sequencing with Chain-Terminating Inhibitors.”</span> <em>Proceedings of the National Academy of Sciences</em> 74 (12): 5463–67. <a href="https://doi.org/10.1073/pnas.74.12.5463">https://doi.org/10.1073/pnas.74.12.5463</a>.
+</div>
+<div id="ref-schoch2014" class="csl-entry" role="listitem">
+Schoch, C. L., B. Robbertse, V. Robert, et al. 2014. <span>“Finding Needles in Haystacks: Linking Scientific Names, Reference Specimens and Molecular Data for <span>Fungi</span>.”</span> <em>Database</em> 2014: bau061. <a href="https://doi.org/10.1093/database/bau061">https://doi.org/10.1093/database/bau061</a>.
+</div>
+<div id="ref-schoch2012" class="csl-entry" role="listitem">
+Schoch, C. L., K. A. Seifert, S. Huhndorf, et al. 2012. <span>“Nuclear Ribosomal Internal Transcribed Spacer (<span>ITS</span>) Region as a Universal <span>DNA</span> Barcode Marker for <span>Fungi</span>.”</span> <em>Proceedings of the National Academy of Sciences</em> 109 (16): 6241–46. <a href="https://doi.org/10.1073/pnas.1117018109">https://doi.org/10.1073/pnas.1117018109</a>.
+</div>
+<div id="ref-vilgalys1990" class="csl-entry" role="listitem">
+Vilgalys, R., and M. Hester. 1990. <span>“Rapid Genetic Identification and Mapping of Enzymatically Amplified Ribosomal <span>DNA</span> from Several <span>Cryptococcus</span> Species.”</span> <em>Journal of Bacteriology</em> 172 (8): 4238–46. <a href="https://doi.org/10.1128/jb.172.8.4238-4246.1990">https://doi.org/10.1128/jb.172.8.4238-4246.1990</a>.
+</div>
+<div id="ref-white1990" class="csl-entry" role="listitem">
+White, T. J., T. Bruns, S. Lee, and J. W. Taylor. 1990. <span>“Amplification and Direct Sequencing of Fungal Ribosomal <span>RNA</span> Genes for Phylogenetics.”</span> In <em><span>PCR</span> Protocols: A Guide to Methods and Applications</em>, edited by M. A. Innis, D. H. Gelfand, J. J. Sninsky, and T. J. White. Academic Press. <a href="https://doi.org/10.1016/B978-0-12-372180-8.50042-1">https://doi.org/10.1016/B978-0-12-372180-8.50042-1</a>.
+</div>
+</div>
 </section>
 <section id="continue-in-workbook" class="slide level2 center">
 <h2>Continue in Workbook</h2>
-<p><a href="module4.html" class="back-to-module">Back to Module 4 Workbook</a></p>
+<p>Access direct links to ONT protocols, troubleshooting checklists, and gel loading video in the workbook.</p>
+<p><a href="module4.html" class="back-to-module">Back to Module 4 Workbook</a> <a href="pdf/module4-slides.pdf" class="back-to-module pdf-btn">Download Slides PDF</a></p>
 
 </section></section>
     </div>
@@ -790,9 +624,9 @@ Carlos C. Goller
         // The "normal" size of the presentation, aspect ratio will be preserved
         // when the presentation is scaled to fit different resolutions. Can be
         // specified using percentage units.
-        width: 1050,
+        width: 1280,
 
-        height: 700,
+        height: 720,
 
         // Factor of the display size that should remain empty around the content
         margin: 0.1,
@@ -823,6 +657,124 @@ Carlos C. Goller
           RevealZoom
         ]
       });
+    </script>
+    <script>
+      (function () {
+        function cloneLogosIntoPdfPages() {
+          if (!window.location.search.includes('print-pdf')) return;
+          var origLogo = document.querySelector('img.slide-logo');
+          if (!origLogo) return;
+          var src = origLogo.getAttribute('src');
+          document.querySelectorAll('.reveal .pdf-page').forEach(function (pdfPage) {
+            if (pdfPage.querySelector('img.slide-logo')) return;
+            var clone = document.createElement('img');
+            clone.src = src;
+            clone.className = 'slide-logo pdf-page-logo';
+            clone.setAttribute('alt', "BSC 495: The Hidden World's Code logo");
+            pdfPage.appendChild(clone);
+          });
+        }
+
+        function enhanceSlidesAccessibility() {
+          // Ensure brand logo has meaningful alternative text
+          document.querySelectorAll('img.slide-logo').forEach(function (img) {
+            img.setAttribute('alt', "BSC 495: The Hidden World's Code logo");
+          });
+
+          // Fix RevealJS slide menu plugin accessible name and focusable scrollable panel
+          document.querySelectorAll('.slide-menu-button a').forEach(function (a) {
+            a.setAttribute('role', 'button');
+            if (!a.getAttribute('aria-label')) {
+              a.setAttribute('aria-label', 'Open slide menu');
+            }
+          });
+
+          document.querySelectorAll('.slide-menu-panel').forEach(function (panel) {
+            if (!panel.hasAttribute('tabindex')) {
+              panel.setAttribute('tabindex', '0');
+            }
+            if (!panel.getAttribute('aria-label')) {
+              panel.setAttribute('aria-label', 'Slide navigation menu');
+            }
+          });
+
+          // Ensure table headers declare column scope
+          document.querySelectorAll('.reveal table thead th').forEach(function (th) {
+            if (!th.hasAttribute('scope')) {
+              th.setAttribute('scope', 'col');
+            }
+          });
+
+          // Ensure external links open safely and announce new tab behavior
+          document.querySelectorAll('.reveal a[href^="http"]').forEach(function (link) {
+            try {
+              var url = new URL(link.href, window.location.href);
+              if (url.origin !== window.location.origin) {
+                link.setAttribute('target', '_blank');
+                link.setAttribute('rel', 'noopener noreferrer');
+                if (!link.querySelector('.sr-new-tab-note')) {
+                  var note = document.createElement('span');
+                  note.className = 'visually-hidden sr-new-tab-note';
+                  note.textContent = ' (opens in new tab)';
+                  link.appendChild(note);
+                }
+              }
+            } catch (_err) {
+              // Ignore malformed URLs
+            }
+          });
+
+          // Label RevealJS navigation controls and slide container if present
+          var revealEl = document.querySelector('.reveal');
+          if (revealEl && !revealEl.hasAttribute('aria-label')) {
+            revealEl.setAttribute('aria-label', document.title || 'Module presentation slides');
+          }
+
+          document.querySelectorAll('.reveal .slide-number a').forEach(function (a) {
+            if (!a.hasAttribute('aria-label')) {
+              a.setAttribute('aria-label', 'Slide number');
+            }
+          });
+
+          // Ensure print-pdf mode disables animations and clones logo onto each page
+          if (window.location.search.includes('print-pdf') && revealEl) {
+            revealEl.classList.add('pdf-export');
+            cloneLogosIntoPdfPages();
+          }
+
+          // Label each slide section clearly for assistive technologies
+          document.querySelectorAll('.reveal .slides section').forEach(function (sec, idx) {
+            if (!sec.hasAttribute('aria-label')) {
+              var heading = sec.querySelector('h1, h2, h3, h4');
+              var label = heading
+                ? heading.textContent.replace(/\s+/g, ' ').trim()
+                : 'Slide ' + (idx + 1);
+              if (label) {
+                sec.setAttribute('aria-label', label);
+              }
+            }
+          });
+        }
+
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', enhanceSlidesAccessibility);
+        } else {
+          enhanceSlidesAccessibility();
+        }
+
+        window.addEventListener('load', function () {
+          enhanceSlidesAccessibility();
+          if (window.Reveal && typeof window.Reveal.on === 'function') {
+            window.Reveal.on('ready', function () {
+              enhanceSlidesAccessibility();
+              setTimeout(cloneLogosIntoPdfPages, 150);
+            });
+            window.Reveal.on('pdf-ready', cloneLogosIntoPdfPages);
+            window.Reveal.on('slidechanged', enhanceSlidesAccessibility);
+          }
+          setTimeout(cloneLogosIntoPdfPages, 500);
+        });
+      })();
     </script>
     <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {

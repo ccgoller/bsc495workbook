@@ -6,11 +6,11 @@
 <script src="module0-slides_files/libs/quarto-html/tippy.umd.min.js"></script>
 <link href="module0-slides_files/libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="module0-slides_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="module0-slides_files/libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.11.9">
+<link href="module0-slides_files/libs/quarto-html/quarto-syntax-highlighting-c93025ad43199b37c97217bfed81a3d5.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.11.10">
 
   <meta name="author" content="Carlos C. Goller">
-  <title>Module 0: Getting Started and Data Management</title>
+  <title>Module 0: Getting Started &amp; Data Management</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -34,7 +34,26 @@
       margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
       vertical-align: middle;
     }
-  </style>
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
   <link rel="stylesheet" href="module0-slides_files/libs/revealjs/dist/theme/quarto-00ad5a49dff614330cd349bcec985ec3.css">
   <link rel="stylesheet" href="module-slides.css">
   <link href="module0-slides_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
@@ -52,7 +71,6 @@
     }
     .reveal .slide:not(.center) {
       height: 100%;
-      overflow-y: auto;
     }
     .reveal .slide.scrollable {
       overflow-y: auto;
@@ -134,8 +152,8 @@
   <div class="reveal">
     <div class="slides">
 
-<section id="title-slide" class="quarto-title-block center">
-  <h1 class="title">Module 0: Getting Started and Data Management</h1>
+<section id="title-slide" data-background-color="#4156A1" class="quarto-title-block center">
+  <h1 class="title">Module 0: Getting Started &amp; Data Management</h1>
   <p class="subtitle">BSC 495 — The Hidden World’s Code</p>
 
 <div class="quarto-title-authors">
@@ -147,470 +165,13 @@ Carlos C. Goller
 </div>
 
 </section>
-<section>
-<section id="module-0-getting-started-and-data-management" class="title-slide slide level1 unnumbered center">
-<h1>Module 0: Getting Started and Data Management</h1>
-<div class="callout callout-tip callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>📽️ Open Slides</strong></p>
-</div>
-<div class="callout-content">
-<p><a href="module0-slides.html">Open Module 0 Slides</a></p>
-</div>
-</div>
-</div>
-</section>
-<section id="module-0.1-lab-materials-and-equipment-overview" class="slide level2">
-<h2>Module 0.1 – Lab Materials and Equipment Overview</h2>
-<p>This table lists all materials and equipment required across Myco-Ed modules. The table is organized by module and includes the type of item, a description, and company/catalog information when available.</p>
-<div class="callout callout-note callout-titled callout-style-default">
-<div class="callout-body">
-<div class="callout-title">
-<div class="callout-icon-container">
-<i class="callout-icon"></i>
-</div>
-<p><strong>Download Table</strong></p>
-</div>
-<div class="callout-content">
-<p><a href="_materials.csv" download="mycoed-materials-table.csv">Download Materials Table (CSV)</a></p>
-</div>
-</div>
-</div>
-<table class="caption-top" style="width:100%;">
-<colgroup>
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-<col style="width: 16%">
-</colgroup>
-<thead>
-<tr class="header">
-<th>Module</th>
-<th>Type</th>
-<th>Item</th>
-<th>Description</th>
-<th>Company</th>
-<th>Catalog</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Module 1 – Fungal Sampling &amp; Culturing</td>
-<td>Supply</td>
-<td>100x15 mm Petri dishes</td>
-<td>Petri dishes for fungal culturing</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 1 – Fungal Sampling &amp; Culturing</td>
-<td>Reagent</td>
-<td>Bacteriological agar</td>
-<td>Agar base for culture media</td>
-<td>Difco/BD</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Module 1 – Fungal Sampling &amp; Culturing</td>
-<td>Equipment</td>
-<td>Autoclave</td>
-<td>Sterilization of media and equipment</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 1 – Fungal Sampling &amp; Culturing</td>
-<td>Equipment</td>
-<td>Laminar flow hood</td>
-<td>Sterile work environment (optional if unavailable)</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Module 1 – Fungal Sampling &amp; Culturing</td>
-<td>Supply</td>
-<td>Forceps</td>
-<td>Sample manipulation</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 1 – Fungal Sampling &amp; Culturing</td>
-<td>Supply</td>
-<td>Scalpels / hole punch</td>
-<td>Cutting leaf tissue</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Module 1 – Fungal Sampling &amp; Culturing</td>
-<td>Supply</td>
-<td>Parafilm</td>
-<td>Sealing Petri plates</td>
-<td>Bemis</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 1 – Fungal Sampling &amp; Culturing</td>
-<td>Reagent</td>
-<td>10% bleach</td>
-<td>Surface sterilization solution</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Module 1 – Fungal Sampling &amp; Culturing</td>
-<td>Reagent</td>
-<td>70% ethanol</td>
-<td>Surface sterilization</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 2 – Fungal Isolation</td>
-<td>Supply</td>
-<td>60x15 mm Petri dishes</td>
-<td>Dishes for fungal isolation transfers</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Module 2 – Fungal Isolation</td>
-<td>Reagent</td>
-<td>Potato Dextrose Agar (PDA)</td>
-<td>Selective culture medium for fungi</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 2 – Fungal Isolation</td>
-<td>Equipment</td>
-<td>Autoclave</td>
-<td>Sterilization of media and equipment</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Module 2 – Fungal Isolation</td>
-<td>Supply</td>
-<td>Sharpie/lab marker</td>
-<td>Plate labeling</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 2 – Fungal Isolation</td>
-<td>Reagent</td>
-<td>70% ethanol</td>
-<td>Surface sterilization</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Module 3 – Phenotypic Assays</td>
-<td>Reagent</td>
-<td>Potato Dextrose Agar (PDA)</td>
-<td>Base medium for Zn and temperature assays</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 3 – Phenotypic Assays</td>
-<td>Reagent</td>
-<td>Streptomycin (50 mg/mL)</td>
-<td>Optional additive to reduce bacterial contamination</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Module 3 – Phenotypic Assays</td>
-<td>Reagent</td>
-<td>Zinc sulfate</td>
-<td>Zn stress assay treatment concentrations (0, 1, 10 mM)</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 3 – Phenotypic Assays</td>
-<td>Supply</td>
-<td>Cellophane discs</td>
-<td>Rinsed and autoclaved discs for tissue growth workflows</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Module 3 – Phenotypic Assays</td>
-<td>Equipment</td>
-<td>Incubators (4 °C, ~20 °C, 28 °C)</td>
-<td>Controlled temperature conditions for growth assays</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 3 – Phenotypic Assays</td>
-<td>Reagent</td>
-<td>BlueMount fungal stain (Lactophenol Cotton Blue with PVA)</td>
-<td>Microscopy stain for fungal structures</td>
-<td>Hardy Diagnostics</td>
-<td>Z137</td>
-</tr>
-<tr class="odd">
-<td>Module 3 – Phenotypic Assays</td>
-<td>Equipment</td>
-<td>Compound microscope</td>
-<td>Microscopy for fungal morphology documentation</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 3 – Phenotypic Assays</td>
-<td>Method</td>
-<td>Zn stress assay</td>
-<td>Measure growth response on PDA with 0, 1, and 10 mM Zn</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Module 3 – Phenotypic Assays</td>
-<td>Method</td>
-<td>Fungal microscopy assay</td>
-<td>Stain and observe fungal structures for morphology</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 3 – Phenotypic Assays</td>
-<td>Method</td>
-<td>Temperature growth assay</td>
-<td>Compare growth at 4 °C, room temperature, and 28 °C</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Module 4 – DNA Sequencing</td>
-<td>Equipment</td>
-<td>Thermal cycler</td>
-<td>PCR amplification</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 4 – DNA Sequencing</td>
-<td>Equipment</td>
-<td>Vortex</td>
-<td>Sample mixing</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Module 4 – DNA Sequencing</td>
-<td>Equipment</td>
-<td>Centrifuge</td>
-<td>PCR and microfuge tube centrifugation</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 4 – DNA Sequencing</td>
-<td>Supply</td>
-<td>0.2 mL PCR tubes</td>
-<td>PCR reactions</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Module 4 – DNA Sequencing</td>
-<td>Supply</td>
-<td>DNA LoBind microcentrifuge tubes</td>
-<td>Low-bind tubes to minimize DNA adsorption</td>
-<td>Eppendorf</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 4 – DNA Sequencing</td>
-<td>Reagent</td>
-<td>Monarch Spin gDNA Extraction Kit</td>
-<td>Spin-column genomic DNA extraction</td>
-<td>New England BioLabs</td>
-<td>T3010S</td>
-</tr>
-<tr class="odd">
-<td>Module 4 – DNA Sequencing</td>
-<td>Reagent</td>
-<td>MetaPolyzyme (DNA free)</td>
-<td>Fungal cell wall digestion enzyme blend</td>
-<td>Millipore Sigma</td>
-<td>MAC4LDF-5X1VL</td>
-</tr>
-<tr class="even">
-<td>Module 4 – DNA Sequencing</td>
-<td>Reagent</td>
-<td>CTAB solution (100 mL)</td>
-<td>Alternative DNA extraction reagent</td>
-<td>Promega</td>
-<td>MC1411</td>
-</tr>
-<tr class="odd">
-<td>Module 4 – DNA Sequencing</td>
-<td>Reagent</td>
-<td>PCR primers (ITS1f, ITS4, 5.8SR, fITS7)</td>
-<td>Fungal ITS barcoding primers</td>
-<td>IDT or similar</td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 4 – DNA Sequencing</td>
-<td>Reagent</td>
-<td>Q5 Hot Start High-Fidelity 2X Master Mix</td>
-<td>High-fidelity PCR master mix</td>
-<td>New England BioLabs</td>
-<td>M0494S</td>
-</tr>
-<tr class="odd">
-<td>Module 4 – DNA Sequencing</td>
-<td>Reagent</td>
-<td>PCR water</td>
-<td>Nuclease-free PCR water</td>
-<td>New England BioLabs</td>
-<td>B1500S</td>
-</tr>
-<tr class="even">
-<td>Module 4 – DNA Sequencing</td>
-<td>Reagent</td>
-<td>Exo-CIP Rapid PCR Cleanup Kit</td>
-<td>PCR cleanup before sequencing</td>
-<td>New England BioLabs</td>
-<td>E1050S</td>
-</tr>
-<tr class="odd">
-<td>Module 4 – DNA Sequencing</td>
-<td>Equipment</td>
-<td>E-Gel system (1.2% agarose)</td>
-<td>Pre-cast gel electrophoresis system</td>
-<td>ThermoFisher</td>
-<td>G4010010</td>
-</tr>
-<tr class="even">
-<td>Module 4 – DNA Sequencing</td>
-<td>Reagent</td>
-<td>E-Gel Sizing DNA Ladder</td>
-<td>DNA size standard</td>
-<td>ThermoFisher</td>
-<td>10488100</td>
-</tr>
-<tr class="odd">
-<td>Module 4 – DNA Sequencing</td>
-<td>Equipment</td>
-<td>Qubit + dsDNA HS assay</td>
-<td>Fluorometric DNA quantification</td>
-<td>ThermoFisher</td>
-<td>Q32851</td>
-</tr>
-<tr class="even">
-<td>Module 5 – Tissue Preparation</td>
-<td>Supply</td>
-<td>Cellophane discs</td>
-<td>Individually rinsed and autoclaved before use</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Module 5 – Tissue Preparation</td>
-<td>Supply</td>
-<td>60x15 mm Petri dishes</td>
-<td>Culture dishes for tissue preparation</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 5 – Tissue Preparation</td>
-<td>Reagent</td>
-<td>Potato Dextrose Agar (PDA)</td>
-<td>Fungal culture medium</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Module 5 – Tissue Preparation</td>
-<td>Supply</td>
-<td>Silica beads</td>
-<td>Sample desiccation/homogenization</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 5 – Tissue Preparation</td>
-<td>Equipment</td>
-<td>Incubator</td>
-<td>Controlled temperature growth environment</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Module 5 – Tissue Preparation</td>
-<td>Equipment</td>
-<td>Balance</td>
-<td>Biomass weighing</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 6 – Sample Submission</td>
-<td>Supply</td>
-<td>Shipment supplies</td>
-<td>For shipping samples to AGI</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Module 6 – Sample Submission</td>
-<td>Supply</td>
-<td>MycoEd metadata printout</td>
-<td>Completed metadata form included with shipment</td>
-<td></td>
-<td></td>
-</tr>
-<tr class="even">
-<td>Module 7 – Genomic Analyses</td>
-<td>Platform</td>
-<td>MycoCosm (JGI portal)</td>
-<td>Web-based genomic analysis portal</td>
-<td>DOE Joint Genome Institute</td>
-<td></td>
-</tr>
-<tr class="odd">
-<td>Module 7 – Genomic Analyses</td>
-<td>Equipment</td>
-<td>Computer with internet access</td>
-<td>Required for web-based genomic analyses</td>
-<td></td>
-<td></td>
-</tr>
-</tbody>
-</table>
-<p>For the full source list and raw fields, see <code>_materials.csv</code>.</p>
-</section>
-<section id="module-0.2-create-inaturalist-traditional-project-instructions" class="slide level2 scrollable">
-<h2>Module 0.2 – Create iNaturalist Traditional Project Instructions</h2>
-<h3 id="inaturalist-introduction">iNaturalist Introduction</h3>
-<p><a href="https://www.inaturalist.org/">iNaturalist</a> is a tool that we can use to document the fungal isolates in Myco-Ed courses. This tool allows instructors and students to record the <strong>metadata</strong> associated with the fungal isolates. Metadata will include plant species, geographic location, elevation, fungal DNA sequences, growth assays, and any other data relevant for this project. iNaturalist will also enable us to track growth of the MycoEd project. The goal of this long-term research project is to develop annotated fungal genomes to better understand fungal biology.</p>
-<p>To begin, make sure that you have an iNaturalist account.</p>
-<h3 id="project-overview">Project Overview</h3>
-<p>There are three kinds of projects: 1. Umbrella Projects 2. Collection Projects 3. Traditional Projects</p>
-<p>The umbrella project for MycoEd is the MycoEd Fungal Genomics Education Project. Each course will establish a Traditional Project in iNaturalist. A traditional project allows us to control whose <strong>observations</strong> are included in the project, which enables better downstream data management. We ask that your class use the Traditional Project for MycoEd for only your MycoEd fungi. If your course includes a fungal collection using iNaturalist, please have a separate iNaturalist project for these fungal observations.</p>
-<h3 id="make-a-mycoed-traditional-project-instructor-instructions">Make a MycoEd Traditional Project [Instructor Instructions]</h3>
+<section id="overview" class="slide level2">
+<h2>Overview</h2>
+<p>Module 0 prepares instructors and student scholars for the <strong>Myco-Ed</strong> fungal genomics workflow <span class="citation" data-cites="branco2025 mycoed2025">(<a href="#/references" role="doc-biblioref" onclick="">Branco et al. 2025</a>; <a href="#/references" role="doc-biblioref" onclick="">Honan et al. 2025</a>)</span>:</p>
 <ol type="1">
-<li>Log into <a href="https://www.inaturalist.org/">iNaturalist</a>.</li>
-<li>Go to Projects.</li>
-<li>This will take you to Your Projects.</li>
-<li>On the bottom right of the page, select Start a Project.</li>
-<li>Start a Traditional Project. Scroll to the bottom of the page to find the Traditional Project link for this option.</li>
+<li><strong>Module 0.1</strong> — Course-wide lab materials and equipment overview</li>
+<li><strong>Module 0.2</strong> — Setting up a course iNaturalist Traditional Project</li>
+<li><strong>Module 0.3</strong> — Instructor and student iNaturalist checklists</li>
 </ol>
 <div class="callout callout-note callout-titled callout-style-default">
 <div class="callout-body">
@@ -621,89 +182,220 @@ Carlos C. Goller
 <p><strong>Note</strong></p>
 </div>
 <div class="callout-content">
-<p>If you do not have this option, please contact <strong>Amy Honan</strong> (amy.honan@oregonstate.edu) or <strong>Andrew Wilson</strong> (andrew.wilson@BotanicGardens.org) for assistance.</p>
+<p>Download the complete materials spreadsheet (<code>_materials.csv</code>) directly from the Module 0 workbook page.</p>
 </div>
 </div>
 </div>
-<ol start="6" type="1">
-<li>Complete the following criteria indicated in the lettered parts of the figure below:
-<ol type="a">
-<li>Add Title. Include Institution, term or semester, and year.</li>
-<li>Make this Invite Only. You will add your students to this project.</li>
-<li>Add images or logos as you see fit. This step is useful if you manage multiple projects.</li>
-</ol></li>
-<li>Other fields to consider:
-<ol type="a">
-<li>Location: You may choose to limit the locations of your observations. If your project is set to invite only, this is likely unnecessary.</li>
-<li>Observation Fields: Here you can link the fungal endophytes back to the host plants. In the future, we may have further instructions for data to add here.</li>
-</ol></li>
-<li>Complete the project by selecting the Create button.</li>
-<li>You may add your MycoEd concierges to your project if you wish (Andrew_wilson, ahonan).</li>
-<li>Email Andrew Wilson (andrew.wilson@BotanicGardens.org) to be added to the MycoEd Fungal Genomics Education Project.</li>
-<li>Add your project name to the text highlighted in yellow in copies of the following documents:
-<ol type="a">
-<li>Module 1 – Using iNaturalist</li>
-<li>Module 1 – Sampling Fungal Endophytes and Culturing Student Instructions</li>
-</ol></li>
-</ol>
-<p>Adding your name to the copies of these documents will enable you to use them directly in your courses.</p>
-<h3 id="add-participants-students-to-the-project">Add Participants (=Students) To The Project</h3>
-<p>Because we’ve made the Project “Invite Only” you will need to manually invite each of the students to join the course. They are instructed to join the course in Module 1.2.</p>
-<ol type="1">
-<li>Open your Myco-Ed project.</li>
-<li>Select the “Members” section on the lower right. In this section you can manage membership and participation for the project.</li>
-<li>Click on “invite new members here” in the yellow box on the right.</li>
-<li>Once you’ve received the iNaturalist User IDs, start adding your students to the blank space under “Invite people…”. Their names/user ID should appear in the drop down menu.</li>
-</ol>
-<p>If their names do not show up, it is because they have not completed their iNaturalist registration, or the User ID is different from what they’ve supplied.</p>
-<ol start="5" type="1">
-<li>Instruct the students to look for their invitation and join the project. They must now add their course’s iNaturalist observations to the project for them to show up in the project.</li>
-</ol>
-<p>Use this last step as a requirement for course credit to ensure the process is completed by students.</p>
 </section>
-<section id="module-0.3-inaturalist-checklist" class="slide level2">
-<h2>Module 0.3 – iNaturalist Checklist</h2>
-<h3 id="inaturalist-checklist">iNaturalist Checklist</h3>
-<p>This checklist will help you track your progress in managing Myco-Ed project data using iNaturalist.</p>
-<h4 id="for-instructors">For Instructors</h4>
-<ul class="task-list">
-<li><label><input type="checkbox">Create an iNaturalist Account. (Module 0.2)</label></li>
-<li><label><input type="checkbox">Create an iNaturalist Traditional Project for your course. (Module 0.2) You may need to request the assistance of the Myco-Ed team to create this if you do not have the pre-requisite number of observations.</label></li>
-<li><label><input type="checkbox">Tell students the name of the iNaturalist Project, and request their iNaturalist user IDs.</label></li>
-<li><label><input type="checkbox">Add the students to the course project once they’ve completed Module 1.2. (Module 0.2)</label></li>
-<li><label><input type="checkbox">Instruct students on iNaturalist data management obligations for course credit (at the instructor’s discretion).</label></li>
+<section>
+<section id="module-0.1" class="title-slide slide level1 center" data-background-color="#4156A1">
+<h1>Module 0.1</h1>
+<p><span class="divider-subtitle">Lab Materials &amp; Equipment Overview</span></p>
+</section>
+<section id="course-workflow-across-eight-modules" class="slide level2">
+<h2>Course Workflow Across Eight Modules</h2>
+<table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Modules</th>
+<th>Focus</th>
+<th>Core Outputs</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>0–1</strong></td>
+<td>Setup, metadata &amp; leaf sampling</td>
+<td>iNaturalist project, water agar plates</td>
+</tr>
+<tr class="even">
+<td><strong>2–3</strong></td>
+<td>Isolation &amp; phenotypic assays</td>
+<td>Pure PDA cultures, Zn/temp curves, microscopy</td>
+</tr>
+<tr class="odd">
+<td><strong>4</strong></td>
+<td>DNA sequencing &amp; barcoding</td>
+<td>ITS Sanger reads, Nanopore gDNA, BLAST IDs</td>
+</tr>
+<tr class="even">
+<td><strong>5–6</strong></td>
+<td>Tissue prep &amp; sample submission</td>
+<td>Dried cellophane biomass, Myco-Ed metadata</td>
+</tr>
+<tr class="odd">
+<td><strong>7</strong></td>
+<td>Comparative genomics</td>
+<td><em>mat</em> idiomorphs &amp; BGC curation in MycoCosm</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="key-supplies-sampling-to-assays-modules-13" class="slide level2">
+<h2>Key Supplies: Sampling to Assays (Modules 1–3)</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><strong>Media &amp; Dishes</strong></p>
+<ul>
+<li>100×15 mm and 60×15 mm Petri dishes</li>
+<li>Bacteriological agar &amp; Potato Dextrose Agar (PDA)</li>
+<li>Cellophane discs (rinsed &amp; autoclaved)</li>
+<li>Streptomycin (50 mg/mL, optional)</li>
+<li>Zinc sulfate (0, 1, and 10 mM treatments)</li>
 </ul>
-<h4 id="for-studentsparticipants">For Students/Participants</h4>
-<p><strong>Homework Assignment 1 (Module 1.2)</strong></p>
-<ul class="task-list">
-<li><label><input type="checkbox">Create an iNaturalist Account.</label></li>
-<li><label><input type="checkbox">Get the iNaturalist App for your phone</label></li>
-<li><label><input type="checkbox">Give your instructor your iNaturalist User Name.</label></li>
-<li><label><input type="checkbox">Update your real name under your account settings.</label></li>
-<li><label><input type="checkbox">Watch some videos and tutorials.</label></li>
-<li><label><input type="checkbox">Join the course project once you receive an invitation from the instructor/TA.</label></li>
+</div><div class="column" style="width:50%;">
+<p><strong>Sterility &amp; Analysis</strong></p>
+<ul>
+<li>Autoclave &amp; laminar flow hood (if available)</li>
+<li>10% bleach, 70% ethanol, Parafilm</li>
+<li>Forceps, scalpels / hole punch, rulers</li>
+<li>Incubators (4 °C, ~20 °C, 28 °C)</li>
+<li>Compound microscope &amp; BlueMount™ stain (<code>Z137</code>)</li>
 </ul>
-<p><strong>Make an Observation (Module 1.2)</strong></p>
-<ul class="task-list">
-<li><label><input type="checkbox">Take multiple images of the plant host (or habitat photos of the environment) and include at least one image with a unique field number. (e.g., MycoEd_004)</label></li>
-<li><label><input type="checkbox">Add the observation to your course project.</label></li>
-<li><label><input type="checkbox">Save and upload the observation to the cloud once you’re connected to wifi.</label></li>
-<li><label><input type="checkbox">Add Observation Field for MycoEd ID.</label></li>
-<li><label><input type="checkbox">Add Observation Field for DNA Barcode ITS once you have DNA sequence data.</label></li>
-<li><label><input type="checkbox">Update the name of fungal isolates using DNA sequence BLAST results.</label></li>
-<li><label><input type="checkbox">Add Observation Field for Host Observation for fungal isolates linking to the original host on iNaturalist.</label></li>
+</div></div>
+</section>
+<section id="key-supplies-sequencing-to-genomics-modules-47" class="slide level2">
+<h2>Key Supplies: Sequencing to Genomics (Modules 4–7)</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><strong>DNA &amp; Sequencing (Module 4)</strong></p>
+<ul>
+<li>Thermal cycler, vortex, centrifuge, Qubit HS</li>
+<li>Monarch® Spin gDNA Kit (<code>T3010S</code>) &amp; MetaPolyzyme</li>
+<li>Q5® Hot Start 2X Master Mix (<code>M0494S</code>)</li>
+<li>ITS primers (<code>ITS1f</code>, <code>ITS4</code>, <code>5.8SR</code>, <code>fITS7</code>)</li>
+<li>Exo-CIP™ cleanup (<code>E1050S</code>), E-Gel system, MinION</li>
 </ul>
+</div><div class="column" style="width:50%;">
+<p><strong>Tissue, Shipping &amp; Genomics (5–7)</strong></p>
+<ul>
+<li>Cellophane discs &amp; silica desiccant beads</li>
+<li>Analytical balance &amp; Eppendorf tubes</li>
+<li>Myco-Ed Metadata Form printout (for AGI/JGI)</li>
+<li>Computer with internet access</li>
+<li><a href="https://mycocosm.jgi.doe.gov">MycoCosm</a> portal account <span class="citation" data-cites="grigoriev2014">(<a href="#/references" role="doc-biblioref" onclick="">Grigoriev et al. 2014</a>)</span></li>
+</ul>
+</div></div>
+</section></section>
+<section>
+<section id="module-0.2" class="title-slide slide level1 center" data-background-color="#4156A1">
+<h1>Module 0.2</h1>
+<p><span class="divider-subtitle">Creating an iNaturalist Traditional Project</span></p>
+</section>
+<section id="why-inaturalist-for-myco-ed" class="slide level2">
+<h2>Why iNaturalist for Myco-Ed?</h2>
+<ul>
+<li>Links every <strong>fungal isolate</strong> back to its <strong>host plant</strong>, location, and elevation <span class="citation" data-cites="branco2025">(<a href="#/references" role="doc-biblioref" onclick="">Branco et al. 2025</a>)</span></li>
+<li>Tracks <strong>ITS barcode sequences</strong>, growth assay notes, and BLAST identifications</li>
+<li>Feeds into the broader <strong>MycoEd Fungal Genomics Education Project</strong> umbrella</li>
+</ul>
+<div class="callout callout-tip callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Tip</strong></p>
+</div>
+<div class="callout-content">
+<p>Each course creates a <strong>Traditional Project</strong> (not Collection or Umbrella) set to <strong>Invite Only</strong> for clean downstream data management.</p>
+</div>
+</div>
+</div>
+</section>
+<section id="instructor-setup-steps" class="slide level2">
+<h2>Instructor Setup Steps</h2>
+<ol type="1">
+<li>Log into <a href="https://www.inaturalist.org/">iNaturalist</a> → <strong>Projects</strong> → <strong>Start a Project</strong></li>
+<li>Scroll to the bottom and choose <strong>Traditional Project</strong></li>
+<li>Name the project with <strong>Institution, term/semester, and year</strong></li>
+<li>Set membership to <strong>Invite Only</strong> and optionally add logos &amp; observation fields</li>
+<li>Click <strong>Create</strong> and add Myco-Ed concierges (<code>Andrew_wilson</code>, <code>ahonan</code>)</li>
+<li>Email Andrew Wilson (<code>andrew.wilson@BotanicGardens.org</code>) to join the umbrella project</li>
+</ol>
+<div class="callout callout-note callout-titled callout-style-default">
+<div class="callout-body">
+<div class="callout-title">
+<div class="callout-icon-container">
+<i class="callout-icon"></i>
+</div>
+<p><strong>Note</strong></p>
+</div>
+<div class="callout-content">
+<p>Need help unlocking Traditional Projects? Contact <strong>Amy Honan</strong> (<code>amy.honan@oregonstate.edu</code>) or <strong>Andrew Wilson</strong> (<code>andrew.wilson@BotanicGardens.org</code>).</p>
+</div>
+</div>
+</div>
+</section>
+<section id="inviting-student-scholars" class="slide level2">
+<h2>Inviting Student Scholars</h2>
+<ol type="1">
+<li>Open your course Myco-Ed project on iNaturalist</li>
+<li>Select <strong>Members</strong> (lower right) → <strong>invite new members here</strong></li>
+<li>Enter each student’s exact <strong>iNaturalist User ID</strong> under <em>Invite people…</em></li>
+<li>Ask students to accept the invitation <strong>and manually add observations</strong> to the project</li>
+</ol>
+<blockquote>
+<p>If a student’s name does not appear, verify registration is complete and confirm their exact User ID.</p>
+</blockquote>
+</section></section>
+<section>
+<section id="module-0.3" class="title-slide slide level1 center" data-background-color="#4156A1">
+<h1>Module 0.3</h1>
+<p><span class="divider-subtitle">iNaturalist Checklists</span></p>
+</section>
+<section id="instructor-student-checklists" class="slide level2">
+<h2>Instructor &amp; Student Checklists</h2>
+<div class="columns">
+<div class="column" style="width:50%;">
+<p><strong>Instructors</strong></p>
+<ul>
+<li>Create iNaturalist account &amp; Traditional Project</li>
+<li>Share project name and collect student IDs</li>
+<li>Invite students after Module 1.2 setup</li>
+<li>Assign observation fields for course credit</li>
+</ul>
+</div><div class="column" style="width:50%;">
+<p><strong>Student Scholars</strong></p>
+<ul>
+<li>Create account, install mobile app, set Display Name</li>
+<li>Watch introductory tutorials &amp; join project</li>
+<li>Photograph host plant with unique field number</li>
+<li>Add <strong>MycoEd ID</strong>, <strong>Host Observation</strong>, &amp; <strong>ITS</strong> fields</li>
+<li>Update isolate name once BLAST results return</li>
+</ul>
+</div></div>
+</section>
+<section id="references" class="slide level2 smaller scrollable">
+<h2>References</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-branco2025" class="csl-entry" role="listitem">
+Branco, S., P. G. Avis, K. Barry, et al. 2025. <span>“<span>Myco-Ed</span>: Mycological Curriculum for Education and Discovery.”</span> <em>PLOS Pathogens</em> 21 (7): e1013303. <a href="https://doi.org/10.1371/journal.ppat.1013303">https://doi.org/10.1371/journal.ppat.1013303</a>.
+</div>
+<div id="ref-grigoriev2014" class="csl-entry" role="listitem">
+Grigoriev, I. V., R. Nikitin, S. Haridas, et al. 2014. <span>“<span>MycoCosm</span> Portal: Gearing up for 1000 Fungal Genomes.”</span> <em>Nucleic Acids Research</em> 42 (D1): D699–704. <a href="https://doi.org/10.1093/nar/gkt1183">https://doi.org/10.1093/nar/gkt1183</a>.
+</div>
+<div id="ref-mycoed2025" class="csl-entry" role="listitem">
+Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Booklet</em>. Protocols.io. <a href="https://doi.org/10.17504/protocols.io.rm7vzqd5xvx1/v1">https://doi.org/10.17504/protocols.io.rm7vzqd5xvx1/v1</a>.
+</div>
+</div>
 </section>
 <section id="continue-in-workbook" class="slide level2 center">
 <h2>Continue in Workbook</h2>
-<p><a href="module0.html" class="back-to-module">Back to Module 0 Workbook</a></p>
+<p>Explore the full materials table, CSV download, and checklists in the workbook.</p>
+<p><a href="module0.html" class="back-to-module">Back to Module 0 Workbook</a> <a href="pdf/module0-slides.pdf" class="back-to-module pdf-btn">Download Slides PDF</a></p>
 
 </section></section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <p><img src="BSC495logo-transparent.png" class="slide-logo"></p>
 <div class="footer footer-default">
-<p>BSC 495 | Module 0: Getting Started and Data Management | CC BY Carlos C. Goller</p>
+<p>BSC 495 | Module 0: Getting Started &amp; Data Management | CC BY Carlos C. Goller</p>
 </div>
 </div></div>
 
@@ -881,9 +573,9 @@ Carlos C. Goller
         // The "normal" size of the presentation, aspect ratio will be preserved
         // when the presentation is scaled to fit different resolutions. Can be
         // specified using percentage units.
-        width: 1050,
+        width: 1280,
 
-        height: 700,
+        height: 720,
 
         // Factor of the display size that should remain empty around the content
         margin: 0.1,
@@ -914,6 +606,124 @@ Carlos C. Goller
           RevealZoom
         ]
       });
+    </script>
+    <script>
+      (function () {
+        function cloneLogosIntoPdfPages() {
+          if (!window.location.search.includes('print-pdf')) return;
+          var origLogo = document.querySelector('img.slide-logo');
+          if (!origLogo) return;
+          var src = origLogo.getAttribute('src');
+          document.querySelectorAll('.reveal .pdf-page').forEach(function (pdfPage) {
+            if (pdfPage.querySelector('img.slide-logo')) return;
+            var clone = document.createElement('img');
+            clone.src = src;
+            clone.className = 'slide-logo pdf-page-logo';
+            clone.setAttribute('alt', "BSC 495: The Hidden World's Code logo");
+            pdfPage.appendChild(clone);
+          });
+        }
+
+        function enhanceSlidesAccessibility() {
+          // Ensure brand logo has meaningful alternative text
+          document.querySelectorAll('img.slide-logo').forEach(function (img) {
+            img.setAttribute('alt', "BSC 495: The Hidden World's Code logo");
+          });
+
+          // Fix RevealJS slide menu plugin accessible name and focusable scrollable panel
+          document.querySelectorAll('.slide-menu-button a').forEach(function (a) {
+            a.setAttribute('role', 'button');
+            if (!a.getAttribute('aria-label')) {
+              a.setAttribute('aria-label', 'Open slide menu');
+            }
+          });
+
+          document.querySelectorAll('.slide-menu-panel').forEach(function (panel) {
+            if (!panel.hasAttribute('tabindex')) {
+              panel.setAttribute('tabindex', '0');
+            }
+            if (!panel.getAttribute('aria-label')) {
+              panel.setAttribute('aria-label', 'Slide navigation menu');
+            }
+          });
+
+          // Ensure table headers declare column scope
+          document.querySelectorAll('.reveal table thead th').forEach(function (th) {
+            if (!th.hasAttribute('scope')) {
+              th.setAttribute('scope', 'col');
+            }
+          });
+
+          // Ensure external links open safely and announce new tab behavior
+          document.querySelectorAll('.reveal a[href^="http"]').forEach(function (link) {
+            try {
+              var url = new URL(link.href, window.location.href);
+              if (url.origin !== window.location.origin) {
+                link.setAttribute('target', '_blank');
+                link.setAttribute('rel', 'noopener noreferrer');
+                if (!link.querySelector('.sr-new-tab-note')) {
+                  var note = document.createElement('span');
+                  note.className = 'visually-hidden sr-new-tab-note';
+                  note.textContent = ' (opens in new tab)';
+                  link.appendChild(note);
+                }
+              }
+            } catch (_err) {
+              // Ignore malformed URLs
+            }
+          });
+
+          // Label RevealJS navigation controls and slide container if present
+          var revealEl = document.querySelector('.reveal');
+          if (revealEl && !revealEl.hasAttribute('aria-label')) {
+            revealEl.setAttribute('aria-label', document.title || 'Module presentation slides');
+          }
+
+          document.querySelectorAll('.reveal .slide-number a').forEach(function (a) {
+            if (!a.hasAttribute('aria-label')) {
+              a.setAttribute('aria-label', 'Slide number');
+            }
+          });
+
+          // Ensure print-pdf mode disables animations and clones logo onto each page
+          if (window.location.search.includes('print-pdf') && revealEl) {
+            revealEl.classList.add('pdf-export');
+            cloneLogosIntoPdfPages();
+          }
+
+          // Label each slide section clearly for assistive technologies
+          document.querySelectorAll('.reveal .slides section').forEach(function (sec, idx) {
+            if (!sec.hasAttribute('aria-label')) {
+              var heading = sec.querySelector('h1, h2, h3, h4');
+              var label = heading
+                ? heading.textContent.replace(/\s+/g, ' ').trim()
+                : 'Slide ' + (idx + 1);
+              if (label) {
+                sec.setAttribute('aria-label', label);
+              }
+            }
+          });
+        }
+
+        if (document.readyState === 'loading') {
+          document.addEventListener('DOMContentLoaded', enhanceSlidesAccessibility);
+        } else {
+          enhanceSlidesAccessibility();
+        }
+
+        window.addEventListener('load', function () {
+          enhanceSlidesAccessibility();
+          if (window.Reveal && typeof window.Reveal.on === 'function') {
+            window.Reveal.on('ready', function () {
+              enhanceSlidesAccessibility();
+              setTimeout(cloneLogosIntoPdfPages, 150);
+            });
+            window.Reveal.on('pdf-ready', cloneLogosIntoPdfPages);
+            window.Reveal.on('slidechanged', enhanceSlidesAccessibility);
+          }
+          setTimeout(cloneLogosIntoPdfPages, 500);
+        });
+      })();
     </script>
     <script id="quarto-html-after-body" type="application/javascript">
       window.document.addEventListener("DOMContentLoaded", function (event) {
