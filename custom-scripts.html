@@ -63,23 +63,25 @@
       toggler.removeAttribute('role');
     }
 
-    // Ensure color scheme toggle has accessible name, valid switch role (supports aria-checked), and Space key support
+    // Ensure color scheme toggle has accessible name, valid switch role (supports aria-checked), and Space key support for non-button elements
     document.querySelectorAll('.quarto-color-scheme-toggle').forEach(function (el) {
       el.setAttribute('role', 'switch');
       if (!el.getAttribute('aria-label')) {
         el.setAttribute('aria-label', 'Toggle dark mode');
       }
-      el.addEventListener('keyup', function (e) {
-        if (e.key === ' ') {
-          e.preventDefault();
-          el.click();
-        }
-      });
-      el.addEventListener('keydown', function (e) {
-        if (e.key === ' ') {
-          e.preventDefault();
-        }
-      });
+      if (el.tagName !== 'BUTTON') {
+        el.addEventListener('keyup', function (e) {
+          if (e.key === ' ') {
+            e.preventDefault();
+            el.click();
+          }
+        });
+        el.addEventListener('keydown', function (e) {
+          if (e.key === ' ') {
+            e.preventDefault();
+          }
+        });
+      }
     });
 
     // Ensure download/share navbar dropdown triggers have button semantics & accessible names
@@ -244,7 +246,7 @@
     btn.setAttribute('aria-pressed', 'false');
     btn.setAttribute('aria-label', 'Toggle Deep Reader Mode');
     btn.title = 'Toggle Deep Reader Mode';
-    btn.innerHTML = '<i class="bi bi-layout-text-sidebar-reverse" aria-hidden="true"></i>';
+    btn.innerHTML = '<i class="bi bi-arrows-fullscreen" aria-hidden="true"></i>';
 
     var navItem = document.createElement('li');
     navItem.className = 'nav-item compact';
@@ -252,7 +254,8 @@
 
     function getNavbarList() {
       return document.querySelector('.navbar-nav.ms-auto') ||
-             document.querySelector('ul.navbar-nav');
+             document.querySelector('ul.navbar-nav') ||
+             document.querySelector('.quarto-navbar-tools');
     }
 
     function placeDeepBtn(isOn) {
@@ -260,11 +263,15 @@
         btn.innerHTML = '<i class="bi bi-x-lg" aria-hidden="true"></i><span>Exit Reader</span>';
         getFloatingContainer().appendChild(btn);
       } else {
-        btn.innerHTML = '<i class="bi bi-layout-text-sidebar-reverse" aria-hidden="true"></i>';
+        btn.innerHTML = '<i class="bi bi-arrows-fullscreen" aria-hidden="true"></i>';
         var navList = getNavbarList();
         if (navList) {
-          navItem.appendChild(btn);
-          navList.appendChild(navItem);
+          if (navList.tagName === 'UL') {
+            navItem.appendChild(btn);
+            navList.appendChild(navItem);
+          } else {
+            navList.appendChild(btn);
+          }
         }
       }
     }

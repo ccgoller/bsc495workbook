@@ -89,7 +89,23 @@ code, pre, kbd, samp {
   border-radius: 3px;
 }
 
-// Navbar brand / title
+// Navbar brand / title & responsive layout
+.navbar .navbar-container {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.navbar .navbar-brand-container {
+  max-width: 100% !important;
+  min-width: 0;
+  margin-left: 0 !important;
+  margin-right: auto !important;
+  flex: 1 1 auto;
+  order: 1 !important;
+}
+
 .navbar-brand, .navbar-title {
   color: #f0f3fc !important;
   font-weight: 700;
@@ -99,7 +115,36 @@ code, pre, kbd, samp {
   display: inline-flex;
   align-items: center;
   min-height: 32px;
+  max-width: 100%;
+  overflow: visible;
+  text-overflow: clip;
+  white-space: normal;
+  line-height: 1.2;
   padding-block: 0.25rem;
+}
+
+.navbar-title {
+  font-size: clamp(0.95rem, 3.6vw, 1.2rem);
+  white-space: normal;
+  overflow: visible;
+}
+
+.navbar .navbar-collapse,
+.navbar .navbar-nav {
+  flex: 0 0 auto;
+  flex-direction: row;
+  align-items: center;
+  flex-wrap: nowrap;
+  margin-left: 0;
+  order: 2;
+}
+
+.navbar .quarto-navbar-tools,
+.navbar #quarto-search {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  order: 3;
 }
 
 .navbar .nav-link,
@@ -141,6 +186,52 @@ code, pre, kbd, samp {
   justify-content: center;
   min-width: 32px;
   min-height: 32px;
+}
+
+.quarto-secondary-nav {
+  background-color: #161a32 !important;
+  border-bottom: 1px solid #2e3760 !important;
+}
+
+.quarto-secondary-nav .breadcrumb,
+.quarto-secondary-nav .breadcrumb-item,
+.quarto-secondary-nav .breadcrumb-item a {
+  background: transparent !important;
+  color: #e6eaf8 !important;
+}
+
+@media (max-width: 991.98px) {
+  #deep-reader-mode-toggle {
+    display: none !important;
+  }
+
+  .navbar .navbar-collapse {
+    display: flex !important;
+    flex-basis: auto !important;
+    flex-grow: 0 !important;
+  }
+
+  .navbar .navbar-nav {
+    flex-direction: row !important;
+    gap: 0.25rem;
+  }
+}
+
+@media (max-width: 575.98px) {
+  .navbar .navbar-container {
+    flex-wrap: wrap;
+    row-gap: 0.25rem;
+    padding-block: 0.35rem;
+  }
+
+  .navbar .navbar-brand-container {
+    flex: 1 0 100%;
+    width: 100%;
+  }
+
+  .navbar .navbar-collapse {
+    margin-left: auto;
+  }
 }
 
 // Sidebar parts & links

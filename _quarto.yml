@@ -47,32 +47,7 @@ book:
     type: overlay
 
   navbar:
-    left:
-      - icon: book
-        href: index.qmd
-        text: "Home"
-      - text: "Modules"
-        menu:
-          - text: "Module 0: Getting Started"
-            href: module0.qmd
-          - text: "Module 1: Fungal Sampling"
-            href: module1.qmd
-          - text: "Module 2: Fungal Isolation"
-            href: module2.qmd
-          - text: "Module 3: Phenotypic Assays"
-            href: module3.qmd
-          - text: "Module 4: DNA Sequencing"
-            href: module4.qmd
-          - text: "Module 5: Tissue Preparation"
-            href: module5.qmd
-          - text: "Module 6: Sample Submission"
-            href: module6.qmd
-          - text: "Module 7: Genomic Analyses"
-            href: module7.qmd
-      - text: "Glossary"
-        href: glossary.qmd
-      - text: "References"
-        href: references.qmd
+    collapse: false
     right:
       - icon: github
         href: https://github.com/BSC495-HWC
@@ -90,6 +65,7 @@ lang: en
 
 format:
   html:
+    number-sections: false
     theme:
       light: [cosmo, ncstate-light.scss]
       dark: [darkly, ncstate-dark.scss]
