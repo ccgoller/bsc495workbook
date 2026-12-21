@@ -71,9 +71,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-a458ab7ecb5fe874abb54ddc106601a9.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d8116e00d6a1d50f70e16f7192c731d9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-f60d1d792196c9a88b729d17599d5889.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-d8116e00d6a1d50f70e16f7192c731d9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-c38540b795ac8c9b0f5796a22baf7fef.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7a549367fb61fa3e82d46da348d70cfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-c38540b795ac8c9b0f5796a22baf7fef.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -930,6 +930,18 @@ Strieker, M., A. Tanović, and M. A. Marahiel. 2010. <span>“Nonribosomal Pepti
     document.querySelectorAll('.navbar i.bi[role="img"]:not([aria-label])').forEach(function (icon) {
       icon.removeAttribute('role');
       icon.setAttribute('aria-hidden', 'true');
+    });
+
+    // Separate checkbox inputs from labels containing links so <a> is not nested inside <label>
+    var taskIdx = 0;
+    document.querySelectorAll('#quarto-document-content ul.task-list > li > label').forEach(function (lbl) {
+      var cb = lbl.querySelector('input[type="checkbox"]');
+      if (!cb || !lbl.querySelector('a')) return;
+      taskIdx += 1;
+      var cbId = cb.id || ('task-cb-' + taskIdx);
+      cb.id = cbId;
+      lbl.setAttribute('for', cbId);
+      lbl.parentNode.insertBefore(cb, lbl);
     });
 
     // Ensure tables have scope="col" headers and scrollable keyboard-accessible wrappers

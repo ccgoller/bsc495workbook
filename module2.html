@@ -71,9 +71,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-a458ab7ecb5fe874abb54ddc106601a9.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d8116e00d6a1d50f70e16f7192c731d9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-f60d1d792196c9a88b729d17599d5889.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-d8116e00d6a1d50f70e16f7192c731d9.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-c38540b795ac8c9b0f5796a22baf7fef.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-7a549367fb61fa3e82d46da348d70cfe.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-c38540b795ac8c9b0f5796a22baf7fef.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -685,7 +685,7 @@ Warning
 <section id="part-i---subculturing-fungal-endophytes-into-fungal-isolates" class="level4">
 <h4 class="anchored" data-anchor-id="part-i---subculturing-fungal-endophytes-into-fungal-isolates">Part I - Subculturing Fungal Endophytes into Fungal Isolates</h4>
 <p>Fungal cultures usually emerge as white fuzz from your leaf discs, however, the <a href="./glossary.html#gloss-hyphae">hyphae</a> might be pigmented, such as a brown or greenish color. <a href="#fig-fungalhyphae" class="quarto-xref">Figure&nbsp;<span>1</span></a> depicts the fungal hyphae in brown and blue emerging from the green leaf tissue. The fungi are utilizing the nutrients available in the leaf tissue for growth as water agar does not contain nutrients. To promote the growth necessary for downstream analyses, it is essential to transfer the fungi to a growth medium that contains nutrients. For our exercise we are using Potato Dextrose Agar (PDA) as nutrient media. These are smaller Petri dishes and the media has a yellowish tint (compared to the larger Petri dishes containing the clear, or whitish, water agar from your initial isolation). This transfer step also allows for the separation of each fungal isolate to ensure <a href="./glossary.html#gloss-pureculture">pure cultures</a>.</p>
-<div id="fig-fungalhyphae" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Illustration showing pigmented brown and blue filamentous fungal hyphae growing outward from the cut edges of green leaf tissue placed on water agar." data-fig-align="center" data-lightbox="true">
+<div id="fig-fungalhyphae" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-lightbox="true" alt="Illustration showing pigmented brown and blue filamentous fungal hyphae growing outward from the cut edges of green leaf tissue placed on water agar.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-fungalhyphae-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/FungalHyphae.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-lightbox="true" alt="Illustration showing pigmented brown and blue filamentous fungal hyphae growing outward from the cut edges of green leaf tissue placed on water agar.">
@@ -717,7 +717,7 @@ Figure&nbsp;1: Fungal Hyphae Emerging from Green Leaf Tissue. Figure created wit
 <li>Design a data sheet to record growth as indicated in <a href="#fig-measuregrowth" class="quarto-xref">Figure&nbsp;<span>2</span></a>.</li>
 <li>On the bottom of the plate, trace the edge of your fungal culture using a fine-tip Sharpie or marker.</li>
 </ol>
-<div id="fig-measuregrowth" class="quarto-float quarto-figure quarto-figure-center anchored" alt="Diagram of a PDA Petri dish divided by four intersecting lines into eight equal radial segments, showing ruler measurements in millimeters from the edge of the central agar plug to the advancing fungal colony margin." data-fig-align="center" data-lightbox="true">
+<div id="fig-measuregrowth" class="quarto-float quarto-figure quarto-figure-center anchored" data-fig-align="center" data-lightbox="true" alt="Diagram of a PDA Petri dish divided by four intersecting lines into eight equal radial segments, showing ruler measurements in millimeters from the edge of the central agar plug to the advancing fungal colony margin.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-measuregrowth-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 <img src="images/MeasureGrowthPDA.png" class="img-fluid quarto-figure quarto-figure-center figure-img" data-lightbox="true" alt="Diagram of a PDA Petri dish divided by four intersecting lines into eight equal radial segments, showing ruler measurements in millimeters from the edge of the central agar plug to the advancing fungal colony margin.">
@@ -928,6 +928,18 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
     document.querySelectorAll('.navbar i.bi[role="img"]:not([aria-label])').forEach(function (icon) {
       icon.removeAttribute('role');
       icon.setAttribute('aria-hidden', 'true');
+    });
+
+    // Separate checkbox inputs from labels containing links so <a> is not nested inside <label>
+    var taskIdx = 0;
+    document.querySelectorAll('#quarto-document-content ul.task-list > li > label').forEach(function (lbl) {
+      var cb = lbl.querySelector('input[type="checkbox"]');
+      if (!cb || !lbl.querySelector('a')) return;
+      taskIdx += 1;
+      var cbId = cb.id || ('task-cb-' + taskIdx);
+      cb.id = cbId;
+      lbl.setAttribute('for', cbId);
+      lbl.parentNode.insertBefore(cb, lbl);
     });
 
     // Ensure tables have scope="col" headers and scrollable keyboard-accessible wrappers
