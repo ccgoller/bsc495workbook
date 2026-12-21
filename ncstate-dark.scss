@@ -220,9 +220,11 @@ ul.task-list > li {
 
 ul.task-list > li > label > input[type="checkbox"],
 ul.task-list input[type="checkbox"] {
-  min-width: 18px;
-  min-height: 18px;
-  margin-right: 0.45rem;
+  width: 24px;
+  height: 24px;
+  min-width: 24px;
+  min-height: 24px;
+  margin-right: 0.5rem;
   vertical-align: middle;
 }
 

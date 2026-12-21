@@ -2,6 +2,7 @@
 
 Key terms used throughout this workbook, in alphabetical order. Linked terms in the chapters point directly to their definitions here. Use the search box, category filters, or A–Z jump bar to browse terms. All peer-reviewed and protocol sources are listed on the [References](references.qmd) page.
 
+```{=html}
 <div id="glossary-return-slot"></div>
 
 <nav class="glossary-az-nav" aria-label="Glossary alphabetical index">
@@ -40,6 +41,7 @@ Key terms used throughout this workbook, in alphabetical order. Linked terms in 
   </div>
   <p id="glossary-filter-status" class="glossary-status" aria-live="polite"></p>
 </search>
+```
 
 ## A {#letter-a}
 

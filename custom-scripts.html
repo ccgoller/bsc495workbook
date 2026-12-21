@@ -125,6 +125,18 @@
       icon.setAttribute('aria-hidden', 'true');
     });
 
+    // Separate checkbox inputs from labels containing links so <a> is not nested inside <label>
+    var taskIdx = 0;
+    document.querySelectorAll('#quarto-document-content ul.task-list > li > label').forEach(function (lbl) {
+      var cb = lbl.querySelector('input[type="checkbox"]');
+      if (!cb || !lbl.querySelector('a')) return;
+      taskIdx += 1;
+      var cbId = cb.id || ('task-cb-' + taskIdx);
+      cb.id = cbId;
+      lbl.setAttribute('for', cbId);
+      lbl.parentNode.insertBefore(cb, lbl);
+    });
+
     // Ensure tables have scope="col" headers and scrollable keyboard-accessible wrappers
     var tableIdx = 0;
     document.querySelectorAll('#quarto-document-content table').forEach(function (table) {
