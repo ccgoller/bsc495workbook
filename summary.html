@@ -71,9 +71,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-a458ab7ecb5fe874abb54ddc106601a9.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-eac92b14a94e070315e4adad60232963.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-7b1c7d703b10648c2cd1f5f522c5efef.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-eac92b14a94e070315e4adad60232963.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-595b4753351581f2eea5da3e17d5893b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-b72e38288883fe9eeddd9c5dd7b89765.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-595b4753351581f2eea5da3e17d5893b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -611,6 +611,20 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
     if (toc && tocTitle && !toc.getAttribute('aria-labelledby')) {
       toc.setAttribute('aria-labelledby', 'toc-title');
     }
+
+    // Promote aria-label from icon inside icon-only navbar links onto the link itself
+    document.querySelectorAll('.navbar a.nav-link').forEach(function (link) {
+      if (link.textContent.trim()) return;
+      var icon = link.querySelector('i[aria-label]');
+      if (!icon) return;
+      var iconLabel = icon.getAttribute('aria-label');
+      if (iconLabel && !link.getAttribute('aria-label')) {
+        link.setAttribute('aria-label', iconLabel);
+      }
+      icon.removeAttribute('aria-label');
+      icon.removeAttribute('role');
+      icon.setAttribute('aria-hidden', 'true');
+    });
 
     // Remove redundant role="img" on decorative empty icons
     document.querySelectorAll('.navbar i.bi[role="img"]:not([aria-label])').forEach(function (icon) {
