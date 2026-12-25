@@ -797,18 +797,23 @@
 
   /* ─── Scroll Progress Indicator (CSS Scroll-Driven Animation + Fallback) ─── */
   function setupScrollProgress() {
-    if (document.getElementById('scroll-progress-indicator')) return;
+    if (document.getElementById('scroll-progress-track')) return;
+
+    var track = document.createElement('div');
+    track.id = 'scroll-progress-track';
+    track.className = 'scroll-progress-track';
+    track.setAttribute('aria-hidden', 'true');
 
     var indicator = document.createElement('div');
     indicator.id = 'scroll-progress-indicator';
     indicator.className = 'scroll-progress-indicator';
-    indicator.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(indicator);
+    track.appendChild(indicator);
+    document.body.appendChild(track);
 
     var supportsScrollTimeline =
       window.CSS &&
       typeof window.CSS.supports === 'function' &&
-      window.CSS.supports('animation-timeline', 'scroll()');
+      window.CSS.supports('animation-timeline', 'scroll(root block)');
 
     if (supportsScrollTimeline) return;
 

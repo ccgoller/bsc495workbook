@@ -89,6 +89,11 @@ code, pre, kbd, samp {
   border-radius: 3px;
 }
 
+// Anchor scroll offset so jumped headings clear the pinned header
+html {
+  scroll-padding-top: 5.5rem;
+}
+
 // Navbar brand / title & responsive layout
 .navbar .navbar-container {
   display: flex;
@@ -136,15 +141,33 @@ code, pre, kbd, samp {
   align-items: center;
   flex-wrap: nowrap;
   margin-left: 0;
-  order: 2;
+  padding-block: 0 !important;
+  margin-block: 0 !important;
+  gap: 0.25rem;
+  order: 2 !important;
 }
 
-.navbar .quarto-navbar-tools,
+.navbar .quarto-navbar-tools {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  order: 3 !important;
+}
+
 .navbar #quarto-search {
   flex: 0 0 auto;
   display: inline-flex;
   align-items: center;
-  order: 3;
+  order: 4 !important;
+}
+
+.navbar .navbar-nav .nav-link,
+.navbar #deep-reader-mode-toggle {
+  padding: 0.25rem 0.4rem !important;
+  min-height: 34px;
+  display: inline-flex;
+  align-items: center;
 }
 
 .navbar .nav-link,
@@ -200,7 +223,49 @@ code, pre, kbd, samp {
   color: #e6eaf8 !important;
 }
 
+nav.quarto-secondary-nav .container-fluid {
+  align-items: center;
+  gap: 0.65rem;
+  padding-block: 0.35rem;
+}
+
+nav.quarto-secondary-nav .quarto-page-breadcrumbs {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+}
+
+nav.quarto-secondary-nav .breadcrumb {
+  margin-bottom: 0 !important;
+  line-height: 1.25;
+}
+
+nav.quarto-secondary-nav button.quarto-btn-toggle {
+  flex: 0 0 auto;
+  margin: 0 !important;
+  min-width: 40px;
+  min-height: 36px;
+  border-radius: 6px;
+  border: 1px solid rgba(240, 243, 252, 0.28);
+  color: #f0f3fc;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+
+  &:hover,
+  &:focus-visible {
+    background-color: rgba(94, 226, 185, 0.14);
+    border-color: #5ee2b9;
+    color: #5ee2b9;
+  }
+}
+
 @media (max-width: 991.98px) {
+  html {
+    scroll-padding-top: 8rem;
+  }
+
   #deep-reader-mode-toggle {
     display: none !important;
   }
@@ -235,15 +300,15 @@ code, pre, kbd, samp {
 
 @media (max-width: 575.98px) {
   .navbar {
-    padding-block: 0.25rem !important;
+    padding-block: 0.15rem !important;
   }
 
   .navbar .navbar-container {
     flex-wrap: wrap;
     justify-content: flex-start;
-    row-gap: 0.15rem;
-    column-gap: 0.5rem;
-    padding-block: 0.15rem;
+    row-gap: 0.1rem;
+    column-gap: 0.4rem;
+    padding-block: 0.1rem;
   }
 
   .navbar .navbar-brand-container {
@@ -252,28 +317,32 @@ code, pre, kbd, samp {
   }
 
   .navbar .navbar-brand {
-    padding-block: 0.15rem;
-    min-height: 28px;
+    padding-block: 0.1rem;
+    min-height: 26px;
   }
 
   .navbar .navbar-collapse,
   .navbar .navbar-nav {
     margin-left: 0 !important;
-    order: 2;
+    padding-block: 0 !important;
+    margin-block: 0 !important;
+    order: 2 !important;
   }
 
-  .navbar .nav-link {
-    padding: 0.25rem 0.35rem !important;
-    min-height: 32px;
+  .navbar .nav-link,
+  .navbar .navbar-nav .nav-link,
+  .navbar #deep-reader-mode-toggle {
+    padding: 0.15rem 0.35rem !important;
+    min-height: 30px;
   }
 
   .navbar .quarto-navbar-tools {
-    order: 2;
-    gap: 0.35rem;
+    order: 3 !important;
+    gap: 0.25rem;
   }
 
   .navbar #quarto-search {
-    order: 3;
+    order: 4 !important;
     margin-left: auto;
   }
 }
@@ -1008,23 +1077,30 @@ body.deep-reader-mode {
   to   { transform: scaleX(1); }
 }
 
-#scroll-progress-indicator {
+#scroll-progress-track {
   position: fixed;
   top: 0;
   left: 0;
   width: 100%;
-  height: 4px;
-  z-index: 1045;
+  height: 5px;
+  z-index: 1055;
   pointer-events: none;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+#scroll-progress-indicator {
+  width: 100%;
+  height: 100%;
   background: #2dcfa0;
-  background-image: linear-gradient(90deg, #2dcfa0 0%, #6ef0c8 100%);
+  background-image: linear-gradient(90deg, #2dcfa0 0%, #7ff7d0 100%);
+  box-shadow: 0 0 8px rgba(127, 247, 208, 0.55);
   transform-origin: 0 50%;
   transform: scaleX(0);
   will-change: transform;
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  @supports (animation-timeline: scroll()) {
+  @supports (animation-timeline: scroll(root block)) {
     #scroll-progress-indicator {
       transform: none;
       animation: bsc495-grow-progress auto linear;
@@ -1041,7 +1117,7 @@ body.deep-reader-mode {
     scroll-behavior: auto !important;
   }
 
-  #scroll-progress-indicator {
+  #scroll-progress-track {
     display: none !important;
   }
 }
