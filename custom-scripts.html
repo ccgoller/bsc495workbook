@@ -121,6 +121,20 @@
       toc.setAttribute('aria-labelledby', 'toc-title');
     }
 
+    // Promote aria-label from icon inside icon-only navbar links onto the link itself
+    document.querySelectorAll('.navbar a.nav-link').forEach(function (link) {
+      if (link.textContent.trim()) return;
+      var icon = link.querySelector('i[aria-label]');
+      if (!icon) return;
+      var iconLabel = icon.getAttribute('aria-label');
+      if (iconLabel && !link.getAttribute('aria-label')) {
+        link.setAttribute('aria-label', iconLabel);
+      }
+      icon.removeAttribute('aria-label');
+      icon.removeAttribute('role');
+      icon.setAttribute('aria-hidden', 'true');
+    });
+
     // Remove redundant role="img" on decorative empty icons
     document.querySelectorAll('.navbar i.bi[role="img"]:not([aria-label])').forEach(function (icon) {
       icon.removeAttribute('role');
