@@ -781,6 +781,44 @@
     }, { passive: true });
   }
 
+  /* ─── Scroll Progress Indicator (CSS Scroll-Driven Animation + Fallback) ─── */
+  function setupScrollProgress() {
+    if (document.getElementById('scroll-progress-indicator')) return;
+
+    var indicator = document.createElement('div');
+    indicator.id = 'scroll-progress-indicator';
+    indicator.className = 'scroll-progress-indicator';
+    indicator.setAttribute('aria-hidden', 'true');
+    document.body.appendChild(indicator);
+
+    var supportsScrollTimeline =
+      window.CSS &&
+      typeof window.CSS.supports === 'function' &&
+      window.CSS.supports('animation-timeline', 'scroll()');
+
+    if (supportsScrollTimeline) return;
+
+    var ticking = false;
+    function updateFallbackProgress() {
+      ticking = false;
+      if (prefersReducedMotion()) return;
+      var scrollable = document.documentElement.scrollHeight - window.innerHeight;
+      var ratio = scrollable > 0 ? Math.min(1, Math.max(0, window.scrollY / scrollable)) : 0;
+      indicator.style.transform = 'scaleX(' + ratio + ')';
+    }
+
+    function requestUpdate() {
+      if (!ticking) {
+        ticking = true;
+        window.requestAnimationFrame(updateFallbackProgress);
+      }
+    }
+
+    window.addEventListener('scroll', requestUpdate, { passive: true });
+    window.addEventListener('resize', requestUpdate, { passive: true });
+    updateFallbackProgress();
+  }
+
   /* ─── Init ─────────────────────────────────────────────────────────────── */
   function init() {
     setupAccessibilityLandmarks();
@@ -792,6 +830,7 @@
     setupListenToolbar();
     setupPrintBanner();
     setupBackToTop();
+    setupScrollProgress();
   }
 
   if (document.readyState === 'loading') {

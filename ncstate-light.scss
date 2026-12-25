@@ -945,6 +945,37 @@ body.deep-reader-mode {
   }
 }
 
+// ── Scroll Progress Indicator (CSS Scroll-Driven Animation) ──────────────────
+@keyframes bsc495-grow-progress {
+  from { transform: scaleX(0); }
+  to   { transform: scaleX(1); }
+}
+
+#scroll-progress-indicator {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 4px;
+  z-index: 1045;
+  pointer-events: none;
+  background: #00A77E;
+  background-image: linear-gradient(90deg, #00A77E 0%, #3ee0b5 100%);
+  transform-origin: 0 50%;
+  transform: scaleX(0);
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: scroll()) {
+    #scroll-progress-indicator {
+      transform: none;
+      animation: bsc495-grow-progress auto linear;
+      animation-timeline: scroll(root block);
+    }
+  }
+}
+
 // ── Reduced Motion & Forced Colors ───────────────────────────────────────────
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
@@ -952,6 +983,10 @@ body.deep-reader-mode {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+
+  #scroll-progress-indicator {
+    display: none !important;
   }
 }
 
@@ -965,6 +1000,11 @@ body.deep-reader-mode {
   [data-listening-active="true"] {
     border: 2px solid CanvasText;
     outline: 1px solid Highlight;
+  }
+
+  #scroll-progress-indicator {
+    background: Highlight;
+    forced-color-adjust: none;
   }
 }
 
@@ -1005,6 +1045,7 @@ body.deep-reader-mode {
   .nav-footer,
   footer.footer,
   #back-to-top-btn,
+  #scroll-progress-indicator,
   #reader-controls-floating,
   .skip-link,
   .anchorjs-link {
