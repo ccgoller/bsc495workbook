@@ -71,9 +71,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-a458ab7ecb5fe874abb54ddc106601a9.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-595b4753351581f2eea5da3e17d5893b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-b72e38288883fe9eeddd9c5dd7b89765.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-595b4753351581f2eea5da3e17d5893b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-0a70094cacd7d3b310d0dbedc9f2e2af.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-6842dc5d917b6745060f4ca5a844a976.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-0a70094cacd7d3b310d0dbedc9f2e2af.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1383,18 +1383,23 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
 
   /* ─── Scroll Progress Indicator (CSS Scroll-Driven Animation + Fallback) ─── */
   function setupScrollProgress() {
-    if (document.getElementById('scroll-progress-indicator')) return;
+    if (document.getElementById('scroll-progress-track')) return;
+
+    var track = document.createElement('div');
+    track.id = 'scroll-progress-track';
+    track.className = 'scroll-progress-track';
+    track.setAttribute('aria-hidden', 'true');
 
     var indicator = document.createElement('div');
     indicator.id = 'scroll-progress-indicator';
     indicator.className = 'scroll-progress-indicator';
-    indicator.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(indicator);
+    track.appendChild(indicator);
+    document.body.appendChild(track);
 
     var supportsScrollTimeline =
       window.CSS &&
       typeof window.CSS.supports === 'function' &&
-      window.CSS.supports('animation-timeline', 'scroll()');
+      window.CSS.supports('animation-timeline', 'scroll(root block)');
 
     if (supportsScrollTimeline) return;
 
