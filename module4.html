@@ -71,9 +71,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-a458ab7ecb5fe874abb54ddc106601a9.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-0a70094cacd7d3b310d0dbedc9f2e2af.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-6842dc5d917b6745060f4ca5a844a976.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-0a70094cacd7d3b310d0dbedc9f2e2af.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-48e73c473a93c49c3b142931762da70d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-9b63a8ad53814d7b0d03597cd9a3efb5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-48e73c473a93c49c3b142931762da70d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1108,16 +1108,19 @@ White, T. J., T. Bruns, S. Lee, and J. W. Taylor. 1990. <span>“Amplification a
       main.setAttribute('tabindex', '-1');
     }
 
-    // Reuse Quarto's built-in skip link if present so we don't duplicate skip links
-    var existingSkipWrapper = document.getElementById('quarto-skip-link');
-    var existingSkip = existingSkipWrapper ? existingSkipWrapper.querySelector('a') : null;
-    if (existingSkipWrapper) {
-      existingSkipWrapper.setAttribute('role', 'region');
-      existingSkipWrapper.setAttribute('aria-label', 'Skip navigation');
-    }
-    if (existingSkip) {
+    // Reuse Quarto's built-in skip link if present so we don't duplicate skip links or assign invalid roles to <a>
+    var headerEl = document.getElementById('quarto-header');
+    var existingSkip = document.getElementById('quarto-skip-link');
+    if (existingSkip && existingSkip.tagName === 'A') {
+      existingSkip.classList.remove('visually-hidden-focusable');
       existingSkip.classList.add('skip-link');
+      existingSkip.removeAttribute('role');
+      existingSkip.removeAttribute('aria-label');
+      if (headerEl && !headerEl.contains(existingSkip)) {
+        headerEl.insertBefore(existingSkip, headerEl.firstChild);
+      }
       existingSkip.addEventListener('click', function (e) {
+        if (!main) return;
         e.preventDefault();
         main.focus({ preventScroll: false });
         main.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' });
@@ -1132,15 +1135,20 @@ White, T. J., T. Bruns, S. Lee, and J. W. Taylor. 1990. <span>“Amplification a
         main.focus({ preventScroll: false });
         main.scrollIntoView({ behavior: prefersReducedMotion() ? 'auto' : 'smooth', block: 'start' });
       });
-      document.body.insertBefore(skip, document.body.firstChild);
+      if (headerEl) {
+        headerEl.insertBefore(skip, headerEl.firstChild);
+      } else {
+        document.body.insertBefore(skip, document.body.firstChild);
+      }
     }
 
-    // Wrap jolla about layout elements in a landmark and avoid duplicate banner role
-    var aboutJolla = document.querySelector('.quarto-about-jolla');
-    if (aboutJolla) {
-      aboutJolla.setAttribute('role', 'region');
-      aboutJolla.setAttribute('aria-label', 'Author profile');
-      var titleHeader = aboutJolla.querySelector('#title-block-header');
+    // Wrap Quarto about layouts (trestles, jolla, etc.) author entity in a complementary landmark and suppress duplicate banner role
+    var aboutContainer = document.querySelector('.quarto-about-trestles, .quarto-about-jolla, .quarto-about-solana, .quarto-about-marquee, .quarto-about-broadside');
+    if (aboutContainer) {
+      var aboutEntity = aboutContainer.querySelector('.about-entity') || aboutContainer;
+      aboutEntity.setAttribute('role', 'complementary');
+      aboutEntity.setAttribute('aria-label', 'Author profile');
+      var titleHeader = aboutContainer.querySelector('#title-block-header');
       if (titleHeader && !titleHeader.closest('main')) {
         titleHeader.setAttribute('role', 'none');
       }
@@ -1173,7 +1181,7 @@ White, T. J., T. Bruns, S. Lee, and J. W. Taylor. 1990. <span>“Amplification a
       }
     });
 
-    // Ensure download/share navbar dropdown triggers have button semantics & accessible names
+    // Ensure download/share navbar dropdown triggers have button semantics, accessible names, and Space-key activation
     document.querySelectorAll('.quarto-navbar-tools a.dropdown-toggle').forEach(function (el) {
       if (el.getAttribute('role') === 'link') {
         el.setAttribute('role', 'button');
@@ -1181,19 +1189,68 @@ White, T. J., T. Bruns, S. Lee, and J. W. Taylor. 1990. <span>“Amplification a
       if (!el.getAttribute('aria-label') && el.getAttribute('title')) {
         el.setAttribute('aria-label', el.getAttribute('title'));
       }
+      el.addEventListener('keydown', function (e) {
+        if (e.key === ' ') {
+          e.preventDefault();
+        }
+      });
+      el.addEventListener('keyup', function (e) {
+        if (e.key === ' ') {
+          e.preventDefault();
+          el.click();
+        }
+      });
     });
 
-    // Fix secondary nav spacer anchor with invalid role="navigation"
-    document.querySelectorAll('.quarto-secondary-nav a[role="navigation"]').forEach(function (el) {
-      el.setAttribute('role', 'presentation');
-      el.setAttribute('aria-hidden', 'true');
-      el.setAttribute('tabindex', '-1');
+    // Mark current page with aria-current="page" on active sidebar link and home brand link
+    var currentFile = (window.location.pathname.split('/').pop() || 'index.html');
+    document.querySelectorAll('#quarto-sidebar a.sidebar-link.active').forEach(function (a) {
+      a.setAttribute('aria-current', 'page');
     });
+    if (currentFile === 'index.html' || currentFile === '') {
+      var brandLink = document.querySelector('.navbar a.navbar-brand');
+      if (brandLink) {
+        brandLink.setAttribute('aria-current', 'page');
+      }
+    }
+
+    // Label Quarto/Algolia detached search button explicitly once mounted
+    function patchSearchButton() {
+      var searchBtn = document.querySelector('#quarto-search button.aa-DetachedSearchButton');
+      if (!searchBtn) return false;
+      searchBtn.setAttribute('aria-label', 'Search workbook');
+      searchBtn.querySelectorAll('svg').forEach(function (svg) {
+        svg.setAttribute('aria-hidden', 'true');
+      });
+      return true;
+    }
+    var searchContainer = document.getElementById('quarto-search');
+    if (searchContainer && !patchSearchButton() && typeof MutationObserver === 'function') {
+      var searchObserver = new MutationObserver(function () {
+        if (patchSearchButton()) {
+          searchObserver.disconnect();
+        }
+      });
+      searchObserver.observe(searchContainer, { childList: true, subtree: true });
+    }
+
+    // Fix secondary nav label and hide empty spacer anchor links
+    var secNav = document.querySelector('nav.quarto-secondary-nav');
+    if (secNav) {
+      secNav.setAttribute('aria-label', 'Section navigation');
+      secNav.querySelectorAll('a.flex-grow-1, a[role="navigation"]').forEach(function (el) {
+        if (!el.textContent.trim() && !el.getAttribute('href')) {
+          el.setAttribute('role', 'presentation');
+          el.setAttribute('aria-hidden', 'true');
+          el.setAttribute('tabindex', '-1');
+        }
+      });
+    }
 
     // Give every <nav> landmark a unique accessible name
     var navLabels = [
       ['nav.navbar', 'Primary'],
-      ['nav.quarto-secondary-nav', 'Breadcrumb bar'],
+      ['nav.quarto-secondary-nav', 'Section navigation'],
       ['nav#quarto-sidebar', 'Workbook chapters'],
       ['nav.page-navigation', 'Page']
     ];
@@ -1927,12 +1984,150 @@ White, T. J., T. Bruns, S. Lee, and J. W. Taylor. 1990. <span>“Amplification a
     updateFallbackProgress();
   }
 
+  /* ─── Mobile Overflow Popover Menu ─────────────────────────────────────── */
+  function setupMobileNavMore() {
+    if (document.getElementById('mobile-nav-more-btn')) return;
+
+    var container = document.querySelector('.navbar .navbar-container');
+    if (!container) return;
+
+    var items = [];
+
+    // Collect download dropdown items (PDF, Docx, etc.)
+    container.querySelectorAll('.quarto-navbar-tools .dropdown-menu a.dropdown-item').forEach(function (src) {
+      var href = src.getAttribute('href');
+      if (!href) return;
+      var text = (src.textContent || '').replace(/\s+/g, ' ').trim();
+      var iconEl = src.querySelector('i.bi');
+      var iconClass = iconEl ? iconEl.className : 'bi bi-download';
+      items.push({
+        href: href,
+        text: text || 'Download',
+        download: src.hasAttribute('download'),
+        downloadVal: src.getAttribute('download'),
+        iconClass: iconClass,
+        external: false
+      });
+    });
+
+    // Collect navbar external/secondary links (e.g., GitHub Organization)
+    container.querySelectorAll('.navbar-nav a.nav-link').forEach(function (src) {
+      var href = src.getAttribute('href');
+      if (!href) return;
+      var rawLabel = (src.getAttribute('aria-label') || src.textContent || '').replace(/\s+/g, ' ').trim();
+      var cleanLabel = rawLabel.replace(/\s*\(opens in new tab\)\s*/i, '').trim() || href;
+      var iconEl = src.querySelector('i.bi');
+      var iconClass = iconEl ? iconEl.className : 'bi bi-box-arrow-up-right';
+      var isExternal = src.getAttribute('target') === '_blank';
+      try {
+        var u = new URL(href, window.location.href);
+        if (/^https?:$/i.test(u.protocol) && u.host !== window.location.host) {
+          isExternal = true;
+        }
+      } catch (_err) { /* ignore */ }
+      items.push({
+        href: href,
+        text: cleanLabel,
+        download: false,
+        iconClass: iconClass,
+        external: isExternal
+      });
+    });
+
+    if (items.length === 0) return;
+
+    var btn = document.createElement('button');
+    btn.type = 'button';
+    btn.id = 'mobile-nav-more-btn';
+    btn.className = 'mobile-nav-more-btn';
+    btn.setAttribute('popovertarget', 'mobile-nav-more');
+    btn.setAttribute('popovertargetaction', 'toggle');
+    btn.setAttribute('aria-controls', 'mobile-nav-more');
+    btn.setAttribute('aria-expanded', 'false');
+    btn.setAttribute('aria-label', 'More navigation options');
+    btn.innerHTML = '<i class="bi bi-three-dots-vertical" aria-hidden="true"></i>';
+
+    var popover = document.createElement('div');
+    popover.id = 'mobile-nav-more';
+    popover.className = 'mobile-nav-more-popover';
+    popover.setAttribute('popover', 'auto');
+    popover.setAttribute('role', 'region');
+    popover.setAttribute('aria-label', 'More navigation options');
+
+    var list = document.createElement('ul');
+    list.className = 'mobile-nav-more-list';
+
+    items.forEach(function (item) {
+      var li = document.createElement('li');
+      var a = document.createElement('a');
+      a.href = item.href;
+      if (item.download) {
+        a.setAttribute('download', item.downloadVal || '');
+      }
+      if (item.external) {
+        a.setAttribute('target', '_blank');
+        a.setAttribute('rel', 'noopener noreferrer');
+      }
+      var icon = document.createElement('i');
+      icon.className = item.iconClass;
+      icon.setAttribute('aria-hidden', 'true');
+      a.appendChild(icon);
+
+      var span = document.createElement('span');
+      span.textContent = item.text;
+      a.appendChild(span);
+
+      if (item.external) {
+        var sr = document.createElement('span');
+        sr.className = 'visually-hidden';
+        sr.textContent = ' (opens in new tab)';
+        a.appendChild(sr);
+      }
+
+      li.appendChild(a);
+      list.appendChild(li);
+    });
+
+    popover.appendChild(list);
+    container.appendChild(btn);
+    container.appendChild(popover);
+
+    var supportsPopover = Object.prototype.hasOwnProperty.call(HTMLElement.prototype, 'popover');
+    if (supportsPopover) {
+      popover.addEventListener('toggle', function (e) {
+        btn.setAttribute('aria-expanded', e.newState === 'open' ? 'true' : 'false');
+      });
+    } else {
+      popover.removeAttribute('popover');
+      function setFallbackOpen(open) {
+        popover.classList.toggle('is-open', open);
+        btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      }
+      btn.addEventListener('click', function (e) {
+        e.preventDefault();
+        setFallbackOpen(!popover.classList.contains('is-open'));
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && popover.classList.contains('is-open')) {
+          setFallbackOpen(false);
+          btn.focus();
+        }
+      });
+      document.addEventListener('click', function (e) {
+        if (popover.classList.contains('is-open') && !popover.contains(e.target) && !btn.contains(e.target)) {
+          setFallbackOpen(false);
+        }
+      });
+    }
+  }
+
   /* ─── Init ─────────────────────────────────────────────────────────────── */
   function init() {
     setupAccessibilityLandmarks();
     insertBanner();
     setupDeepReaderMode();
     setupExternalLinks();
+    setupMobileNavMore();
     setupGlossaryLinkTracking();
     setupGlossaryPage();
     setupListenToolbar();
