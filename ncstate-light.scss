@@ -58,9 +58,66 @@ code, pre, kbd, samp {
   font-family: $font-family-monospace;
 }
 
+// ── Mobile Reflow (WCAG 1.4.10) ──────────────────────────────────────────────
+#quarto-content,
+main.content,
+#quarto-document-content {
+  min-width: 0;
+}
+
+.cell-output-display {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+:not(pre) > code {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+  white-space: normal;
+}
+
+pre {
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+#refs,
+.csl-entry,
+#refs a,
+.csl-entry a,
+#quarto-document-content a,
+#quarto-document-content li,
+#quarto-document-content p {
+  overflow-wrap: anywhere;
+  max-width: 100%;
+}
+
+#refs,
+.csl-entry,
+#refs a,
+.csl-entry a {
+  word-break: break-word;
+}
+
+.quarto-title-breadcrumbs .breadcrumb-item > a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
+}
+
+#refs .csl-entry {
+  position: relative;
+}
+
+.about-image {
+  max-width: 100% !important;
+  height: auto !important;
+}
+
 // ── Visually hidden utility & Skip Link ──────────────────────────────────────
 .visually-hidden:where(:not(:focus-within, :active)) {
   position: absolute !important;
+  inset-inline-start: 0;
   clip-path: inset(50%) !important;
   overflow: hidden !important;
   width: 1px !important;
@@ -344,15 +401,26 @@ nav.quarto-secondary-nav .breadcrumb {
 }
 
 nav.quarto-secondary-nav .breadcrumb-item {
+  display: inline-flex;
+  align-items: center;
+  flex: 0 1 auto;
   min-width: 0;
+  max-width: 100%;
   overflow: hidden;
-  text-overflow: ellipsis;
+
+  & + .breadcrumb-item::before {
+    flex-shrink: 0;
+  }
 
   > a {
-    display: inline-flex;
-    align-items: center;
+    display: inline-block;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
     min-height: 24px;
-    padding-block: 0.15rem;
+    line-height: 24px;
+    padding-block: 0;
   }
 }
 
@@ -478,12 +546,33 @@ nav.quarto-secondary-nav button.quarto-btn-toggle {
   }
 }
 
-@media (max-width: 575.98px) and (pointer: coarse) {
+@media (max-width: 359.98px) {
+  .navbar .navbar-container {
+    padding-inline: 0.5rem !important;
+    gap: 0.15rem;
+  }
+
+  .navbar .navbar-title {
+    font-size: 0.82rem;
+    line-height: 1.12;
+  }
+}
+
+@media (pointer: coarse) {
+  .page-listen-bar button,
+  .page-listen-bar select,
+  .module-resource-bar a,
+  #back-to-top-btn {
+    min-height: 44px;
+  }
+
+  .glossary-az-nav a,
   .navbar .quarto-color-scheme-toggle,
   .navbar #quarto-search .aa-DetachedSearchButton,
-  #mobile-nav-more-btn {
-    min-width: 40px;
-    min-height: 40px;
+  #mobile-nav-more-btn,
+  nav.quarto-secondary-nav button.quarto-btn-toggle {
+    min-width: 44px;
+    min-height: 44px;
   }
 }
 

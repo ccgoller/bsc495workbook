@@ -220,7 +220,7 @@
         }
       });
 
-      if (ths.length >= 4 && !table.closest('.table-responsive-region')) {
+      if (!table.closest('.table-responsive-region')) {
         tableIdx += 1;
         var wrap = document.createElement('div');
         wrap.className = 'table-responsive-region';
@@ -233,6 +233,27 @@
         wrap.appendChild(table);
       }
     });
+
+    // Ensure book cover image always carries alternative text
+    document.querySelectorAll('img.quarto-cover-image:not([alt])').forEach(function (img) {
+      img.setAttribute('alt', "BSC 495: The Hidden World's Code course logo");
+    });
+
+    // Ensure single <h1> per page when Quarto renders both title-block H1 and chapter H1 (e.g., index.html)
+    var titleH1 = document.querySelector('#title-block-header h1.title');
+    var secondaryH1 = document.querySelector('#quarto-document-content section.level1 > h1');
+    if (titleH1 && secondaryH1 && secondaryH1 !== titleH1) {
+      var h2 = document.createElement('h2');
+      for (var i = 0; i < secondaryH1.attributes.length; i++) {
+        var attr = secondaryH1.attributes[i];
+        h2.setAttribute(attr.name, attr.value);
+      }
+      h2.classList.add('overview-section-heading');
+      while (secondaryH1.firstChild) {
+        h2.appendChild(secondaryH1.firstChild);
+      }
+      secondaryH1.parentNode.replaceChild(h2, secondaryH1);
+    }
 
     // Ensure all iframes have a descriptive title
     var frameIdx = 0;
