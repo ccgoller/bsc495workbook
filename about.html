@@ -51,9 +51,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-a458ab7ecb5fe874abb54ddc106601a9.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-48e73c473a93c49c3b142931762da70d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-9b63a8ad53814d7b0d03597cd9a3efb5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-48e73c473a93c49c3b142931762da70d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-5b2baf28ba1f71d6365d7fd163288024.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-50b1a1135c303fad28b8399f88a776cb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-5b2baf28ba1f71d6365d7fd163288024.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -710,7 +710,7 @@ ul.task-list li input[type="checkbox"] {
         }
       });
 
-      if (ths.length >= 4 && !table.closest('.table-responsive-region')) {
+      if (!table.closest('.table-responsive-region')) {
         tableIdx += 1;
         var wrap = document.createElement('div');
         wrap.className = 'table-responsive-region';
@@ -723,6 +723,27 @@ ul.task-list li input[type="checkbox"] {
         wrap.appendChild(table);
       }
     });
+
+    // Ensure book cover image always carries alternative text
+    document.querySelectorAll('img.quarto-cover-image:not([alt])').forEach(function (img) {
+      img.setAttribute('alt', "BSC 495: The Hidden World's Code course logo");
+    });
+
+    // Ensure single <h1> per page when Quarto renders both title-block H1 and chapter H1 (e.g., index.html)
+    var titleH1 = document.querySelector('#title-block-header h1.title');
+    var secondaryH1 = document.querySelector('#quarto-document-content section.level1 > h1');
+    if (titleH1 && secondaryH1 && secondaryH1 !== titleH1) {
+      var h2 = document.createElement('h2');
+      for (var i = 0; i < secondaryH1.attributes.length; i++) {
+        var attr = secondaryH1.attributes[i];
+        h2.setAttribute(attr.name, attr.value);
+      }
+      h2.classList.add('overview-section-heading');
+      while (secondaryH1.firstChild) {
+        h2.appendChild(secondaryH1.firstChild);
+      }
+      secondaryH1.parentNode.replaceChild(h2, secondaryH1);
+    }
 
     // Ensure all iframes have a descriptive title
     var frameIdx = 0;

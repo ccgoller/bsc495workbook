@@ -72,9 +72,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-a458ab7ecb5fe874abb54ddc106601a9.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-48e73c473a93c49c3b142931762da70d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-9b63a8ad53814d7b0d03597cd9a3efb5.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-48e73c473a93c49c3b142931762da70d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-5b2baf28ba1f71d6365d7fd163288024.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-50b1a1135c303fad28b8399f88a776cb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-5b2baf28ba1f71d6365d7fd163288024.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -503,7 +503,7 @@ div.csl-indent {
 
 
 <section id="overview" class="level1 unnumbered">
-<h1 class="unnumbered">Overview</h1><p><img src="BSC495logo-transparent.png" title="BSC 495: The Hidden World's Code" class="quarto-cover-image nolightbox img-fluid"></p>
+<h1 class="unnumbered">Overview</h1><p><img src="BSC495logo-transparent.png" title="BSC 495: The Hidden World's Code" class="quarto-cover-image nolightbox img-fluid" alt="BSC 495: The Hidden World's Code course logo"></p>
 <p>The Mycological Curriculum for Education and Discovery (<a href="https://mycocosm.jgi.doe.gov/mycocosm/home/myco-ed">Myco-Ed</a>) is a <strong>Course-Based Undergraduate Research Experience (<a href="./glossary.html#gloss-cure">CURE</a>)</strong> that features team-based, hands-on experiments in fungal biology and genomics <span class="citation" data-cites="branco2025 auchincloss2014">(<a href="references.html#ref-branco2025" role="doc-biblioref">Branco et al. 2025</a>; <a href="references.html#ref-auchincloss2014" role="doc-biblioref">Auchincloss et al. 2014</a>)</span>. You will learn new laboratory techniques and data analysis by starting with sample collection, fungal isolation, and the characterization of the resulting isolates to improve fungal genomic resources. Genomic DNA will be extracted from samples for genome sequencing, assembly, and annotation. By isolating and sequencing fungal species, your team will help produce high-quality fungal reference genomes. This course will prepare you with workforce training in fungal biology and genomics and empower you to be a contributor to fungal genomics! Importantly, you will practice lab and bioinformatics skills that are broadly applicable.</p>
 <p>To learn more about the Myco-Ed curriculum, visit the <a href="https://mycocosm.jgi.doe.gov/mycocosm/home/myco-ed">Myco-Ed portal on MycoCosm</a> or read the curriculum article by Branco et al.&nbsp;(2025) <span class="citation" data-cites="branco2025">(<a href="references.html#ref-branco2025" role="doc-biblioref">Branco et al. 2025</a>)</span>. To learn more about Quarto books, visit <a href="https://quarto.org/docs/books">Quarto Books documentation</a>.</p>
 <div class="callout callout-style-default callout-tip callout-titled">
@@ -855,7 +855,7 @@ Branco, S., P. G. Avis, K. Barry, et al. 2025. <span>“<span>Myco-Ed</span>: My
         }
       });
 
-      if (ths.length >= 4 && !table.closest('.table-responsive-region')) {
+      if (!table.closest('.table-responsive-region')) {
         tableIdx += 1;
         var wrap = document.createElement('div');
         wrap.className = 'table-responsive-region';
@@ -868,6 +868,27 @@ Branco, S., P. G. Avis, K. Barry, et al. 2025. <span>“<span>Myco-Ed</span>: My
         wrap.appendChild(table);
       }
     });
+
+    // Ensure book cover image always carries alternative text
+    document.querySelectorAll('img.quarto-cover-image:not([alt])').forEach(function (img) {
+      img.setAttribute('alt', "BSC 495: The Hidden World's Code course logo");
+    });
+
+    // Ensure single <h1> per page when Quarto renders both title-block H1 and chapter H1 (e.g., index.html)
+    var titleH1 = document.querySelector('#title-block-header h1.title');
+    var secondaryH1 = document.querySelector('#quarto-document-content section.level1 > h1');
+    if (titleH1 && secondaryH1 && secondaryH1 !== titleH1) {
+      var h2 = document.createElement('h2');
+      for (var i = 0; i < secondaryH1.attributes.length; i++) {
+        var attr = secondaryH1.attributes[i];
+        h2.setAttribute(attr.name, attr.value);
+      }
+      h2.classList.add('overview-section-heading');
+      while (secondaryH1.firstChild) {
+        h2.appendChild(secondaryH1.firstChild);
+      }
+      secondaryH1.parentNode.replaceChild(h2, secondaryH1);
+    }
 
     // Ensure all iframes have a descriptive title
     var frameIdx = 0;
