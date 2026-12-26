@@ -107,6 +107,11 @@ html {
   scroll-padding-top: 5.5rem;
 }
 
+// Keep pinned/unpinned header visible while it contains keyboard focus
+#quarto-header.headroom--unpinned:focus-within {
+  transform: translateY(0) !important;
+}
+
 // Navbar brand / title, responsive layout & accessible contrast
 .navbar .navbar-container {
   display: flex;
@@ -175,6 +180,91 @@ html {
   order: 4 !important;
 }
 
+// Mobile overflow popover trigger & menu (hidden on >= 576px)
+#mobile-nav-more-btn {
+  display: none;
+  flex: 0 0 auto;
+  order: 5 !important;
+  align-items: center;
+  justify-content: center;
+  min-width: 36px;
+  min-height: 36px;
+  padding: 0.25rem;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 6px;
+  color: #ffffff;
+  cursor: pointer;
+  anchor-name: --mobile-more-btn;
+
+  &:hover,
+  &:focus-visible {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+  }
+}
+
+#mobile-nav-more {
+  position: fixed;
+  inset: auto;
+  inset-block-start: 3.5rem;
+  inset-block-start: anchor(--mobile-more-btn bottom);
+  inset-inline-end: 0.75rem;
+  margin: 0;
+  margin-block-start: 0.35rem;
+  min-inline-size: 13.5rem;
+  max-inline-size: calc(100dvw - 1.5rem);
+  padding: 0.35rem;
+  background-color: #ffffff;
+  color: #1a1a2e;
+  border: 1px solid var(--brand-border);
+  border-radius: 8px;
+  box-shadow: 0 10px 28px rgba(26, 26, 46, 0.18);
+  z-index: 1060;
+}
+
+#mobile-nav-more:not(:is(:popover-open, .\:popover-open, .is-open)) {
+  display: none;
+}
+
+#mobile-nav-more:is(:popover-open, .\:popover-open, .is-open) {
+  display: block;
+}
+
+.mobile-nav-more-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+
+  a {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+    min-block-size: 44px;
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    color: #1a1a2e;
+    text-decoration: none;
+    font-weight: 500;
+    font-size: 0.95rem;
+
+    i {
+      font-size: 1.05rem;
+      color: #243570;
+      flex-shrink: 0;
+    }
+
+    &:hover,
+    &:focus-visible {
+      background-color: #e8ecf9;
+      color: #243570;
+    }
+  }
+}
+
 .navbar .navbar-nav .nav-link,
 .navbar #deep-reader-mode-toggle {
   padding: 0.25rem 0.4rem !important;
@@ -231,12 +321,15 @@ html {
 
 nav.quarto-secondary-nav .container-fluid {
   align-items: center;
-  gap: 0.65rem;
-  padding-block: 0.35rem;
+  gap: 0.5rem;
+  padding-block: 0.25rem;
+  flex-wrap: nowrap;
 }
 
 nav.quarto-secondary-nav .quarto-page-breadcrumbs {
+  flex: 1 1 auto;
   min-width: 0;
+  overflow: hidden;
   display: flex;
   align-items: center;
 }
@@ -244,12 +337,29 @@ nav.quarto-secondary-nav .quarto-page-breadcrumbs {
 nav.quarto-secondary-nav .breadcrumb {
   margin-bottom: 0 !important;
   line-height: 1.25;
+  flex-wrap: nowrap;
+  overflow: hidden;
+  white-space: nowrap;
+  font-size: 0.85rem;
+}
+
+nav.quarto-secondary-nav .breadcrumb-item {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  > a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 24px;
+    padding-block: 0.15rem;
+  }
 }
 
 nav.quarto-secondary-nav button.quarto-btn-toggle {
   flex: 0 0 auto;
   margin: 0 !important;
-  min-width: 40px;
+  min-width: 38px;
   min-height: 36px;
   border-radius: 6px;
   border: 1px solid rgba(26, 26, 46, 0.22);
@@ -269,7 +379,7 @@ nav.quarto-secondary-nav button.quarto-btn-toggle {
 
 @media (max-width: 991.98px) {
   html {
-    scroll-padding-top: 8rem;
+    scroll-padding-top: 6.75rem;
   }
 
   #deep-reader-mode-toggle {
@@ -310,46 +420,70 @@ nav.quarto-secondary-nav button.quarto-btn-toggle {
   }
 
   .navbar .navbar-container {
-    flex-wrap: wrap;
+    flex-wrap: nowrap !important;
     justify-content: flex-start;
-    row-gap: 0.1rem;
-    column-gap: 0.4rem;
-    padding-block: 0.1rem;
+    padding-inline: 0.75rem !important;
+    padding-block: 0.25rem;
+    gap: 0.25rem;
   }
 
   .navbar .navbar-brand-container {
-    flex: 1 0 100%;
-    width: 100%;
+    flex: 1 1 auto !important;
+    width: auto !important;
+    min-width: 0;
+    margin-right: 0.25rem !important;
   }
 
   .navbar .navbar-brand {
-    padding-block: 0.1rem;
-    min-height: 26px;
+    padding-inline: 0;
+    padding-block: 0.15rem;
+    min-height: 36px;
+  }
+
+  .navbar .navbar-title {
+    font-size: clamp(0.88rem, 3.6vw, 1.02rem);
+    line-height: 1.15;
   }
 
   .navbar .navbar-collapse,
-  .navbar .navbar-nav {
-    margin-left: 0 !important;
-    padding-block: 0 !important;
-    margin-block: 0 !important;
-    order: 2 !important;
-  }
-
-  .navbar .nav-link,
-  .navbar .navbar-nav .nav-link,
-  .navbar #deep-reader-mode-toggle {
-    padding: 0.15rem 0.35rem !important;
-    min-height: 30px;
+  .navbar .navbar-nav,
+  .navbar .quarto-navbar-tools .dropdown {
+    display: none !important;
   }
 
   .navbar .quarto-navbar-tools {
     order: 3 !important;
-    gap: 0.25rem;
+    gap: 0.15rem;
+  }
+
+  .navbar .quarto-color-scheme-toggle {
+    min-width: 36px;
+    min-height: 36px;
   }
 
   .navbar #quarto-search {
     order: 4 !important;
-    margin-left: auto;
+    margin-left: 0;
+
+    .aa-DetachedSearchButton {
+      min-width: 36px;
+      min-height: 36px;
+      justify-content: center;
+    }
+  }
+
+  #mobile-nav-more-btn {
+    display: inline-flex !important;
+    order: 5 !important;
+  }
+}
+
+@media (max-width: 575.98px) and (pointer: coarse) {
+  .navbar .quarto-color-scheme-toggle,
+  .navbar #quarto-search .aa-DetachedSearchButton,
+  #mobile-nav-more-btn {
+    min-width: 40px;
+    min-height: 40px;
   }
 }
 
@@ -566,6 +700,25 @@ tbody td, tbody th, thead th {
 
     &:hover {
       background-color: rgba(65, 86, 161, 0.14);
+    }
+  }
+}
+
+@media (max-width: 575.98px) {
+  #course-announcement-banner {
+    padding: 0.4rem 0.75rem;
+
+    .announcement-inner {
+      gap: 0.5rem;
+    }
+
+    .announcement-icon {
+      display: none;
+    }
+
+    .announcement-text {
+      font-size: 0.82rem;
+      line-height: 1.35;
     }
   }
 }
@@ -1073,6 +1226,7 @@ body.deep-reader-mode {
   z-index: 1055;
   pointer-events: none;
   background: rgba(255, 255, 255, 0.18);
+  box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.12);
 }
 
 #scroll-progress-indicator {
@@ -1117,6 +1271,7 @@ body.deep-reader-mode {
   .glossary-controls,
   .glossary-entry,
   .sidebar nav a.active,
+  #mobile-nav-more,
   [data-listening-active="true"] {
     border: 2px solid CanvasText;
     outline: 1px solid Highlight;
@@ -1167,6 +1322,8 @@ body.deep-reader-mode {
   #back-to-top-btn,
   #scroll-progress-track,
   #scroll-progress-indicator,
+  #mobile-nav-more-btn,
+  #mobile-nav-more,
   #reader-controls-floating,
   .skip-link,
   .anchorjs-link {

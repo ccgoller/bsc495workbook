@@ -702,17 +702,22 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
             cloneLogosIntoPdfPages();
           }
 
-          // Label each slide section clearly for assistive technologies
+          // Label each slide section clearly and uniquely for assistive technologies
+          var usedSlideLabels = Object.create(null);
           document.querySelectorAll('.reveal .slides section').forEach(function (sec, idx) {
-            if (!sec.hasAttribute('aria-label')) {
-              var heading = sec.querySelector('h1, h2, h3, h4');
-              var label = heading
-                ? heading.textContent.replace(/\s+/g, ' ').trim()
-                : 'Slide ' + (idx + 1);
-              if (label) {
-                sec.setAttribute('aria-label', label);
-              }
+            if (sec.classList.contains('stack')) {
+              sec.removeAttribute('aria-label');
+              return;
             }
+            var heading = sec.querySelector('h1, h2, h3, h4');
+            var base = heading
+              ? heading.textContent.replace(/\s+/g, ' ').trim()
+              : 'Slide ' + (idx + 1);
+            if (!base) return;
+            var count = (usedSlideLabels[base] || 0) + 1;
+            usedSlideLabels[base] = count;
+            var label = count > 1 ? base + ' (slide ' + (idx + 1) + ')' : base;
+            sec.setAttribute('aria-label', label);
           });
         }
 
