@@ -1,5 +1,55 @@
 # Overview {.unnumbered}
 
+::: {.content-visible when-format="html"}
+```{=html}
+<div class="home-hero-video-card">
+  <div class="home-hero-eyebrow">NC State University &middot; BSC 495 &middot; Myco-Ed CURE</div>
+  <figure class="home-hero-figure">
+    <div class="home-hero-video-frame">
+      <video
+        id="home-intro-video"
+        class="home-hero-video"
+        controls
+        autoplay
+        muted
+        playsinline
+        preload="metadata"
+        width="1280"
+        height="720"
+        poster="media/bsc495-intro-poster.jpg"
+        aria-labelledby="home-video-title"
+        aria-describedby="home-video-caption"
+      >
+        <source src="media/bsc495-intro.mp4" type="video/mp4">
+        <track src="media/bsc495-intro.vtt" kind="captions" srclang="en" label="English" default>
+        Your browser does not support embedded HTML5 video. You can
+        <a href="media/bsc495-intro.mp4">download the BSC 495 course intro video (MP4)</a>
+        or <a href="https://flow.google.com/shared/video/cfd8e736-d16f-4b91-b3dd-3ce8c7b91198">watch it on Google Flow</a>.
+      </video>
+    </div>
+    <figcaption id="home-video-caption" class="home-hero-caption">
+      <span id="home-video-title" class="home-hero-caption-title">Welcome to BSC 495: Fungal Genomics</span>
+      <p class="home-hero-caption-text">
+        From sampling wild fungi to assembling reference genomes, explore the hands-on workflow inside NC State&rsquo;s Myco-Ed laboratory workbook.
+        <a href="https://flow.google.com/shared/video/cfd8e736-d16f-4b91-b3dd-3ce8c7b91198">View original on Google Flow</a>.
+      </p>
+      <div class="home-hero-actions">
+        <a class="home-hero-btn home-hero-btn-primary" href="module0.html">Start Module 0</a>
+        <a class="home-hero-btn home-hero-btn-secondary" href="intro.html">Course Introduction</a>
+        <a class="home-hero-btn home-hero-btn-secondary" href="glossary.html">Browse Glossary</a>
+      </div>
+      <details class="video-description-details">
+        <summary>Video visual &amp; audio description</summary>
+        <p>
+          An 8-second animated course intro begins with layered paper-cutout teal, lime, blue, and cream fungal hyphae and spores blooming outward from the BSC 495 emblem, accompanied by a gentle ambient musical swell. The shapes dissolve into glowing mycelium filaments and floating particles before revealing the title card: &ldquo;THE HIDDEN WORLD&rsquo;S CODE: FUNGAL GENOMICS.&rdquo; There is no spoken narration.
+        </p>
+      </details>
+    </figcaption>
+  </figure>
+</div>
+```
+:::
+
 The Mycological Curriculum for Education and Discovery ([Myco-Ed](https://mycocosm.jgi.doe.gov/mycocosm/home/myco-ed)) is a **Course-Based Undergraduate Research Experience ([CURE](glossary.qmd#gloss-cure))** that features team-based, hands-on experiments in fungal biology and genomics [@branco2025; @auchincloss2014]. You will learn new laboratory techniques and data analysis by starting with sample collection, fungal isolation, and the characterization of the resulting isolates to improve fungal genomic resources. Genomic DNA will be extracted from samples for genome sequencing, assembly, and annotation. By isolating and sequencing fungal species, your team will help produce high-quality fungal reference genomes. This course will prepare you with workforce training in fungal biology and genomics and empower you to be a contributor to fungal genomics! Importantly, you will practice lab and bioinformatics skills that are broadly applicable.
 
 To learn more about the Myco-Ed curriculum, visit the [Myco-Ed portal on MycoCosm](https://mycocosm.jgi.doe.gov/mycocosm/home/myco-ed) or read the curriculum article by Branco et al. (2025) [@branco2025]. To learn more about Quarto books, visit [Quarto Books documentation](https://quarto.org/docs/books).

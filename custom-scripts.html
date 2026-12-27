@@ -1053,6 +1053,30 @@
     }
   }
 
+  /* ─── Reduced-Motion Guard for Autoplaying Media ───────────────────────── */
+  function setupMediaReducedMotion() {
+    if (!window.matchMedia) return;
+    var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    function syncReducedMotion(isReduced) {
+      if (!isReduced) return;
+      document.querySelectorAll('video[autoplay]').forEach(function (video) {
+        video.removeAttribute('autoplay');
+        video.pause();
+        if (video.currentTime < 0.25) {
+          video.load();
+        }
+      });
+    }
+
+    syncReducedMotion(mq.matches);
+    if (typeof mq.addEventListener === 'function') {
+      mq.addEventListener('change', function (e) {
+        syncReducedMotion(e.matches);
+      });
+    }
+  }
+
   /* ─── Init ─────────────────────────────────────────────────────────────── */
   function init() {
     setupAccessibilityLandmarks();
@@ -1066,6 +1090,7 @@
     setupPrintBanner();
     setupBackToTop();
     setupScrollProgress();
+    setupMediaReducedMotion();
   }
 
   if (document.readyState === 'loading') {

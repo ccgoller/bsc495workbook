@@ -3,6 +3,7 @@ project:
   resources:
     - _materials.csv
     - pdf/**
+    - media/**
 
 book:
   title: "BSC 495: The Hidden World's Code"
