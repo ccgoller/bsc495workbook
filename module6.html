@@ -71,9 +71,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-a458ab7ecb5fe874abb54ddc106601a9.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-5b2baf28ba1f71d6365d7fd163288024.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-50b1a1135c303fad28b8399f88a776cb.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-5b2baf28ba1f71d6365d7fd163288024.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-d391105d17b20258d21f2af2f4a2ebd7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-08a2c60a55fb9da17cb8335ea79a27e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-d391105d17b20258d21f2af2f4a2ebd7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -1639,6 +1639,30 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
     }
   }
 
+  /* ─── Reduced-Motion Guard for Autoplaying Media ───────────────────────── */
+  function setupMediaReducedMotion() {
+    if (!window.matchMedia) return;
+    var mq = window.matchMedia('(prefers-reduced-motion: reduce)');
+
+    function syncReducedMotion(isReduced) {
+      if (!isReduced) return;
+      document.querySelectorAll('video[autoplay]').forEach(function (video) {
+        video.removeAttribute('autoplay');
+        video.pause();
+        if (video.currentTime < 0.25) {
+          video.load();
+        }
+      });
+    }
+
+    syncReducedMotion(mq.matches);
+    if (typeof mq.addEventListener === 'function') {
+      mq.addEventListener('change', function (e) {
+        syncReducedMotion(e.matches);
+      });
+    }
+  }
+
   /* ─── Init ─────────────────────────────────────────────────────────────── */
   function init() {
     setupAccessibilityLandmarks();
@@ -1652,6 +1676,7 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
     setupPrintBanner();
     setupBackToTop();
     setupScrollProgress();
+    setupMediaReducedMotion();
   }
 
   if (document.readyState === 'loading') {
