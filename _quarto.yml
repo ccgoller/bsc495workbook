@@ -37,8 +37,10 @@ book:
         - glossary.qmd
         - references.qmd
   page-footer:
-    left: "CC BY, Carlos C. Goller | NC State University — BSC 495"
+    left: "[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Carlos C. Goller | NC State University — BSC 495"
     right:
+      - text: "About"
+        href: about.qmd
       - text: "Glossary"
         href: glossary.qmd
       - text: "References"

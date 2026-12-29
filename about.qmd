@@ -1,11 +1,21 @@
 ---
-title: "About the Author"
+title: "About"
 number-sections: false
+toc: false
 about:
   template: trestles
   image: GollerCarlos.jpg
   image-alt: "Portrait of Dr. Carlos C. Goller"
   links:
+    - icon: envelope
+      text: Email
+      href: mailto:ccgoller@ncsu.edu
+    - icon: mortarboard
+      text: NC State Profile
+      href: https://bio.sciences.ncsu.edu/people/ccgoller/
+    - icon: person-badge
+      text: ORCID
+      href: https://orcid.org/0000-0002-2013-0334
     - icon: github
       text: GitHub
       href: https://github.com/ccgoller
@@ -14,13 +24,98 @@ about:
       href: https://linkedin.com/in/ccgoller
 ---
 
-## Carlos C. Goller, Ph.D. {.unnumbered}
+## About This Workbook {.unnumbered}
+
+**BSC 495: The Hidden World's Code — A Hands-On Fungal Genomics Lab** is an open educational laboratory workbook created at North Carolina State University. It guides undergraduate students from environmental fungal collection and isolation through DNA extraction, genome sequencing, assembly, and annotation, adapted from the Mycological Curriculum for Education and Discovery (Myco-Ed) Course-Based Undergraduate Research Experience (CURE) [@branco2025; @mycoed2025].
+
+## Contact Information {.unnumbered}
+
+::: {.about-info-card}
+- **Instructor & Author:** Carlos C. Goller, Ph.D., Teaching Professor, Department of Biological Sciences, North Carolina State University
+- **Office:** David Clark Labs 132, Raleigh, NC
+- **Email:** [ccgoller@ncsu.edu](mailto:ccgoller@ncsu.edu)
+- **Phone:** [919-513-3311](tel:+19195133311)
+- **NC State Faculty Profile:** [bio.sciences.ncsu.edu/people/ccgoller](https://bio.sciences.ncsu.edu/people/ccgoller/)
+- **Personal Website:** [ccgoller.com](https://ccgoller.com/)
+- **ORCID:** [0000-0002-2013-0334](https://orcid.org/0000-0002-2013-0334)
+- **Course GitHub Organization:** [github.com/BSC495-HWC](https://github.com/BSC495-HWC)
+- **Workbook Source & Feedback:** [github.com/ccgoller/bsc495workbook](https://github.com/ccgoller/bsc495workbook) ([Report an issue or suggest an edit](https://github.com/ccgoller/bsc495workbook/issues))
+:::
+
+## Open License (Creative Commons) {.unnumbered}
+
+::: {.about-license-card}
+```{=html}
+<p class="cc-license-header">
+  <span class="cc-license-badge" aria-hidden="true">CC BY 4.0</span>
+  <strong>Creative Commons Attribution 4.0 International License</strong>
+</p>
+```
+
+Except where otherwise noted, *BSC 495: The Hidden World's Code — A Hands-On Fungal Genomics Lab* by Carlos C. Goller is licensed under a [Creative Commons Attribution 4.0 International License (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+Under this license, you are free to:
+
+- **Share** — copy and redistribute the material in any medium or format for any purpose, even commercially.
+- **Adapt** — remix, transform, and build upon the material for any purpose, even commercially.
+
+Under the following terms:
+
+- **Attribution** — You must give appropriate credit, provide a link to the [CC BY 4.0 license](https://creativecommons.org/licenses/by/4.0/), and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+
+*Attribution & scope note:* This workbook adapts laboratory protocols and conceptual frameworks from the Myco-Ed CURE [@branco2025; @mycoed2025]. Third-party figures, logos, institutional marks, and linked external protocols retain their respective licenses and attributions.
+:::
+
+## Suggested Citation {.unnumbered}
+
+::: {.about-citation-box}
+If you use, adapt, or reference this workbook in your teaching, research, or documentation, please cite it using one of the formats below.
+
+```{=html}
+<div class="about-citation-item">
+  <h3>APA (7th Edition)</h3>
+  <blockquote class="citation-block" id="citation-apa">Goller, C. C. (2026). <em>BSC 495: The Hidden World's Code: A Hands-On Fungal Genomics Lab</em>. North Carolina State University. <a href="https://ccgoller.github.io/bsc495workbook/">https://ccgoller.github.io/bsc495workbook/</a> (Licensed under CC BY 4.0)</blockquote>
+  <div class="citation-actions">
+    <button type="button" class="citation-copy-btn" data-copy-citation="citation-apa" data-citation-label="APA citation"><i class="bi bi-clipboard" aria-hidden="true"></i><span>Copy APA</span></button>
+  </div>
+</div>
+
+<div class="about-citation-item">
+  <h3>MLA (9th Edition)</h3>
+  <blockquote class="citation-block" id="citation-mla">Goller, Carlos C. <em>BSC 495: The Hidden World's Code: A Hands-On Fungal Genomics Lab</em>. North Carolina State University, 2026, <a href="https://ccgoller.github.io/bsc495workbook/">https://ccgoller.github.io/bsc495workbook/</a>. Licensed under CC BY 4.0.</blockquote>
+  <div class="citation-actions">
+    <button type="button" class="citation-copy-btn" data-copy-citation="citation-mla" data-citation-label="MLA citation"><i class="bi bi-clipboard" aria-hidden="true"></i><span>Copy MLA</span></button>
+  </div>
+</div>
+
+<div class="about-citation-item">
+  <h3>BibTeX</h3>
+  <pre class="citation-block citation-bibtex" id="citation-bibtex"><code>@book{goller2026bsc495,
+  author    = {Goller, Carlos C.},
+  title     = {{BSC 495}: The Hidden World's Code: A Hands-On Fungal Genomics Lab},
+  publisher = {North Carolina State University},
+  year      = {2026},
+  url       = {https://ccgoller.github.io/bsc495workbook/},
+  note      = {Open Educational Resource licensed under CC BY 4.0}
+}</code></pre>
+  <div class="citation-actions">
+    <button type="button" class="citation-copy-btn" data-copy-citation="citation-bibtex" data-citation-label="BibTeX citation"><i class="bi bi-clipboard" aria-hidden="true"></i><span>Copy BibTeX</span></button>
+  </div>
+</div>
+
+<span id="citation-copy-status" class="citation-copy-status" role="status" aria-live="polite"></span>
+```
+
+Educators and researchers who adopt or adapt this lab curriculum are also encouraged to cite the foundational Myco-Ed publication [@branco2025] and protocols booklet [@mycoed2025].
+:::
+
+## About the Author {.unnumbered}
 
 Carlos C. Goller, Ph.D. is a Teaching Professor at North Carolina State University in Raleigh, NC. He teaches microbiology, life sciences, public health, and other fun courses as a faculty member of the Department of Biological Sciences. When not learning about *Delftia acidovorans* or code, Carlos enjoys spending time with his family (Claire Gordy, also at NC State, Amada, and Aurelio) and playing with his dog Sunshine.
 
 ## Education {.unnumbered}
 
-- **North Carolina State University, Raleigh, NC** | Advisor: Dr. Sue Carson | Topic: Biotechnology Education and Curriculum Development
+- **North Carolina State University, Raleigh, NC** | Advisor: Dr. Sue Carson | Topic: Biotechnology Education and Curriculum Development | Postdoctoral Teaching Scholar (2012 – 2015)
 - **Duke University Medical Center, Durham, NC** | Advisor: Patrick C. Seed | Topic: Bacterial Pathogenesis and Anti-infective Screening | The Hartwell Foundation Postdoctoral Fellowship (September 2008 – July 2012)
 - **Emory University, Atlanta, GA** | Advisor: Tony Romeo | Topic: Bacterial Biofilm Formation and Regulation | Ph.D. in Microbiology and Molecular Genetics (August 2002 – September 2008)
 - **Worcester Polytechnic Institute, Worcester, MA** | B.S. in Biology and Biotechnology (August 1998 – May 2002)

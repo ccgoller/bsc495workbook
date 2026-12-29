@@ -113,7 +113,7 @@ def build_footer_template() -> str:
             font-family:'Roboto',sans-serif;font-size:8px;color:#3c435a;
             border-top:1px solid #cfd8ee;display:flex;align-items:center;
             justify-content:space-between;">
-  <span>NC State Biotechnology Program &bull; CC BY Carlos C. Goller</span>
+  <span>NC State Department of Biological Sciences &bull; CC BY 4.0 Carlos C. Goller</span>
   <span style="font-weight:600;color:#243570;">Page <span class="pageNumber"></span> of <span class="totalPages"></span></span>
 </div>
 """.strip()

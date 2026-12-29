@@ -1515,8 +1515,172 @@ section#overview:has(.home-hero-video-card) p:has(> img.quarto-cover-image) {
   }
 }
 
+// ── About Page: Contact, License & Suggested Citation ────────────────────────
+.about-links {
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.about-links .about-link {
+  min-height: 36px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.7rem;
+}
+
+.about-info-card,
+.about-license-card,
+.about-citation-box {
+  border-radius: 10px;
+  padding: 1rem 1.2rem;
+  margin: 0.75rem 0 1.4rem;
+  overflow-wrap: anywhere;
+
+  ul {
+    margin: 0.4rem 0 0;
+    padding-left: 1.25rem;
+  }
+
+  li + li {
+    margin-top: 0.35rem;
+  }
+
+  p:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.about-info-card {
+  background: #f5f7fc;
+  border: 1px solid #d4dcf0;
+  border-left: 4px solid #4156A1;
+}
+
+.about-license-card {
+  background: #eef7f3;
+  border: 1px solid #b6dfd0;
+  border-left: 4px solid #007a5d;
+}
+
+.cc-license-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 0.7rem;
+}
+
+.cc-license-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.25rem 0.65rem;
+  border-radius: 999px;
+  background-color: #005f48;
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  line-height: 1.2;
+}
+
+.about-citation-box {
+  background: #f8f9fd;
+  border: 1px solid #d4dcf0;
+  border-left: 4px solid #4156A1;
+}
+
+.about-citation-item {
+  margin-top: 1rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid #dce2f2;
+
+  h3 {
+    margin: 0 0 0.45rem;
+    font-size: 1rem;
+    color: #243570;
+  }
+}
+
+.citation-block {
+  margin: 0;
+  padding: 0.75rem 0.9rem;
+  background: #ffffff;
+  border: 1px solid #c5cee8;
+  border-radius: 6px;
+  color: #1a1a2e;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+pre.citation-block.citation-bibtex {
+  overflow-x: auto;
+  overflow-wrap: normal;
+  white-space: pre;
+  font-size: 0.82rem;
+  line-height: 1.5;
+
+  code {
+    background: transparent;
+    color: #1a1a2e;
+    padding: 0;
+  }
+}
+
+.citation-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.citation-copy-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  min-height: 36px;
+  padding: 0.35rem 0.85rem;
+  border-radius: 6px;
+  border: 1px solid #4156A1;
+  background-color: #ffffff;
+  color: #243570;
+  font-family: $font-family-sans-serif;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+
+  &:hover,
+  &:focus-visible {
+    background-color: #4156A1;
+    color: #ffffff;
+    border-color: #243570;
+  }
+
+  &.is-copied {
+    background-color: #005f48;
+    border-color: #005f48;
+    color: #ffffff;
+  }
+}
+
+.citation-copy-status {
+  display: block;
+  min-height: 1.35rem;
+  margin: 0.65rem 0 0.35rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #005f48;
+}
+
 @media (pointer: coarse) {
-  .video-description-details summary {
+  .video-description-details summary,
+  .citation-copy-btn,
+  .about-links .about-link {
     min-height: 44px;
   }
 }
@@ -1531,6 +1695,11 @@ section#overview:has(.home-hero-video-card) p:has(> img.quarto-cover-image) {
   #mobile-nav-more,
   .home-hero-video-card,
   .home-hero-btn,
+  .about-info-card,
+  .about-license-card,
+  .about-citation-box,
+  .citation-copy-btn,
+  .cc-license-badge,
   [data-listening-active="true"] {
     border: 2px solid CanvasText;
     outline: 1px solid Highlight;
@@ -1585,6 +1754,8 @@ section#overview:has(.home-hero-video-card) p:has(> img.quarto-cover-image) {
   #mobile-nav-more-btn,
   #mobile-nav-more,
   #reader-controls-floating,
+  .citation-copy-btn,
+  .citation-copy-status,
   .skip-link,
   .anchorjs-link {
     display: none !important;

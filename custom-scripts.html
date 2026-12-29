@@ -842,7 +842,7 @@
       '<div class="print-banner-text">' +
         '<p class="print-banner-course">NC State University &middot; BSC 495: The Hidden World\'s Code</p>' +
         '<p class="print-banner-title"></p>' +
-        '<p class="print-banner-meta">Adapted from the Myco-Ed Curriculum &middot; Carlos C. Goller, Ph.D. &middot; CC BY</p>' +
+        '<p class="print-banner-meta">Adapted from the Myco-Ed Curriculum &middot; Carlos C. Goller, Ph.D. &middot; CC BY 4.0</p>' +
       '</div>';
     banner.querySelector('.print-banner-title').textContent = titleText;
     main.insertBefore(banner, main.firstChild);
@@ -1077,6 +1077,83 @@
     }
   }
 
+  /* ─── Copy-to-Clipboard for Suggested Citations ───────────────────────── */
+  function setupCitationCopy() {
+    var buttons = document.querySelectorAll('button[data-copy-citation]');
+    if (!buttons.length) return;
+    var statusEl = document.getElementById('citation-copy-status');
+
+    function fallbackCopy(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-9999px';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try {
+        ok = document.execCommand('copy');
+      } catch (_err) {
+        ok = false;
+      }
+      document.body.removeChild(ta);
+      return ok;
+    }
+
+    function announce(msg) {
+      if (!statusEl) return;
+      statusEl.textContent = '';
+      window.setTimeout(function () {
+        statusEl.textContent = msg;
+      }, 20);
+    }
+
+    buttons.forEach(function (btn) {
+      var labelSpan = btn.querySelector('span');
+      var iconEl = btn.querySelector('i.bi');
+      var originalText = labelSpan ? labelSpan.textContent : btn.textContent;
+      var originalIconClass = iconEl ? iconEl.className : '';
+      var resetTimer = null;
+
+      function markCopied(ok) {
+        var citationLabel = btn.getAttribute('data-citation-label') || 'Citation';
+        if (ok) {
+          if (labelSpan) labelSpan.textContent = 'Copied';
+          if (iconEl) iconEl.className = 'bi bi-check-lg';
+          btn.classList.add('is-copied');
+          announce(citationLabel + ' copied to clipboard.');
+        } else {
+          announce('Could not copy automatically. Please select and copy the ' + citationLabel + ' manually.');
+        }
+        if (resetTimer) window.clearTimeout(resetTimer);
+        resetTimer = window.setTimeout(function () {
+          if (labelSpan) labelSpan.textContent = originalText;
+          if (iconEl && originalIconClass) iconEl.className = originalIconClass;
+          btn.classList.remove('is-copied');
+        }, 2000);
+      }
+
+      btn.addEventListener('click', function () {
+        var targetId = btn.getAttribute('data-copy-citation');
+        var target = targetId ? document.getElementById(targetId) : null;
+        if (!target) return;
+        var text = (target.innerText || target.textContent || '').trim();
+        if (!text) return;
+
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          navigator.clipboard.writeText(text).then(
+            function () { markCopied(true); },
+            function () { markCopied(fallbackCopy(text)); }
+          );
+        } else {
+          markCopied(fallbackCopy(text));
+        }
+      });
+    });
+  }
+
   /* ─── Init ─────────────────────────────────────────────────────────────── */
   function init() {
     setupAccessibilityLandmarks();
@@ -1091,6 +1168,7 @@
     setupBackToTop();
     setupScrollProgress();
     setupMediaReducedMotion();
+    setupCitationCopy();
   }
 
   if (document.readyState === 'loading') {
