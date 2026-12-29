@@ -8,7 +8,7 @@
 
 <meta name="description" content="This lab-based course is a high-impact experience based on The Mycological Curriculum for Education and Discovery (Myco-Ed), a Course-Based Undergraduate Research Experience (CURE) that features team-based, hands-on experiments in fungal biology and genomics. You will learn new laboratory techniques and data analysis by starting with sample collection, fungal isolation, and the characterization of the resulting data to improve fungal genomic resources. Genomic DNA will be extracted from samples for genome sequencing, assembly, and annotation. By isolating and sequencing new fungal species, your team will help produce high-quality fungal reference genomes. This course will prepare you with workforce training in fungal biology and genomics and empower you to be a contributor to fungal genomics! Importantly, you will practice lab and bioinformatics skills that are broadly applicable!">
 
-<title>About the Author – BSC 495: The Hidden World's Code</title>
+<title>About – BSC 495: The Hidden World's Code</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -27,7 +27,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="site_libs/quarto-nav/quarto-nav.js"></script>
@@ -51,9 +70,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-a458ab7ecb5fe874abb54ddc106601a9.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d391105d17b20258d21f2af2f4a2ebd7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-08a2c60a55fb9da17cb8335ea79a27e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-d391105d17b20258d21f2af2f4a2ebd7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-3fc790cf9bc57d6ec8298d721186dac4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-d8306446b51a0bbef262f99ab7629595.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-3fc790cf9bc57d6ec8298d721186dac4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -88,7 +107,7 @@ ul.task-list li input[type="checkbox"] {
 
 </head>
 
-<body class="nav-sidebar floating nav-fixed quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
+<body class="nav-sidebar floating nav-fixed fullcontent quarto-light"><a id="quarto-skip-link" class="visually-hidden-focusable" href="#quarto-document-content">Skip to main content</a><script id="quarto-html-before-body" type="application/javascript">
     const toggleBodyColorMode = (bsSheetEl) => {
       const mode = bsSheetEl.getAttribute("data-mode");
       const bodyEl = window.document.querySelector("body");
@@ -304,7 +323,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./summary.html">Course Resources</a></li><li class="breadcrumb-item"><a href="./about.html"><span class="chapter-title">About the Author</span></a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./summary.html">Course Resources</a></li><li class="breadcrumb-item"><a href="./about.html"><span class="chapter-title">About</span></a></li></ol></nav>
         <a class="flex-grow-1" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
     </div>
@@ -404,7 +423,7 @@ ul.task-list li input[type="checkbox"] {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./about.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">About the Author</span></a>
+  <a href="./about.html" class="sidebar-item-text sidebar-link active"><span class="chapter-title">About</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -426,29 +445,32 @@ ul.task-list li input[type="checkbox"] {
 </nav>
 <div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
 <!-- margin-sidebar -->
-    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
-    <h2 id="toc-title">On this page</h2>
-  <ul>
-  <li><a href="#carlos-c.-goller-ph.d." id="toc-carlos-c.-goller-ph.d." class="nav-link active" data-scroll-target="#carlos-c.-goller-ph.d.">Carlos C. Goller, Ph.D.&nbsp;</a></li>
-  <li><a href="#education" id="toc-education" class="nav-link" data-scroll-target="#education">Education</a></li>
-  <li><a href="#experience" id="toc-experience" class="nav-link" data-scroll-target="#experience">Experience</a></li>
-  </ul>
-</nav>
-    </div>
+    
 <!-- main -->
 <div class="quarto-about-trestles">
   <div class="about-entity">
     <img src="GollerCarlos.jpg" alt="Portrait of Dr. Carlos C. Goller" class="about-image
   rounded " style="width: 20em;">
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./summary.html">Course Resources</a></li><li class="breadcrumb-item"><a href="./about.html"><span class="chapter-title">About the Author</span></a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="Breadcrumbs"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./summary.html">Course Resources</a></li><li class="breadcrumb-item"><a href="./about.html"><span class="chapter-title">About</span></a></li></ol></nav>
 <div class="quarto-title">
-<h1 class="title"><span class="chapter-title">About the Author</span></h1>
+<h1 class="title"><span class="chapter-title">About</span></h1>
 </div>
 <div class="quarto-title-meta">
   </div>
 </header>
     <div class="about-links">
+  <a href="mailto:ccgoller@ncsu.edu" class="about-link" rel="" target="">
+    <i class="bi bi-envelope"></i>
+     <span class="about-link-text">Email</span>
+  </a>
+  <a href="https://bio.sciences.ncsu.edu/people/ccgoller/" class="about-link" rel="" target="">
+    <i class="bi bi-mortarboard"></i>
+     <span class="about-link-text">NC State Profile</span>
+  </a>
+  <a href="https://orcid.org/0000-0002-2013-0334" class="about-link" rel="" target="">
+    <i class="bi bi-person-badge"></i>
+     <span class="about-link-text">ORCID</span>
+  </a>
   <a href="https://github.com/ccgoller" class="about-link" rel="" target="">
     <i class="bi bi-github"></i>
      <span class="about-link-text">GitHub</span>
@@ -461,15 +483,90 @@ ul.task-list li input[type="checkbox"] {
   </div>
   <div class="about-contents"><main class="content" id="quarto-document-content" tabindex="-1">
 
-
-<section id="carlos-c.-goller-ph.d." class="level2 unnumbered">
-<h2 class="unnumbered" data-anchor-id="carlos-c.-goller-ph.d.">Carlos C. Goller, Ph.D.&nbsp;</h2>
+<section id="about-this-workbook" class="level2 unnumbered">
+<h2 class="unnumbered" data-anchor-id="about-this-workbook">About This Workbook</h2>
+<p><strong>BSC 495: The Hidden World’s Code — A Hands-On Fungal Genomics Lab</strong> is an open educational laboratory workbook created at North Carolina State University. It guides undergraduate students from environmental fungal collection and isolation through DNA extraction, genome sequencing, assembly, and annotation, adapted from the Mycological Curriculum for Education and Discovery (Myco-Ed) Course-Based Undergraduate Research Experience (CURE) <span class="citation" data-cites="branco2025 mycoed2025">(<a href="references.html#ref-branco2025" role="doc-biblioref">Branco et al. 2025</a>; <a href="references.html#ref-mycoed2025" role="doc-biblioref">Honan et al. 2025</a>)</span>.</p>
+</section>
+<section id="contact-information" class="level2 unnumbered">
+<h2 class="unnumbered" data-anchor-id="contact-information">Contact Information</h2>
+<div class="about-info-card">
+<ul>
+<li><strong>Instructor &amp; Author:</strong> Carlos C. Goller, Ph.D., Teaching Professor, Department of Biological Sciences, North Carolina State University</li>
+<li><strong>Office:</strong> David Clark Labs 132, Raleigh, NC</li>
+<li><strong>Email:</strong> <a href="mailto:ccgoller@ncsu.edu">ccgoller@ncsu.edu</a></li>
+<li><strong>Phone:</strong> <a href="tel:+19195133311">919-513-3311</a></li>
+<li><strong>NC State Faculty Profile:</strong> <a href="https://bio.sciences.ncsu.edu/people/ccgoller/">bio.sciences.ncsu.edu/people/ccgoller</a></li>
+<li><strong>Personal Website:</strong> <a href="https://ccgoller.com/">ccgoller.com</a></li>
+<li><strong>ORCID:</strong> <a href="https://orcid.org/0000-0002-2013-0334">0000-0002-2013-0334</a></li>
+<li><strong>Course GitHub Organization:</strong> <a href="https://github.com/BSC495-HWC">github.com/BSC495-HWC</a></li>
+<li><strong>Workbook Source &amp; Feedback:</strong> <a href="https://github.com/ccgoller/bsc495workbook">github.com/ccgoller/bsc495workbook</a> (<a href="https://github.com/ccgoller/bsc495workbook/issues">Report an issue or suggest an edit</a>)</li>
+</ul>
+</div>
+</section>
+<section id="open-license-creative-commons" class="level2 unnumbered">
+<h2 class="unnumbered" data-anchor-id="open-license-creative-commons">Open License (Creative Commons)</h2>
+<div class="about-license-card">
+<p class="cc-license-header">
+  <span class="cc-license-badge" aria-hidden="true">CC BY 4.0</span>
+  <strong>Creative Commons Attribution 4.0 International License</strong>
+</p>
+<p>Except where otherwise noted, <em>BSC 495: The Hidden World’s Code — A Hands-On Fungal Genomics Lab</em> by Carlos C. Goller is licensed under a <a href="https://creativecommons.org/licenses/by/4.0/">Creative Commons Attribution 4.0 International License (CC BY 4.0)</a>.</p>
+<p>Under this license, you are free to:</p>
+<ul>
+<li><strong>Share</strong> — copy and redistribute the material in any medium or format for any purpose, even commercially.</li>
+<li><strong>Adapt</strong> — remix, transform, and build upon the material for any purpose, even commercially.</li>
+</ul>
+<p>Under the following terms:</p>
+<ul>
+<li><strong>Attribution</strong> — You must give appropriate credit, provide a link to the <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0 license</a>, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.</li>
+</ul>
+<p><em>Attribution &amp; scope note:</em> This workbook adapts laboratory protocols and conceptual frameworks from the Myco-Ed CURE <span class="citation" data-cites="branco2025 mycoed2025">(<a href="references.html#ref-branco2025" role="doc-biblioref">Branco et al. 2025</a>; <a href="references.html#ref-mycoed2025" role="doc-biblioref">Honan et al. 2025</a>)</span>. Third-party figures, logos, institutional marks, and linked external protocols retain their respective licenses and attributions.</p>
+</div>
+</section>
+<section id="suggested-citation" class="level2 unnumbered">
+<h2 class="unnumbered" data-anchor-id="suggested-citation">Suggested Citation</h2>
+<div class="about-citation-box">
+<p>If you use, adapt, or reference this workbook in your teaching, research, or documentation, please cite it using one of the formats below.</p>
+<div class="about-citation-item">
+  <h3>APA (7th Edition)</h3>
+  <blockquote class="citation-block blockquote" id="citation-apa">Goller, C. C. (2026). <em>BSC 495: The Hidden World's Code: A Hands-On Fungal Genomics Lab</em>. North Carolina State University. <a href="https://ccgoller.github.io/bsc495workbook/">https://ccgoller.github.io/bsc495workbook/</a> (Licensed under CC BY 4.0)</blockquote>
+  <div class="citation-actions">
+    <button type="button" class="citation-copy-btn" data-copy-citation="citation-apa" data-citation-label="APA citation"><i class="bi bi-clipboard" aria-hidden="true"></i><span>Copy APA</span></button>
+  </div>
+</div>
+<div class="about-citation-item">
+  <h3>MLA (9th Edition)</h3>
+  <blockquote class="citation-block blockquote" id="citation-mla">Goller, Carlos C. <em>BSC 495: The Hidden World's Code: A Hands-On Fungal Genomics Lab</em>. North Carolina State University, 2026, <a href="https://ccgoller.github.io/bsc495workbook/">https://ccgoller.github.io/bsc495workbook/</a>. Licensed under CC BY 4.0.</blockquote>
+  <div class="citation-actions">
+    <button type="button" class="citation-copy-btn" data-copy-citation="citation-mla" data-citation-label="MLA citation"><i class="bi bi-clipboard" aria-hidden="true"></i><span>Copy MLA</span></button>
+  </div>
+</div>
+<div class="about-citation-item">
+  <h3>BibTeX</h3>
+  <pre class="citation-block citation-bibtex" id="citation-bibtex"><code>@book{goller2026bsc495,
+  author    = {Goller, Carlos C.},
+  title     = {{BSC 495}: The Hidden World's Code: A Hands-On Fungal Genomics Lab},
+  publisher = {North Carolina State University},
+  year      = {2026},
+  url       = {https://ccgoller.github.io/bsc495workbook/},
+  note      = {Open Educational Resource licensed under CC BY 4.0}
+}</code></pre>
+  <div class="citation-actions">
+    <button type="button" class="citation-copy-btn" data-copy-citation="citation-bibtex" data-citation-label="BibTeX citation"><i class="bi bi-clipboard" aria-hidden="true"></i><span>Copy BibTeX</span></button>
+  </div>
+</div>
+<span id="citation-copy-status" class="citation-copy-status" role="status" aria-live="polite"></span>
+<p>Educators and researchers who adopt or adapt this lab curriculum are also encouraged to cite the foundational Myco-Ed publication <span class="citation" data-cites="branco2025">(<a href="references.html#ref-branco2025" role="doc-biblioref">Branco et al. 2025</a>)</span> and protocols booklet <span class="citation" data-cites="mycoed2025">(<a href="references.html#ref-mycoed2025" role="doc-biblioref">Honan et al. 2025</a>)</span>.</p>
+</div>
+</section>
+<section id="about-the-author" class="level2 unnumbered">
+<h2 class="unnumbered" data-anchor-id="about-the-author">About the Author</h2>
 <p>Carlos C. Goller, Ph.D.&nbsp;is a Teaching Professor at North Carolina State University in Raleigh, NC. He teaches microbiology, life sciences, public health, and other fun courses as a faculty member of the Department of Biological Sciences. When not learning about <em>Delftia acidovorans</em> or code, Carlos enjoys spending time with his family (Claire Gordy, also at NC State, Amada, and Aurelio) and playing with his dog Sunshine.</p>
 </section>
 <section id="education" class="level2 unnumbered">
 <h2 class="unnumbered" data-anchor-id="education">Education</h2>
 <ul>
-<li><strong>North Carolina State University, Raleigh, NC</strong> | Advisor: Dr.&nbsp;Sue Carson | Topic: Biotechnology Education and Curriculum Development</li>
+<li><strong>North Carolina State University, Raleigh, NC</strong> | Advisor: Dr.&nbsp;Sue Carson | Topic: Biotechnology Education and Curriculum Development | Postdoctoral Teaching Scholar (2012 – 2015)</li>
 <li><strong>Duke University Medical Center, Durham, NC</strong> | Advisor: Patrick C. Seed | Topic: Bacterial Pathogenesis and Anti-infective Screening | The Hartwell Foundation Postdoctoral Fellowship (September 2008 – July 2012)</li>
 <li><strong>Emory University, Atlanta, GA</strong> | Advisor: Tony Romeo | Topic: Bacterial Biofilm Formation and Regulation | Ph.D.&nbsp;in Microbiology and Molecular Genetics (August 2002 – September 2008)</li>
 <li><strong>Worcester Polytechnic Institute, Worcester, MA</strong> | B.S. in Biology and Biotechnology (August 1998 – May 2002)</li>
@@ -484,6 +581,14 @@ ul.task-list li input[type="checkbox"] {
 </ul>
 
 
+<div id="refs" class="references csl-bib-body hanging-indent" role="list" style="display: none">
+<div id="ref-branco2025" class="csl-entry" role="listitem">
+Branco, S., P. G. Avis, K. Barry, et al. 2025. <span>“<span>Myco-Ed</span>: Mycological Curriculum for Education and Discovery.”</span> <em>PLOS Pathogens</em> 21 (7): e1013303. <a href="https://doi.org/10.1371/journal.ppat.1013303">https://doi.org/10.1371/journal.ppat.1013303</a>.
+</div>
+<div id="ref-mycoed2025" class="csl-entry" role="listitem">
+Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Booklet</em>. Protocols.io. <a href="https://doi.org/10.17504/protocols.io.rm7vzqd5xvx1/v1">https://doi.org/10.17504/protocols.io.rm7vzqd5xvx1/v1</a>.
+</div>
+</div>
 </section>
 </main></div>
 </div>
@@ -1332,7 +1437,7 @@ ul.task-list li input[type="checkbox"] {
       '<div class="print-banner-text">' +
         '<p class="print-banner-course">NC State University &middot; BSC 495: The Hidden World\'s Code</p>' +
         '<p class="print-banner-title"></p>' +
-        '<p class="print-banner-meta">Adapted from the Myco-Ed Curriculum &middot; Carlos C. Goller, Ph.D. &middot; CC BY</p>' +
+        '<p class="print-banner-meta">Adapted from the Myco-Ed Curriculum &middot; Carlos C. Goller, Ph.D. &middot; CC BY 4.0</p>' +
       '</div>';
     banner.querySelector('.print-banner-title').textContent = titleText;
     main.insertBefore(banner, main.firstChild);
@@ -1567,6 +1672,83 @@ ul.task-list li input[type="checkbox"] {
     }
   }
 
+  /* ─── Copy-to-Clipboard for Suggested Citations ───────────────────────── */
+  function setupCitationCopy() {
+    var buttons = document.querySelectorAll('button[data-copy-citation]');
+    if (!buttons.length) return;
+    var statusEl = document.getElementById('citation-copy-status');
+
+    function fallbackCopy(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-9999px';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try {
+        ok = document.execCommand('copy');
+      } catch (_err) {
+        ok = false;
+      }
+      document.body.removeChild(ta);
+      return ok;
+    }
+
+    function announce(msg) {
+      if (!statusEl) return;
+      statusEl.textContent = '';
+      window.setTimeout(function () {
+        statusEl.textContent = msg;
+      }, 20);
+    }
+
+    buttons.forEach(function (btn) {
+      var labelSpan = btn.querySelector('span');
+      var iconEl = btn.querySelector('i.bi');
+      var originalText = labelSpan ? labelSpan.textContent : btn.textContent;
+      var originalIconClass = iconEl ? iconEl.className : '';
+      var resetTimer = null;
+
+      function markCopied(ok) {
+        var citationLabel = btn.getAttribute('data-citation-label') || 'Citation';
+        if (ok) {
+          if (labelSpan) labelSpan.textContent = 'Copied';
+          if (iconEl) iconEl.className = 'bi bi-check-lg';
+          btn.classList.add('is-copied');
+          announce(citationLabel + ' copied to clipboard.');
+        } else {
+          announce('Could not copy automatically. Please select and copy the ' + citationLabel + ' manually.');
+        }
+        if (resetTimer) window.clearTimeout(resetTimer);
+        resetTimer = window.setTimeout(function () {
+          if (labelSpan) labelSpan.textContent = originalText;
+          if (iconEl && originalIconClass) iconEl.className = originalIconClass;
+          btn.classList.remove('is-copied');
+        }, 2000);
+      }
+
+      btn.addEventListener('click', function () {
+        var targetId = btn.getAttribute('data-copy-citation');
+        var target = targetId ? document.getElementById(targetId) : null;
+        if (!target) return;
+        var text = (target.innerText || target.textContent || '').trim();
+        if (!text) return;
+
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          navigator.clipboard.writeText(text).then(
+            function () { markCopied(true); },
+            function () { markCopied(fallbackCopy(text)); }
+          );
+        } else {
+          markCopied(fallbackCopy(text));
+        }
+      });
+    });
+  }
+
   /* ─── Init ─────────────────────────────────────────────────────────────── */
   function init() {
     setupAccessibilityLandmarks();
@@ -1581,6 +1763,7 @@ ul.task-list li input[type="checkbox"] {
     setupBackToTop();
     setupScrollProgress();
     setupMediaReducedMotion();
+    setupCitationCopy();
   }
 
   if (document.readyState === 'loading') {
@@ -2123,7 +2306,7 @@ ul.task-list li input[type="checkbox"] {
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>CC BY, Carlos C. Goller | NC State University — BSC 495</p>
+<p><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Carlos C. Goller | NC State University — BSC 495</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
@@ -2131,7 +2314,12 @@ ul.task-list li input[type="checkbox"] {
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item">
-    <a class="nav-link active" href="./glossary.html" aria-current="page">
+    <a class="nav-link active" href="./about.html" aria-current="page">
+<p>About</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="./glossary.html">
 <p>Glossary</p>
 </a>
   </li>  

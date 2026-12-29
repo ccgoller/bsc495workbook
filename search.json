@@ -372,34 +372,78 @@
   {
     "objectID": "about.html",
     "href": "about.html",
-    "title": "About the Author",
+    "title": "About",
     "section": "",
-    "text": "Carlos C. Goller, Ph.D.\nCarlos C. Goller, Ph.D. is a Teaching Professor at North Carolina State University in Raleigh, NC. He teaches microbiology, life sciences, public health, and other fun courses as a faculty member of the Department of Biological Sciences. When not learning about Delftia acidovorans or code, Carlos enjoys spending time with his family (Claire Gordy, also at NC State, Amada, and Aurelio) and playing with his dog Sunshine.",
+    "text": "About This Workbook\nBSC 495: The Hidden World’s Code — A Hands-On Fungal Genomics Lab is an open educational laboratory workbook created at North Carolina State University. It guides undergraduate students from environmental fungal collection and isolation through DNA extraction, genome sequencing, assembly, and annotation, adapted from the Mycological Curriculum for Education and Discovery (Myco-Ed) Course-Based Undergraduate Research Experience (CURE) (Branco et al. 2025; Honan et al. 2025).",
     "crumbs": [
       "Course Resources",
-      "<span class='chapter-number'>1</span>  <span class='chapter-title'>About the Author</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>About</span>"
+    ]
+  },
+  {
+    "objectID": "about.html#contact-information",
+    "href": "about.html#contact-information",
+    "title": "About",
+    "section": "Contact Information",
+    "text": "Contact Information\n\n\nInstructor & Author: Carlos C. Goller, Ph.D., Teaching Professor, Department of Biological Sciences, North Carolina State University\nOffice: David Clark Labs 132, Raleigh, NC\nEmail: ccgoller@ncsu.edu\nPhone: 919-513-3311\nNC State Faculty Profile: bio.sciences.ncsu.edu/people/ccgoller\nPersonal Website: ccgoller.com\nORCID: 0000-0002-2013-0334\nCourse GitHub Organization: github.com/BSC495-HWC\nWorkbook Source & Feedback: github.com/ccgoller/bsc495workbook (Report an issue or suggest an edit)",
+    "crumbs": [
+      "Course Resources",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>About</span>"
+    ]
+  },
+  {
+    "objectID": "about.html#open-license-creative-commons",
+    "href": "about.html#open-license-creative-commons",
+    "title": "About",
+    "section": "Open License (Creative Commons)",
+    "text": "Open License (Creative Commons)\n\n\n  CC BY 4.0\n  Creative Commons Attribution 4.0 International License\n\nExcept where otherwise noted, BSC 495: The Hidden World’s Code — A Hands-On Fungal Genomics Lab by Carlos C. Goller is licensed under a Creative Commons Attribution 4.0 International License (CC BY 4.0).\nUnder this license, you are free to:\n\nShare — copy and redistribute the material in any medium or format for any purpose, even commercially.\nAdapt — remix, transform, and build upon the material for any purpose, even commercially.\n\nUnder the following terms:\n\nAttribution — You must give appropriate credit, provide a link to the CC BY 4.0 license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.\n\nAttribution & scope note: This workbook adapts laboratory protocols and conceptual frameworks from the Myco-Ed CURE (Branco et al. 2025; Honan et al. 2025). Third-party figures, logos, institutional marks, and linked external protocols retain their respective licenses and attributions.",
+    "crumbs": [
+      "Course Resources",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>About</span>"
+    ]
+  },
+  {
+    "objectID": "about.html#suggested-citation",
+    "href": "about.html#suggested-citation",
+    "title": "About",
+    "section": "Suggested Citation",
+    "text": "Suggested Citation\n\nIf you use, adapt, or reference this workbook in your teaching, research, or documentation, please cite it using one of the formats below.\n\n  APA (7th Edition)\n  Goller, C. C. (2026). BSC 495: The Hidden World's Code: A Hands-On Fungal Genomics Lab. North Carolina State University. https://ccgoller.github.io/bsc495workbook/ (Licensed under CC BY 4.0)\n  \n    Copy APA\n  \n\n\n  MLA (9th Edition)\n  Goller, Carlos C. BSC 495: The Hidden World's Code: A Hands-On Fungal Genomics Lab. North Carolina State University, 2026, https://ccgoller.github.io/bsc495workbook/. Licensed under CC BY 4.0.\n  \n    Copy MLA\n  \n\n\n  BibTeX\n  @book{goller2026bsc495,\n  author    = {Goller, Carlos C.},\n  title     = {{BSC 495}: The Hidden World's Code: A Hands-On Fungal Genomics Lab},\n  publisher = {North Carolina State University},\n  year      = {2026},\n  url       = {https://ccgoller.github.io/bsc495workbook/},\n  note      = {Open Educational Resource licensed under CC BY 4.0}\n}\n  \n    Copy BibTeX\n  \n\n\nEducators and researchers who adopt or adapt this lab curriculum are also encouraged to cite the foundational Myco-Ed publication (Branco et al. 2025) and protocols booklet (Honan et al. 2025).",
+    "crumbs": [
+      "Course Resources",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>About</span>"
+    ]
+  },
+  {
+    "objectID": "about.html#about-the-author",
+    "href": "about.html#about-the-author",
+    "title": "About",
+    "section": "About the Author",
+    "text": "About the Author\nCarlos C. Goller, Ph.D. is a Teaching Professor at North Carolina State University in Raleigh, NC. He teaches microbiology, life sciences, public health, and other fun courses as a faculty member of the Department of Biological Sciences. When not learning about Delftia acidovorans or code, Carlos enjoys spending time with his family (Claire Gordy, also at NC State, Amada, and Aurelio) and playing with his dog Sunshine.",
+    "crumbs": [
+      "Course Resources",
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>About</span>"
     ]
   },
   {
     "objectID": "about.html#education",
     "href": "about.html#education",
-    "title": "About the Author",
+    "title": "About",
     "section": "Education",
-    "text": "Education\n\nNorth Carolina State University, Raleigh, NC | Advisor: Dr. Sue Carson | Topic: Biotechnology Education and Curriculum Development\nDuke University Medical Center, Durham, NC | Advisor: Patrick C. Seed | Topic: Bacterial Pathogenesis and Anti-infective Screening | The Hartwell Foundation Postdoctoral Fellowship (September 2008 – July 2012)\nEmory University, Atlanta, GA | Advisor: Tony Romeo | Topic: Bacterial Biofilm Formation and Regulation | Ph.D. in Microbiology and Molecular Genetics (August 2002 – September 2008)\nWorcester Polytechnic Institute, Worcester, MA | B.S. in Biology and Biotechnology (August 1998 – May 2002)",
+    "text": "Education\n\nNorth Carolina State University, Raleigh, NC | Advisor: Dr. Sue Carson | Topic: Biotechnology Education and Curriculum Development | Postdoctoral Teaching Scholar (2012 – 2015)\nDuke University Medical Center, Durham, NC | Advisor: Patrick C. Seed | Topic: Bacterial Pathogenesis and Anti-infective Screening | The Hartwell Foundation Postdoctoral Fellowship (September 2008 – July 2012)\nEmory University, Atlanta, GA | Advisor: Tony Romeo | Topic: Bacterial Biofilm Formation and Regulation | Ph.D. in Microbiology and Molecular Genetics (August 2002 – September 2008)\nWorcester Polytechnic Institute, Worcester, MA | B.S. in Biology and Biotechnology (August 1998 – May 2002)",
     "crumbs": [
       "Course Resources",
-      "<span class='chapter-number'>1</span>  <span class='chapter-title'>About the Author</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>About</span>"
     ]
   },
   {
     "objectID": "about.html#experience",
     "href": "about.html#experience",
-    "title": "About the Author",
+    "title": "About",
     "section": "Experience",
-    "text": "Experience\n\nTeaching Professor | North Carolina State University Department of Biological Sciences | 2024 – Present\nAssociate Teaching Professor | North Carolina State University Department of Biological Sciences | 2019 – 2024\nAssistant Teaching Professor | North Carolina State University Department of Biological Sciences | 2015 – 2019",
+    "text": "Experience\n\nTeaching Professor | North Carolina State University Department of Biological Sciences | 2024 – Present\nAssociate Teaching Professor | North Carolina State University Department of Biological Sciences | 2019 – 2024\nAssistant Teaching Professor | North Carolina State University Department of Biological Sciences | 2015 – 2019\n\n\n\n\n\nBranco, S., P. G. Avis, K. Barry, et al. 2025. “Myco-Ed: Mycological Curriculum for Education and Discovery.” PLOS Pathogens 21 (7): e1013303. https://doi.org/10.1371/journal.ppat.1013303.\n\n\nHonan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. Myco-Ed Protocols Booklet. Protocols.io. https://doi.org/10.17504/protocols.io.rm7vzqd5xvx1/v1.",
     "crumbs": [
       "Course Resources",
-      "<span class='chapter-number'>1</span>  <span class='chapter-title'>About the Author</span>"
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>About</span>"
     ]
   },
   {

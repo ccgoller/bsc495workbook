@@ -71,9 +71,9 @@ div.csl-indent {
 <link href="site_libs/quarto-html/quarto-syntax-highlighting-a458ab7ecb5fe874abb54ddc106601a9.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d391105d17b20258d21f2af2f4a2ebd7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-08a2c60a55fb9da17cb8335ea79a27e7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-d391105d17b20258d21f2af2f4a2ebd7.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-3fc790cf9bc57d6ec8298d721186dac4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-d8306446b51a0bbef262f99ab7629595.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-3fc790cf9bc57d6ec8298d721186dac4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -424,7 +424,7 @@ div.csl-indent {
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
-  <a href="./about.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">About the Author</span></a>
+  <a href="./about.html" class="sidebar-item-text sidebar-link"><span class="chapter-title">About</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -1901,7 +1901,7 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
       '<div class="print-banner-text">' +
         '<p class="print-banner-course">NC State University &middot; BSC 495: The Hidden World\'s Code</p>' +
         '<p class="print-banner-title"></p>' +
-        '<p class="print-banner-meta">Adapted from the Myco-Ed Curriculum &middot; Carlos C. Goller, Ph.D. &middot; CC BY</p>' +
+        '<p class="print-banner-meta">Adapted from the Myco-Ed Curriculum &middot; Carlos C. Goller, Ph.D. &middot; CC BY 4.0</p>' +
       '</div>';
     banner.querySelector('.print-banner-title').textContent = titleText;
     main.insertBefore(banner, main.firstChild);
@@ -2136,6 +2136,83 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
     }
   }
 
+  /* ─── Copy-to-Clipboard for Suggested Citations ───────────────────────── */
+  function setupCitationCopy() {
+    var buttons = document.querySelectorAll('button[data-copy-citation]');
+    if (!buttons.length) return;
+    var statusEl = document.getElementById('citation-copy-status');
+
+    function fallbackCopy(text) {
+      var ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-9999px';
+      ta.style.left = '-9999px';
+      document.body.appendChild(ta);
+      ta.select();
+      var ok = false;
+      try {
+        ok = document.execCommand('copy');
+      } catch (_err) {
+        ok = false;
+      }
+      document.body.removeChild(ta);
+      return ok;
+    }
+
+    function announce(msg) {
+      if (!statusEl) return;
+      statusEl.textContent = '';
+      window.setTimeout(function () {
+        statusEl.textContent = msg;
+      }, 20);
+    }
+
+    buttons.forEach(function (btn) {
+      var labelSpan = btn.querySelector('span');
+      var iconEl = btn.querySelector('i.bi');
+      var originalText = labelSpan ? labelSpan.textContent : btn.textContent;
+      var originalIconClass = iconEl ? iconEl.className : '';
+      var resetTimer = null;
+
+      function markCopied(ok) {
+        var citationLabel = btn.getAttribute('data-citation-label') || 'Citation';
+        if (ok) {
+          if (labelSpan) labelSpan.textContent = 'Copied';
+          if (iconEl) iconEl.className = 'bi bi-check-lg';
+          btn.classList.add('is-copied');
+          announce(citationLabel + ' copied to clipboard.');
+        } else {
+          announce('Could not copy automatically. Please select and copy the ' + citationLabel + ' manually.');
+        }
+        if (resetTimer) window.clearTimeout(resetTimer);
+        resetTimer = window.setTimeout(function () {
+          if (labelSpan) labelSpan.textContent = originalText;
+          if (iconEl && originalIconClass) iconEl.className = originalIconClass;
+          btn.classList.remove('is-copied');
+        }, 2000);
+      }
+
+      btn.addEventListener('click', function () {
+        var targetId = btn.getAttribute('data-copy-citation');
+        var target = targetId ? document.getElementById(targetId) : null;
+        if (!target) return;
+        var text = (target.innerText || target.textContent || '').trim();
+        if (!text) return;
+
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+          navigator.clipboard.writeText(text).then(
+            function () { markCopied(true); },
+            function () { markCopied(fallbackCopy(text)); }
+          );
+        } else {
+          markCopied(fallbackCopy(text));
+        }
+      });
+    });
+  }
+
   /* ─── Init ─────────────────────────────────────────────────────────────── */
   function init() {
     setupAccessibilityLandmarks();
@@ -2150,6 +2227,7 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
     setupBackToTop();
     setupScrollProgress();
     setupMediaReducedMotion();
+    setupCitationCopy();
   }
 
   if (document.readyState === 'loading') {
@@ -2699,7 +2777,7 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>CC BY, Carlos C. Goller | NC State University — BSC 495</p>
+<p><a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a> · Carlos C. Goller | NC State University — BSC 495</p>
 </div>   
     <div class="nav-footer-center">
       &nbsp;
@@ -2707,7 +2785,12 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item">
-    <a class="nav-link active" href="./glossary.html" aria-current="page">
+    <a class="nav-link active" href="./about.html" aria-current="page">
+<p>About</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="./glossary.html">
 <p>Glossary</p>
 </a>
   </li>  
