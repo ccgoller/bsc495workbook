@@ -36,7 +36,7 @@ about:
 - **Email:** [ccgoller@ncsu.edu](mailto:ccgoller@ncsu.edu)
 - **Phone:** [919-513-3311](tel:+19195133311)
 - **NC State Faculty Profile:** [bio.sciences.ncsu.edu/people/ccgoller](https://bio.sciences.ncsu.edu/people/ccgoller/)
-- **Personal Website:** [ccgoller.com](https://ccgoller.com/)
+- **Personal Website:** [ccgoller.github.io/ccg](https://ccgoller.github.io/ccg/)
 - **ORCID:** [0000-0002-2013-0334](https://orcid.org/0000-0002-2013-0334)
 - **Course GitHub Organization:** [github.com/BSC495-HWC](https://github.com/BSC495-HWC)
 - **Workbook Source & Feedback:** [github.com/ccgoller/bsc495workbook](https://github.com/ccgoller/bsc495workbook) ([Report an issue or suggest an edit](https://github.com/ccgoller/bsc495workbook/issues))
