@@ -18,6 +18,7 @@ format:
     scrollable: false
     css: module-slides.css
     include-after-body: slides-a11y.html
+    html-math-method: mathml
     title-slide-attributes:
       data-background-color: "#4156A1"
 bibliography: references.bib
@@ -41,7 +42,7 @@ Module 5 prepares pure, dry fungal mycelium suitable for whole-genome sequencing
 
 - Whole-genome sequencing requires **clean, agar-free fungal biomass**
 - Sterile cellophane lets nutrients diffuse upward from **PDA** while keeping mycelium **physically separated** from the agar [@mycoed2025]
-- Prepared genomes are released openly on **MycoCosm** [@grigoriev2014] after **ITS** selection [@schoch2012]
+- **ITS** barcoding [@schoch2012] guides which isolates are submitted; genome data are shared on **MycoCosm** [@grigoriev2014]
 
 ::: {.callout-note}
 Use **39 g Potato Dextrose Agar (PDA) powder** per 1 L distilled water, autoclave at **121 °C / 15 psi for 15 min**, and pour ~8 mL per 60×15 mm dish.
@@ -80,11 +81,11 @@ Use **39 g Potato Dextrose Agar (PDA) powder** per 1 L distilled water, autoclav
 | **2. Sterilize tools** | Dip scalpel, forceps, and/or probe in alcohol, flame & cool |
 | **3. Harvest mycelium** | Peel or scrape fungal mat off cellophane *(avoid tearing disc)* |
 | **4. Load & open lid** | Place tissue in Eppendorf tube; leave **lid open** |
-| **5. Dry on silica gel** | Stand open tubes upright in sealed jar with silica desiccant (**4–10 days**) |
+| **5. Dry on silica gel** | Stand open tubes upright in sealed jar with silica desiccant (**5–10 days**) |
 | **6. Final mass & store** | Close lids, record dry weight (~1–2 g target), ready for **Module 6** |
 
 ::: {.callout-tip}
-For peeling demonstrations on stubborn mycelia, consult Figs. 1–3 and Videos 1–2 in the Myco-Ed Protocols Booklet [@mycoed2025].
+For peeling demonstrations on stubborn mycelia, consult Figs. 2–3 and Videos 1–2 in the Myco-Ed Protocols Booklet [@mycoed2025].
 :::
 
 

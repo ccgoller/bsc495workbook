@@ -18,6 +18,7 @@ format:
     scrollable: false
     css: module-slides.css
     include-after-body: slides-a11y.html
+    html-math-method: mathml
     title-slide-attributes:
       data-background-color: "#4156A1"
 bibliography: references.bib
@@ -59,7 +60,7 @@ The Internal Transcribed Spacer (**ITS**) region is the universal fungal DNA bar
 
 ## Rapid DNA Release & PCR Concept
 
-- **PCR** amplifies target DNA exponentially ($2^{25}$–$2^{35}$ copies) using thermostable *Taq* polymerase from *Thermus aquaticus* [@saiki1988]
+- **PCR** amplifies target DNA exponentially (in theory 2^25^ to 2^35^ copies over 25–35 cycles) with a thermostable polymerase — originally *Taq* from *Thermus aquaticus* [@saiki1988]; this protocol uses high-fidelity **Q5**
 - Quick heat lysis workflow:
   1. Scrape small amount of mycelium into **50 µL water**
   2. Heat at **95 °C for 10 min**, cool at **4 °C for 5 min**
@@ -74,7 +75,7 @@ The Internal Transcribed Spacer (**ITS**) region is the universal fungal DNA bar
 | ITS1f Forward Primer (10 µM stock) | 2.50 µL | 25.00 µL |
 | ITS4 Reverse Primer (10 µM stock) | 2.50 µL | 25.00 µL |
 | Nuclease-Free Water | 15.00 µL | 150.00 µL |
-| **Template DNA** *(added per tube)* | **5.00 µL** | — |
+| **Template DNA** *(added per tube)* | **5.00 µL** | Not in mastermix |
 
 Aliquot **45 µL** mastermix per 0.2 mL PCR tube, then add **5 µL** DNA template.
 
@@ -143,7 +144,7 @@ No band or multiple bands? Check primers, polymerase, template dilutions (inhibi
 
 ## Identifying Fungal Isolates via NCBI BLAST
 
-1. Open [NCBI BLAST](https://www.ncbi.nlm.nih.gov/) → **Nucleotide BLAST (`blastn`)** [@altschul1990]
+1. Open [NCBI](https://www.ncbi.nlm.nih.gov/) → **BLAST** → **Nucleotide BLAST (`blastn`)** [@altschul1990]
 2. Paste trimmed `.seq` / **FASTA** sequence (remove ambiguous **`N`** bases)
 3. Search **`nr`**, then refine with **Fungi ITS type & reference material** [@schoch2014]
 4. Record in your spreadsheet **and iNaturalist**:

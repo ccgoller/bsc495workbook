@@ -15,6 +15,18 @@
       });
     }
 
+    // Reveal keeps neighbouring slides rendered (only transparent / off-canvas), so their
+    // links stay in the Tab order. Make every slide that is not on screen inert.
+    function syncInertSlides() {
+      var printing = window.location.search.includes('print-pdf');
+      var overview =
+        window.Reveal && typeof window.Reveal.isOverview === 'function' && window.Reveal.isOverview();
+      var initialised = !!document.querySelector('.reveal .slides section.present');
+      document.querySelectorAll('.reveal .slides section').forEach(function (sec) {
+        sec.inert = initialised && !printing && !overview && !sec.classList.contains('present');
+      });
+    }
+
     function enhanceSlidesAccessibility() {
       // Ensure brand logo has meaningful alternative text
       document.querySelectorAll('img.slide-logo').forEach(function (img) {
@@ -32,6 +44,10 @@
       document.querySelectorAll('.slide-menu-panel').forEach(function (panel) {
         if (!panel.hasAttribute('tabindex')) {
           panel.setAttribute('tabindex', '0');
+        }
+        // aria-label is only valid on an element with a role
+        if (!panel.getAttribute('role')) {
+          panel.setAttribute('role', 'region');
         }
         if (!panel.getAttribute('aria-label')) {
           panel.setAttribute('aria-label', 'Slide navigation menu');
@@ -70,11 +86,19 @@
         revealEl.setAttribute('aria-label', document.title || 'Module presentation slides');
       }
 
+      // Announce "Slide 3 / 14" rather than a bare "3 / 14"; a hidden prefix keeps the
+      // visible text inside the accessible name (WCAG 2.5.3 Label in Name).
       document.querySelectorAll('.reveal .slide-number a').forEach(function (a) {
-        if (!a.hasAttribute('aria-label')) {
-          a.setAttribute('aria-label', 'Slide number');
+        a.removeAttribute('aria-label');
+        if (!a.querySelector('.sr-slide-prefix')) {
+          var prefix = document.createElement('span');
+          prefix.className = 'visually-hidden sr-slide-prefix';
+          prefix.textContent = 'Slide ';
+          a.insertBefore(prefix, a.firstChild);
         }
       });
+
+      syncInertSlides();
 
       // Ensure print-pdf mode disables animations and clones logo onto each page
       if (window.location.search.includes('print-pdf') && revealEl) {
@@ -115,7 +139,14 @@
           setTimeout(cloneLogosIntoPdfPages, 150);
         });
         window.Reveal.on('pdf-ready', cloneLogosIntoPdfPages);
-        window.Reveal.on('slidechanged', enhanceSlidesAccessibility);
+        // Reveal redraws the slide number after these events fire, so run again afterwards
+        var refresh = function () {
+          enhanceSlidesAccessibility();
+          setTimeout(enhanceSlidesAccessibility, 0);
+        };
+        window.Reveal.on('slidechanged', refresh);
+        window.Reveal.on('overviewshown', refresh);
+        window.Reveal.on('overviewhidden', refresh);
       }
       setTimeout(cloneLogosIntoPdfPages, 500);
     });

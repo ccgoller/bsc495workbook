@@ -264,7 +264,7 @@ Carlos C. Goller
 <li>Compute <strong>BLAST Score Ratio (BSR)</strong> <span class="citation" data-cites="rasko2005">(<a href="#/references" role="doc-biblioref" onclick="">Rasko et al. 2005</a>)</span>: <code>hit score ÷ self score</code></li>
 <li>Map top <strong>7 hits</strong> on the <strong>TREE</strong> tab:
 <ul>
-<li>Green = <code>1.0</code>, Orange = <code>≥ 0.7</code>, Red = <code>&lt; 0.7</code>, White = no support</li>
+<li>Node support colors: green = <code>1.0</code>, orange = <code>≥ 0.7</code>, red = <code>&lt; 0.7</code>, white = no support</li>
 <li>Found in <strong>3 separate clades</strong> → dispensable &amp; non-phylogenetic <em>(possible <strong>HGT</strong>!)</em></li>
 </ul></li>
 </ol>
@@ -304,13 +304,13 @@ Cambareri, E. B., M. J. Singer, and E. U. Selker. 1991. <span>“Recurrence of R
 Casselton, L. A., and N. S. Olesnicky. 1998. <span>“Molecular Genetics of Mating Recognition in Basidiomycete Fungi.”</span> <em>Microbiology and Molecular Biology Reviews</em> 62 (1): 55–70. <a href="https://doi.org/10.1128/mmbr.62.1.55-70.1998">https://doi.org/10.1128/mmbr.62.1.55-70.1998</a>.
 </div>
 <div id="ref-diez1990" class="csl-entry" role="listitem">
-Díez, B., S. Gutiérrez, J. L. Barredo, P. van Solingen, L. H. M. van der Voort, and J. F. Martín. 1990. <span>“The Cluster of Penicillin Biosynthetic Genes. Identification and Characterization of the <span class="nocase">pcbAB</span> Gene Encoding the <span><span class="math inline">\(\alpha\)</span></span>-Aminoadipyl-Cysteinyl-Valine Synthetase and Linkage to the <span class="nocase">pcbC</span> and <span class="nocase">penDE</span> Genes.”</span> <em>Journal of Biological Chemistry</em> 265 (27): 16358–65. <a href="https://pubmed.ncbi.nlm.nih.gov/2129535/">https://pubmed.ncbi.nlm.nih.gov/2129535/</a>.
+Díez, B., S. Gutiérrez, J. L. Barredo, P. van Solingen, L. H. M. van der Voort, and J. F. Martín. 1990. <span>“The Cluster of Penicillin Biosynthetic Genes. Identification and Characterization of the <span class="nocase">pcbAB</span> Gene Encoding the <span><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi>α</mi><annotation encoding="application/x-tex">\alpha</annotation></semantics></math></span>-Aminoadipyl-Cysteinyl-Valine Synthetase and Linkage to the <span class="nocase">pcbC</span> and <span class="nocase">penDE</span> Genes.”</span> <em>Journal of Biological Chemistry</em> 265 (27): 16358–65. <a href="https://pubmed.ncbi.nlm.nih.gov/2129535/">https://pubmed.ncbi.nlm.nih.gov/2129535/</a>.
 </div>
 <div id="ref-enright2002" class="csl-entry" role="listitem">
 Enright, A. J., S. Van Dongen, and C. A. Ouzounis. 2002. <span>“An Efficient Algorithm for Large-Scale Detection of Protein Families.”</span> <em>Nucleic Acids Research</em> 30 (7): 1575–84. <a href="https://doi.org/10.1093/nar/30.7.1575">https://doi.org/10.1093/nar/30.7.1575</a>.
 </div>
 <div id="ref-ferreira1998" class="csl-entry" role="listitem">
-Ferreira, A. V. B., Z. An, R. L. Metzenberg, and N. L. Glass. 1998. <span>“Characterization of Mat <span>A-2</span>, Mat <span>A-3</span> and <span class="nocase"><span class="math inline">\(\Delta\)</span>matA</span> Mating-Type Mutants of <span class="nocase">Neurospora crassa</span>.”</span> <em>Genetics</em> 148 (3): 1069–79. <a href="https://doi.org/10.1093/genetics/148.3.1069">https://doi.org/10.1093/genetics/148.3.1069</a>.
+Ferreira, A. V. B., Z. An, R. L. Metzenberg, and N. L. Glass. 1998. <span>“Characterization of Mat <span>A-2</span>, Mat <span>A-3</span> and <span class="nocase"><math display="inline" xmlns="http://www.w3.org/1998/Math/MathML"><semantics><mi mathvariant="normal">Δ</mi><annotation encoding="application/x-tex">\Delta</annotation></semantics></math>matA</span> Mating-Type Mutants of <span class="nocase">Neurospora crassa</span>.”</span> <em>Genetics</em> 148 (3): 1069–79. <a href="https://doi.org/10.1093/genetics/148.3.1069">https://doi.org/10.1093/genetics/148.3.1069</a>.
 </div>
 <div id="ref-fleming1929" class="csl-entry" role="listitem">
 Fleming, Alexander. 1929. <span>“On the Antibacterial Action of Cultures of a <span>Penicillium</span>, with Special Reference to Their Use in the Isolation of <span class="nocase">B. influenzae</span>.”</span> <em>British Journal of Experimental Pathology</em> 10 (3): 226–36.
@@ -374,7 +374,6 @@ Strieker, M., A. Tanović, and M. A. Marahiel. 2010. <span>“Nonribosomal Pepti
   <script src="module7-slides_files/libs/revealjs/plugin/notes/notes.js"></script>
   <script src="module7-slides_files/libs/revealjs/plugin/search/search.js"></script>
   <script src="module7-slides_files/libs/revealjs/plugin/zoom/zoom.js"></script>
-  <script src="module7-slides_files/libs/revealjs/plugin/math/math.js"></script>
   <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
 
   <script>
@@ -542,27 +541,9 @@ Strieker, M., A. Tanović, and M. A. Marahiel. 2010. <span>“Nonribosomal Pepti
         // Factor of the display size that should remain empty around the content
         margin: 0.1,
 
-        math: {
-          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
-          config: 'TeX-AMS_HTML-full',
-          tex2jax: {
-            inlineMath: [['\\(','\\)']],
-            displayMath: [['\\[','\\]']],
-            balanceBraces: true,
-            processEscapes: false,
-            processRefs: true,
-            processEnvironments: true,
-            preview: 'TeX',
-            skipTags: ['script','noscript','style','textarea','pre','code'],
-            ignoreClass: 'tex2jax_ignore',
-            processClass: 'tex2jax_process'
-          },
-        },
-
         // reveal.js plugins
         plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
 
-          RevealMath,
           RevealNotes,
           RevealSearch,
           RevealZoom
@@ -586,6 +567,18 @@ Strieker, M., A. Tanović, and M. A. Marahiel. 2010. <span>“Nonribosomal Pepti
           });
         }
 
+        // Reveal keeps neighbouring slides rendered (only transparent / off-canvas), so their
+        // links stay in the Tab order. Make every slide that is not on screen inert.
+        function syncInertSlides() {
+          var printing = window.location.search.includes('print-pdf');
+          var overview =
+            window.Reveal && typeof window.Reveal.isOverview === 'function' && window.Reveal.isOverview();
+          var initialised = !!document.querySelector('.reveal .slides section.present');
+          document.querySelectorAll('.reveal .slides section').forEach(function (sec) {
+            sec.inert = initialised && !printing && !overview && !sec.classList.contains('present');
+          });
+        }
+
         function enhanceSlidesAccessibility() {
           // Ensure brand logo has meaningful alternative text
           document.querySelectorAll('img.slide-logo').forEach(function (img) {
@@ -603,6 +596,10 @@ Strieker, M., A. Tanović, and M. A. Marahiel. 2010. <span>“Nonribosomal Pepti
           document.querySelectorAll('.slide-menu-panel').forEach(function (panel) {
             if (!panel.hasAttribute('tabindex')) {
               panel.setAttribute('tabindex', '0');
+            }
+            // aria-label is only valid on an element with a role
+            if (!panel.getAttribute('role')) {
+              panel.setAttribute('role', 'region');
             }
             if (!panel.getAttribute('aria-label')) {
               panel.setAttribute('aria-label', 'Slide navigation menu');
@@ -641,11 +638,19 @@ Strieker, M., A. Tanović, and M. A. Marahiel. 2010. <span>“Nonribosomal Pepti
             revealEl.setAttribute('aria-label', document.title || 'Module presentation slides');
           }
 
+          // Announce "Slide 3 / 14" rather than a bare "3 / 14"; a hidden prefix keeps the
+          // visible text inside the accessible name (WCAG 2.5.3 Label in Name).
           document.querySelectorAll('.reveal .slide-number a').forEach(function (a) {
-            if (!a.hasAttribute('aria-label')) {
-              a.setAttribute('aria-label', 'Slide number');
+            a.removeAttribute('aria-label');
+            if (!a.querySelector('.sr-slide-prefix')) {
+              var prefix = document.createElement('span');
+              prefix.className = 'visually-hidden sr-slide-prefix';
+              prefix.textContent = 'Slide ';
+              a.insertBefore(prefix, a.firstChild);
             }
           });
+
+          syncInertSlides();
 
           // Ensure print-pdf mode disables animations and clones logo onto each page
           if (window.location.search.includes('print-pdf') && revealEl) {
@@ -686,7 +691,14 @@ Strieker, M., A. Tanović, and M. A. Marahiel. 2010. <span>“Nonribosomal Pepti
               setTimeout(cloneLogosIntoPdfPages, 150);
             });
             window.Reveal.on('pdf-ready', cloneLogosIntoPdfPages);
-            window.Reveal.on('slidechanged', enhanceSlidesAccessibility);
+            // Reveal redraws the slide number after these events fire, so run again afterwards
+            var refresh = function () {
+              enhanceSlidesAccessibility();
+              setTimeout(enhanceSlidesAccessibility, 0);
+            };
+            window.Reveal.on('slidechanged', refresh);
+            window.Reveal.on('overviewshown', refresh);
+            window.Reveal.on('overviewhidden', refresh);
           }
           setTimeout(cloneLogosIntoPdfPages, 500);
         });

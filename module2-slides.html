@@ -196,7 +196,7 @@ Carlos C. Goller
 <ul>
 <li>Autoclave &amp; refrigerator (~4 °C)</li>
 <li>Incubators (4 °C, ~20 °C, 28 °C)</li>
-<li>Forceps &amp; scalpel <em>(metal handle)</em></li>
+<li>Forceps &amp; scalpel</li>
 <li>Ruler &amp; fine-tip Sharpie</li>
 </ul>
 </div></div>
@@ -288,11 +288,11 @@ Carlos C. Goller
 <h2>Emerging Fungal Hyphae</h2>
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="images/FungalHyphae.png" alt="Illustration showing pigmented brown and blue filamentous fungal hyphae growing outward from the cut edges of green leaf tissue placed on water agar." height="420"></p>
-<figcaption>Illustration showing pigmented brown and blue filamentous fungal hyphae growing outward from the cut edges of green leaf tissue placed on water agar.</figcaption>
+<p><img data-src="images/FungalHyphae.png" alt="Illustration showing pigmented brown and blue filamentous fungal hyphae growing outward from the cut edges of green leaf tissue placed on water agar." height="410"></p>
+<figcaption>Fungal hyphae emerging from green leaf tissue. Figure created with BioRender.com.</figcaption>
 </figure>
 </div>
-<p>Transfer emerging hyphae within <strong>1–3 days</strong> onto nutrient-rich <strong>PDA</strong> (one isolate per plate).</p>
+<p>Transfer hyphae to nutrient-rich <strong>PDA</strong> within <strong>1–3 days</strong> of emergence (one isolate per plate).</p>
 </section>
 <section id="part-i-subculturing-protocol" class="slide level2">
 <h2>Part I — Subculturing Protocol</h2>
@@ -306,7 +306,7 @@ Carlos C. Goller
 <tbody>
 <tr class="odd">
 <td>1</td>
-<td>Disinfect bench with 70% ethanol; minimize airflow</td>
+<td>Wear gloves; disinfect bench with 70% ethanol; minimize airflow</td>
 </tr>
 <tr class="even">
 <td>2</td>
@@ -314,7 +314,7 @@ Carlos C. Goller
 </tr>
 <tr class="odd">
 <td>3</td>
-<td>Flame-sterilize scalpel/punch and allow to cool</td>
+<td>Use a sterilized scalpel, forceps, and agar punch</td>
 </tr>
 <tr class="even">
 <td>4</td>
@@ -338,7 +338,7 @@ Carlos C. Goller
 <div class="quarto-figure quarto-figure-center">
 <figure>
 <p><img data-src="images/MeasureGrowthPDA.png" alt="Diagram of a PDA Petri dish divided by four intersecting lines into eight equal radial segments, showing ruler measurements in millimeters from the edge of the central agar plug to the advancing fungal colony margin." height="390"></p>
-<figcaption>Diagram of a PDA Petri dish divided by four intersecting lines into eight equal radial segments, showing ruler measurements in millimeters from the edge of the central agar plug to the advancing fungal colony margin.</figcaption>
+<figcaption>Measure growth along each of the eight segments, from the plug to the colony edge. Figure created with BioRender.com.</figcaption>
 </figure>
 </div>
 </div><div class="column" style="width:45%;">
@@ -366,7 +366,7 @@ Carlos C. Goller
 </tbody>
 </table>
 <ul>
-<li>Measure daily for <strong>7 days</strong></li>
+<li>Keep measuring for <strong>7 days</strong> from plating</li>
 <li>Plot growth rate (<strong>distance ÷ time</strong>)</li>
 <li>Photograph top &amp; bottom of plates</li>
 </ul>
@@ -423,7 +423,6 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
   <script src="module2-slides_files/libs/revealjs/plugin/notes/notes.js"></script>
   <script src="module2-slides_files/libs/revealjs/plugin/search/search.js"></script>
   <script src="module2-slides_files/libs/revealjs/plugin/zoom/zoom.js"></script>
-  <script src="module2-slides_files/libs/revealjs/plugin/math/math.js"></script>
   <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
 
   <script>
@@ -591,27 +590,9 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
         // Factor of the display size that should remain empty around the content
         margin: 0.1,
 
-        math: {
-          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
-          config: 'TeX-AMS_HTML-full',
-          tex2jax: {
-            inlineMath: [['\\(','\\)']],
-            displayMath: [['\\[','\\]']],
-            balanceBraces: true,
-            processEscapes: false,
-            processRefs: true,
-            processEnvironments: true,
-            preview: 'TeX',
-            skipTags: ['script','noscript','style','textarea','pre','code'],
-            ignoreClass: 'tex2jax_ignore',
-            processClass: 'tex2jax_process'
-          },
-        },
-
         // reveal.js plugins
         plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
 
-          RevealMath,
           RevealNotes,
           RevealSearch,
           RevealZoom
@@ -635,6 +616,18 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
           });
         }
 
+        // Reveal keeps neighbouring slides rendered (only transparent / off-canvas), so their
+        // links stay in the Tab order. Make every slide that is not on screen inert.
+        function syncInertSlides() {
+          var printing = window.location.search.includes('print-pdf');
+          var overview =
+            window.Reveal && typeof window.Reveal.isOverview === 'function' && window.Reveal.isOverview();
+          var initialised = !!document.querySelector('.reveal .slides section.present');
+          document.querySelectorAll('.reveal .slides section').forEach(function (sec) {
+            sec.inert = initialised && !printing && !overview && !sec.classList.contains('present');
+          });
+        }
+
         function enhanceSlidesAccessibility() {
           // Ensure brand logo has meaningful alternative text
           document.querySelectorAll('img.slide-logo').forEach(function (img) {
@@ -652,6 +645,10 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
           document.querySelectorAll('.slide-menu-panel').forEach(function (panel) {
             if (!panel.hasAttribute('tabindex')) {
               panel.setAttribute('tabindex', '0');
+            }
+            // aria-label is only valid on an element with a role
+            if (!panel.getAttribute('role')) {
+              panel.setAttribute('role', 'region');
             }
             if (!panel.getAttribute('aria-label')) {
               panel.setAttribute('aria-label', 'Slide navigation menu');
@@ -690,11 +687,19 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
             revealEl.setAttribute('aria-label', document.title || 'Module presentation slides');
           }
 
+          // Announce "Slide 3 / 14" rather than a bare "3 / 14"; a hidden prefix keeps the
+          // visible text inside the accessible name (WCAG 2.5.3 Label in Name).
           document.querySelectorAll('.reveal .slide-number a').forEach(function (a) {
-            if (!a.hasAttribute('aria-label')) {
-              a.setAttribute('aria-label', 'Slide number');
+            a.removeAttribute('aria-label');
+            if (!a.querySelector('.sr-slide-prefix')) {
+              var prefix = document.createElement('span');
+              prefix.className = 'visually-hidden sr-slide-prefix';
+              prefix.textContent = 'Slide ';
+              a.insertBefore(prefix, a.firstChild);
             }
           });
+
+          syncInertSlides();
 
           // Ensure print-pdf mode disables animations and clones logo onto each page
           if (window.location.search.includes('print-pdf') && revealEl) {
@@ -735,7 +740,14 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
               setTimeout(cloneLogosIntoPdfPages, 150);
             });
             window.Reveal.on('pdf-ready', cloneLogosIntoPdfPages);
-            window.Reveal.on('slidechanged', enhanceSlidesAccessibility);
+            // Reveal redraws the slide number after these events fire, so run again afterwards
+            var refresh = function () {
+              enhanceSlidesAccessibility();
+              setTimeout(enhanceSlidesAccessibility, 0);
+            };
+            window.Reveal.on('slidechanged', refresh);
+            window.Reveal.on('overviewshown', refresh);
+            window.Reveal.on('overviewhidden', refresh);
           }
           setTimeout(cloneLogosIntoPdfPages, 500);
         });

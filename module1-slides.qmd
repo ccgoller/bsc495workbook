@@ -18,6 +18,7 @@ format:
     scrollable: false
     css: module-slides.css
     include-after-body: slides-a11y.html
+    html-math-method: mathml
     title-slide-attributes:
       data-background-color: "#4156A1"
 bibliography: references.bib
@@ -154,7 +155,7 @@ Example: **`MycoEd_004_ABC_2c`**
 
 ## Inspecting Leaf Health & Pathologies
 
-![Diagram comparing healthy and diseased plant leaves of varied shapes and sizes, illustrating common pathologies including spots, blotches, lesions, yellowing, and rust-like pustules.](images/LeafPathologies.png){fig-alt="Diagram comparing healthy and diseased plant leaves of varied shapes and sizes, illustrating common pathologies including spots, blotches, lesions, yellowing, and rust-like pustules." fig-align="center" height="440"}
+![Leaves vary in shape and size; inspecting them can reveal pathologies and disease. Figure created with BioRender.com.](images/LeafPathologies.png){fig-alt="Diagram comparing healthy and diseased plant leaves of varied shapes and sizes, illustrating common pathologies including spots, blotches, lesions, yellowing, and rust-like pustules." fig-align="center" height="470"}
 
 
 ## Field Collection Protocol
@@ -169,7 +170,7 @@ Example: **`MycoEd_004_ABC_2c`**
 :::
 
 ::: {.column width="55%"}
-![Step-by-step illustration showing a collector placing one sampled leaf per labeled paper bag, with required metadata fields including sample ID, date, location, and host information.](images/LeafSampling.png){fig-alt="Step-by-step illustration showing a collector placing one sampled leaf per labeled paper bag, with required metadata fields including sample ID, date, location, and host information." fig-align="center" height="400"}
+![Collect one leaf per bag and complete each label. Figure created with BioRender.com.](images/LeafSampling.png){fig-alt="Step-by-step illustration showing a collector placing one sampled leaf per labeled paper bag, with required metadata fields including sample ID, date, location, and host information." fig-align="center" height="400"}
 :::
 
 ::::
@@ -177,7 +178,7 @@ Example: **`MycoEd_004_ABC_2c`**
 
 ## Labeling Water Agar Plates
 
-![Illustration of a large circular water agar Petri dish divided with marker lines into six equal pie-wedge sections labeled 1a through 1f for organizing individual leaf cuttings.](images/WaterAgar.png){fig-alt="Illustration of a large circular water agar Petri dish divided with marker lines into six equal pie-wedge sections labeled 1a through 1f for organizing individual leaf cuttings." fig-align="center" height="440"}
+![Divide each water agar plate into six labeled sections. Figure created with BioRender.com.](images/WaterAgar.png){fig-alt="Illustration of a large circular water agar Petri dish divided with marker lines into six equal pie-wedge sections labeled 1a through 1f for organizing individual leaf cuttings." fig-align="center" height="410"}
 
 Divide each of 3 water agar plates into **6 wedges** = **18 leaf cuttings** per student.
 
@@ -189,12 +190,12 @@ Divide each of 3 water agar plates into **6 wedges** = **18 leaf cuttings** per 
 3. Immerse in **10% bleach for 10 seconds** *(1 mL bleach + 500 mL cooled boiled water)*
 4. Rinse in **sterile water or 70% ethanol**; blot dry on Kimwipe
 5. Transfer up to **6 cuttings per water agar plate** with sterile forceps
-6. Seal with **Parafilm** and incubate in the dark (**room temp or 28 °C**) for **3–7 days**
+6. Seal with **Parafilm**; incubate in the dark at **room temperature** (or 28 °C) and check daily — expect growth in **3–7 days**
 
 
 ## Plating Leaf Discs on Water Agar
 
-![Illustration showing surface-sterilized leaf discs transferred with forceps into the six labeled wedge sections of a water agar Petri dish before sealing with Parafilm.](images/LeafSamplesWaterAgar.png){fig-alt="Illustration showing surface-sterilized leaf discs transferred with forceps into the six labeled wedge sections of a water agar Petri dish before sealing with Parafilm." fig-align="center" height="440"}
+![Place surface-sterilized, rinsed leaf samples in each labeled section. Figure created with BioRender.com.](images/LeafSamplesWaterAgar.png){fig-alt="Illustration showing surface-sterilized leaf discs transferred with forceps into the six labeled wedge sections of a water agar Petri dish before sealing with Parafilm." fig-align="center" height="470"}
 
 
 ## References

@@ -188,8 +188,8 @@ Carlos C. Goller
 <ul>
 <li>Suspend <strong>39 g PDA powder</strong> in 1 L distilled water</li>
 <li>Supplement with zinc sulfate to <strong>1 mM</strong> or <strong>10 mM Zn</strong> <em>(keep 0 mM control)</em></li>
-<li>Optional: add streptomycin (<strong>50 mg/L</strong>) after cooling</li>
 <li>Autoclave at <strong>121 Â°C / 15 psi, 15 min</strong></li>
+<li>Optional: add streptomycin (<strong>50 mg/L</strong>) once cooled, before pouring</li>
 </ul>
 </div><div class="column" style="width:50%;">
 <p><strong>Temperature Assay Plates</strong></p>
@@ -223,8 +223,8 @@ Carlos C. Goller
 <h2>Verify Pure Cultures First</h2>
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="images/ContinueMeasuringGrowthPDA.png" alt="Illustration showing follow-up colony growth measurements on a PDA Petri dish divided into eight radial segments from the central plug outward to the new colony perimeter." height="410"></p>
-<figcaption>Illustration showing follow-up colony growth measurements on a PDA Petri dish divided into eight radial segments from the central plug outward to the new colony perimeter.</figcaption>
+<p><img data-src="images/ContinueMeasuringGrowthPDA.png" alt="Illustration showing follow-up colony growth measurements on a PDA Petri dish divided into eight radial segments from the central plug outward to the new colony perimeter." height="370"></p>
+<figcaption>Measure new growth along each segment and image the plate from top and bottom. Figure created with BioRender.com.</figcaption>
 </figure>
 </div>
 <p>If a culture is mixed, subculture a <strong>0.5 cmÂ²</strong> margin piece onto fresh PDA + antibiotics before starting assays.</p>
@@ -237,8 +237,8 @@ Carlos C. Goller
 </ul>
 <div class="quarto-figure quarto-figure-center">
 <figure>
-<p><img data-src="images/ZnStressAssay.png" alt="Illustration showing extraction of three equal agar plugs from the margin of a pure fungal culture and transfer to the centers of 0 mM, 1 mM, and 10 mM zinc-supplemented PDA plates." height="350"></p>
-<figcaption>Illustration showing extraction of three equal agar plugs from the margin of a pure fungal culture and transfer to the centers of 0 mM, 1 mM, and 10 mM zinc-supplemented PDA plates.</figcaption>
+<p><img data-src="images/ZnStressAssay.png" alt="Illustration showing extraction of three equal agar plugs from the margin of a pure fungal culture and transfer to the centers of 0 mM, 1 mM, and 10 mM zinc-supplemented PDA plates." height="330"></p>
+<figcaption>Transfer three equal pieces of growth to the centers of the 0, 1, and 10 mM Zn plates. Figure created with BioRender.com.</figcaption>
 </figure>
 </div>
 </section>
@@ -269,7 +269,7 @@ Carlos C. Goller
 <div class="quarto-figure quarto-figure-center">
 <figure>
 <p><img data-src="images/FungalMicroscopy.png" alt="Illustration showing transfer of a small mycelial fragment taken 2 to 3 millimeters from the colony edge into a drop of BlueMount lactophenol cotton blue stain on a glass microscope slide, followed by gentle placement of a coverslip." height="400"></p>
-<figcaption>Illustration showing transfer of a small mycelial fragment taken 2 to 3 millimeters from the colony edge into a drop of BlueMount lactophenol cotton blue stain on a glass microscope slide, followed by gentle placement of a coverslip.</figcaption>
+<figcaption>Transfer growth to a drop of BlueMountâ„¢ and gently apply a coverslip. Figure created with BioRender.com.</figcaption>
 </figure>
 </div>
 </div></div>
@@ -339,7 +339,6 @@ Rodriguez, R. J., Jr. White J. F., A. E. Arnold, and R. S. Redman. 2009. <span>â
   <script src="module3-slides_files/libs/revealjs/plugin/notes/notes.js"></script>
   <script src="module3-slides_files/libs/revealjs/plugin/search/search.js"></script>
   <script src="module3-slides_files/libs/revealjs/plugin/zoom/zoom.js"></script>
-  <script src="module3-slides_files/libs/revealjs/plugin/math/math.js"></script>
   <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
 
   <script>
@@ -507,27 +506,9 @@ Rodriguez, R. J., Jr. White J. F., A. E. Arnold, and R. S. Redman. 2009. <span>â
         // Factor of the display size that should remain empty around the content
         margin: 0.1,
 
-        math: {
-          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
-          config: 'TeX-AMS_HTML-full',
-          tex2jax: {
-            inlineMath: [['\\(','\\)']],
-            displayMath: [['\\[','\\]']],
-            balanceBraces: true,
-            processEscapes: false,
-            processRefs: true,
-            processEnvironments: true,
-            preview: 'TeX',
-            skipTags: ['script','noscript','style','textarea','pre','code'],
-            ignoreClass: 'tex2jax_ignore',
-            processClass: 'tex2jax_process'
-          },
-        },
-
         // reveal.js plugins
         plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
 
-          RevealMath,
           RevealNotes,
           RevealSearch,
           RevealZoom
@@ -551,6 +532,18 @@ Rodriguez, R. J., Jr. White J. F., A. E. Arnold, and R. S. Redman. 2009. <span>â
           });
         }
 
+        // Reveal keeps neighbouring slides rendered (only transparent / off-canvas), so their
+        // links stay in the Tab order. Make every slide that is not on screen inert.
+        function syncInertSlides() {
+          var printing = window.location.search.includes('print-pdf');
+          var overview =
+            window.Reveal && typeof window.Reveal.isOverview === 'function' && window.Reveal.isOverview();
+          var initialised = !!document.querySelector('.reveal .slides section.present');
+          document.querySelectorAll('.reveal .slides section').forEach(function (sec) {
+            sec.inert = initialised && !printing && !overview && !sec.classList.contains('present');
+          });
+        }
+
         function enhanceSlidesAccessibility() {
           // Ensure brand logo has meaningful alternative text
           document.querySelectorAll('img.slide-logo').forEach(function (img) {
@@ -568,6 +561,10 @@ Rodriguez, R. J., Jr. White J. F., A. E. Arnold, and R. S. Redman. 2009. <span>â
           document.querySelectorAll('.slide-menu-panel').forEach(function (panel) {
             if (!panel.hasAttribute('tabindex')) {
               panel.setAttribute('tabindex', '0');
+            }
+            // aria-label is only valid on an element with a role
+            if (!panel.getAttribute('role')) {
+              panel.setAttribute('role', 'region');
             }
             if (!panel.getAttribute('aria-label')) {
               panel.setAttribute('aria-label', 'Slide navigation menu');
@@ -606,11 +603,19 @@ Rodriguez, R. J., Jr. White J. F., A. E. Arnold, and R. S. Redman. 2009. <span>â
             revealEl.setAttribute('aria-label', document.title || 'Module presentation slides');
           }
 
+          // Announce "Slide 3 / 14" rather than a bare "3 / 14"; a hidden prefix keeps the
+          // visible text inside the accessible name (WCAG 2.5.3 Label in Name).
           document.querySelectorAll('.reveal .slide-number a').forEach(function (a) {
-            if (!a.hasAttribute('aria-label')) {
-              a.setAttribute('aria-label', 'Slide number');
+            a.removeAttribute('aria-label');
+            if (!a.querySelector('.sr-slide-prefix')) {
+              var prefix = document.createElement('span');
+              prefix.className = 'visually-hidden sr-slide-prefix';
+              prefix.textContent = 'Slide ';
+              a.insertBefore(prefix, a.firstChild);
             }
           });
+
+          syncInertSlides();
 
           // Ensure print-pdf mode disables animations and clones logo onto each page
           if (window.location.search.includes('print-pdf') && revealEl) {
@@ -651,7 +656,14 @@ Rodriguez, R. J., Jr. White J. F., A. E. Arnold, and R. S. Redman. 2009. <span>â
               setTimeout(cloneLogosIntoPdfPages, 150);
             });
             window.Reveal.on('pdf-ready', cloneLogosIntoPdfPages);
-            window.Reveal.on('slidechanged', enhanceSlidesAccessibility);
+            // Reveal redraws the slide number after these events fire, so run again afterwards
+            var refresh = function () {
+              enhanceSlidesAccessibility();
+              setTimeout(enhanceSlidesAccessibility, 0);
+            };
+            window.Reveal.on('slidechanged', refresh);
+            window.Reveal.on('overviewshown', refresh);
+            window.Reveal.on('overviewhidden', refresh);
           }
           setTimeout(cloneLogosIntoPdfPages, 500);
         });
