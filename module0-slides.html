@@ -315,7 +315,7 @@ Carlos C. Goller
 <li>Scroll to the bottom and choose <strong>Traditional Project</strong></li>
 <li>Name the project with <strong>Institution, term/semester, and year</strong></li>
 <li>Set membership to <strong>Invite Only</strong> and optionally add logos &amp; observation fields</li>
-<li>Click <strong>Create</strong> and add Myco-Ed concierges (<code>Andrew_wilson</code>, <code>ahonan</code>)</li>
+<li>Click <strong>Create</strong>; optionally add the Myco-Ed concierges (<code>Andrew_wilson</code>, <code>ahonan</code>)</li>
 <li>Email Andrew Wilson (<code>andrew.wilson@BotanicGardens.org</code>) to join the umbrella project</li>
 </ol>
 <div class="callout callout-note callout-titled callout-style-default">
@@ -357,8 +357,8 @@ Carlos C. Goller
 <ul>
 <li>Create iNaturalist account &amp; Traditional Project</li>
 <li>Share project name and collect student IDs</li>
-<li>Invite students after Module 1.2 setup</li>
-<li>Assign observation fields for course credit</li>
+<li>Invite students once they complete Module 1.2</li>
+<li>Explain iNaturalist data-management expectations for course credit</li>
 </ul>
 </div><div class="column" style="width:50%;">
 <p><strong>Student Scholars</strong></p>
@@ -412,7 +412,6 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
   <script src="module0-slides_files/libs/revealjs/plugin/notes/notes.js"></script>
   <script src="module0-slides_files/libs/revealjs/plugin/search/search.js"></script>
   <script src="module0-slides_files/libs/revealjs/plugin/zoom/zoom.js"></script>
-  <script src="module0-slides_files/libs/revealjs/plugin/math/math.js"></script>
   <script>window.define = window.backupDefine; window.backupDefine = undefined;</script>
 
   <script>
@@ -580,27 +579,9 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
         // Factor of the display size that should remain empty around the content
         margin: 0.1,
 
-        math: {
-          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@2.7.9/MathJax.js',
-          config: 'TeX-AMS_HTML-full',
-          tex2jax: {
-            inlineMath: [['\\(','\\)']],
-            displayMath: [['\\[','\\]']],
-            balanceBraces: true,
-            processEscapes: false,
-            processRefs: true,
-            processEnvironments: true,
-            preview: 'TeX',
-            skipTags: ['script','noscript','style','textarea','pre','code'],
-            ignoreClass: 'tex2jax_ignore',
-            processClass: 'tex2jax_process'
-          },
-        },
-
         // reveal.js plugins
         plugins: [QuartoLineHighlight, PdfExport, RevealMenu, QuartoSupport,
 
-          RevealMath,
           RevealNotes,
           RevealSearch,
           RevealZoom
@@ -624,6 +605,18 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
           });
         }
 
+        // Reveal keeps neighbouring slides rendered (only transparent / off-canvas), so their
+        // links stay in the Tab order. Make every slide that is not on screen inert.
+        function syncInertSlides() {
+          var printing = window.location.search.includes('print-pdf');
+          var overview =
+            window.Reveal && typeof window.Reveal.isOverview === 'function' && window.Reveal.isOverview();
+          var initialised = !!document.querySelector('.reveal .slides section.present');
+          document.querySelectorAll('.reveal .slides section').forEach(function (sec) {
+            sec.inert = initialised && !printing && !overview && !sec.classList.contains('present');
+          });
+        }
+
         function enhanceSlidesAccessibility() {
           // Ensure brand logo has meaningful alternative text
           document.querySelectorAll('img.slide-logo').forEach(function (img) {
@@ -641,6 +634,10 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
           document.querySelectorAll('.slide-menu-panel').forEach(function (panel) {
             if (!panel.hasAttribute('tabindex')) {
               panel.setAttribute('tabindex', '0');
+            }
+            // aria-label is only valid on an element with a role
+            if (!panel.getAttribute('role')) {
+              panel.setAttribute('role', 'region');
             }
             if (!panel.getAttribute('aria-label')) {
               panel.setAttribute('aria-label', 'Slide navigation menu');
@@ -679,11 +676,19 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
             revealEl.setAttribute('aria-label', document.title || 'Module presentation slides');
           }
 
+          // Announce "Slide 3 / 14" rather than a bare "3 / 14"; a hidden prefix keeps the
+          // visible text inside the accessible name (WCAG 2.5.3 Label in Name).
           document.querySelectorAll('.reveal .slide-number a').forEach(function (a) {
-            if (!a.hasAttribute('aria-label')) {
-              a.setAttribute('aria-label', 'Slide number');
+            a.removeAttribute('aria-label');
+            if (!a.querySelector('.sr-slide-prefix')) {
+              var prefix = document.createElement('span');
+              prefix.className = 'visually-hidden sr-slide-prefix';
+              prefix.textContent = 'Slide ';
+              a.insertBefore(prefix, a.firstChild);
             }
           });
+
+          syncInertSlides();
 
           // Ensure print-pdf mode disables animations and clones logo onto each page
           if (window.location.search.includes('print-pdf') && revealEl) {
@@ -724,7 +729,14 @@ Honan, Amy, Andrew Wilson, Gerald Cobian, et al. 2025. <em>Myco-Ed Protocols Boo
               setTimeout(cloneLogosIntoPdfPages, 150);
             });
             window.Reveal.on('pdf-ready', cloneLogosIntoPdfPages);
-            window.Reveal.on('slidechanged', enhanceSlidesAccessibility);
+            // Reveal redraws the slide number after these events fire, so run again afterwards
+            var refresh = function () {
+              enhanceSlidesAccessibility();
+              setTimeout(enhanceSlidesAccessibility, 0);
+            };
+            window.Reveal.on('slidechanged', refresh);
+            window.Reveal.on('overviewshown', refresh);
+            window.Reveal.on('overviewhidden', refresh);
           }
           setTimeout(cloneLogosIntoPdfPages, 500);
         });

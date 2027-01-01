@@ -18,6 +18,7 @@ format:
     scrollable: false
     css: module-slides.css
     include-after-body: slides-a11y.html
+    html-math-method: mathml
     title-slide-attributes:
       data-background-color: "#4156A1"
 bibliography: references.bib
@@ -128,7 +129,7 @@ Each course creates a **Traditional Project** (not Collection or Umbrella) set t
 2. Scroll to the bottom and choose **Traditional Project**
 3. Name the project with **Institution, term/semester, and year**
 4. Set membership to **Invite Only** and optionally add logos & observation fields
-5. Click **Create** and add Myco-Ed concierges (`Andrew_wilson`, `ahonan`)
+5. Click **Create**; optionally add the Myco-Ed concierges (`Andrew_wilson`, `ahonan`)
 6. Email Andrew Wilson (`andrew.wilson@BotanicGardens.org`) to join the umbrella project
 
 ::: {.callout-note}
@@ -160,8 +161,8 @@ Need help unlocking Traditional Projects? Contact **Amy Honan** (`amy.honan@oreg
 
 - Create iNaturalist account & Traditional Project
 - Share project name and collect student IDs
-- Invite students after Module 1.2 setup
-- Assign observation fields for course credit
+- Invite students once they complete Module 1.2
+- Explain iNaturalist data-management expectations for course credit
 :::
 
 ::: {.column width="50%"}

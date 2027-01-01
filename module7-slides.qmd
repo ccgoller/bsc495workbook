@@ -18,6 +18,7 @@ format:
     scrollable: false
     css: module-slides.css
     include-after-body: slides-a11y.html
+    html-math-method: mathml
     title-slide-attributes:
       data-background-color: "#4156A1"
 bibliography: references.bib
@@ -80,7 +81,7 @@ In *P. chrysogenum* / *P. rubens*, the penicillin BGC contains **`pcbAB`**, **`p
 3. Run `blastp` [@altschul1990] across **70+ genomes** in [`Penicillium` PhyloGroup](https://mycocosm.jgi.doe.gov/Penicillium)
 4. Compute **BLAST Score Ratio (BSR)** [@rasko2005]: `hit score ÷ self score`
 5. Map top **7 hits** on the **TREE** tab:
-   - Green = `1.0`, Orange = `≥ 0.7`, Red = `< 0.7`, White = no support
+   - Node support colors: green = `1.0`, orange = `≥ 0.7`, red = `< 0.7`, white = no support
    - Found in **3 separate clades** → dispensable & non-phylogenetic *(possible **HGT**!)*
 
 

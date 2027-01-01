@@ -18,6 +18,7 @@ format:
     scrollable: false
     css: module-slides.css
     include-after-body: slides-a11y.html
+    html-math-method: mathml
     title-slide-attributes:
       data-background-color: "#4156A1"
 bibliography: references.bib
@@ -40,7 +41,7 @@ Module 6 outlines the **Myco-Ed Sample Submission SOP** [@branco2025; @mycoed202
 
 1. Create a **JGI Single Sign-On** account
 2. Email **live-tissue photos** before collection to `JTALAG@email.arizona.edu` and `kwbarry@lbl.gov`
-3. Make a copy of the **Myco-Ed Metadata Form** → rename `[University][Instructor][MycoEd Metadata][Date]`
+3. Make a copy of the **Myco-Ed Metadata Form** → rename `[University][Instructor Last Name][MycoEd Metadata][Date]`
 4. Fill in course header: instructor, institution, ship date, proposal **`DS 509937`**
 5. Complete **one row per tube** — use naming convention:
    `[University][Plant][Plant tissue] Metagenome [Sample ID]`
@@ -68,12 +69,12 @@ Leave **gray columns (`B`, `D`)** for JGI and **yellow columns (`X`–`AF`)** fo
 **Shipping Packet**
 
 - Include **landscape printout** of metadata form inside box
-- Ship to:
-  > Jayson Talag  
-  > 1657 E. Helen St.  
-  > University of Arizona  
-  > Tucson, AZ 85721, USA  
-  > Ph: 520-626-9596
+- Ship to:  
+  Jayson Talag  
+  1657 E. Helen St.  
+  The University of Arizona  
+  Tucson, AZ 85721, United States  
+  Ph: 520-626-9596
 :::
 
 ::::

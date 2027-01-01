@@ -18,6 +18,7 @@ format:
     scrollable: false
     css: module-slides.css
     include-after-body: slides-a11y.html
+    html-math-method: mathml
     title-slide-attributes:
       data-background-color: "#4156A1"
 bibliography: references.bib
@@ -47,8 +48,8 @@ Module 3 evaluates how pure fungal endophyte isolates respond to environmental s
 
 - Suspend **39 g PDA powder** in 1 L distilled water
 - Supplement with zinc sulfate to **1 mM** or **10 mM Zn** *(keep 0 mM control)*
-- Optional: add streptomycin (**50 mg/L**) after cooling
 - Autoclave at **121 °C / 15 psi, 15 min**
+- Optional: add streptomycin (**50 mg/L**) once cooled, before pouring
 :::
 
 ::: {.column width="50%"}
@@ -74,7 +75,7 @@ Always work with *unknown* fungal isolates using aseptic technique, keep plates 
 
 ## Verify Pure Cultures First
 
-![Illustration showing follow-up colony growth measurements on a PDA Petri dish divided into eight radial segments from the central plug outward to the new colony perimeter.](images/ContinueMeasuringGrowthPDA.png){fig-alt="Illustration showing follow-up colony growth measurements on a PDA Petri dish divided into eight radial segments from the central plug outward to the new colony perimeter." fig-align="center" height="410"}
+![Measure new growth along each segment and image the plate from top and bottom. Figure created with BioRender.com.](images/ContinueMeasuringGrowthPDA.png){fig-alt="Illustration showing follow-up colony growth measurements on a PDA Petri dish divided into eight radial segments from the central plug outward to the new colony perimeter." fig-align="center" height="370"}
 
 If a culture is mixed, subculture a **0.5 cm²** margin piece onto fresh PDA + antibiotics before starting assays.
 
@@ -84,7 +85,7 @@ If a culture is mixed, subculture a **0.5 cm²** margin piece onto fresh PDA + a
 - Zinc is an essential trace element, but **elevated Zn becomes toxic** to fungi [@gadd2010]
 - Endophyte metal tolerance informs ecology, pollution resilience, and **phytoremediation** [@rodriguez2009; @gadd2010]
 
-![Illustration showing extraction of three equal agar plugs from the margin of a pure fungal culture and transfer to the centers of 0 mM, 1 mM, and 10 mM zinc-supplemented PDA plates.](images/ZnStressAssay.png){fig-alt="Illustration showing extraction of three equal agar plugs from the margin of a pure fungal culture and transfer to the centers of 0 mM, 1 mM, and 10 mM zinc-supplemented PDA plates." fig-align="center" height="350"}
+![Transfer three equal pieces of growth to the centers of the 0, 1, and 10 mM Zn plates. Figure created with BioRender.com.](images/ZnStressAssay.png){fig-alt="Illustration showing extraction of three equal agar plugs from the margin of a pure fungal culture and transfer to the centers of 0 mM, 1 mM, and 10 mM zinc-supplemented PDA plates." fig-align="center" height="330"}
 
 
 ## Part I — Zn Assay Procedure
@@ -112,7 +113,7 @@ If a culture is mixed, subculture a **0.5 cm²** margin piece onto fresh PDA + a
 :::
 
 ::: {.column width="55%"}
-![Illustration showing transfer of a small mycelial fragment taken 2 to 3 millimeters from the colony edge into a drop of BlueMount lactophenol cotton blue stain on a glass microscope slide, followed by gentle placement of a coverslip.](images/FungalMicroscopy.png){fig-alt="Illustration showing transfer of a small mycelial fragment taken 2 to 3 millimeters from the colony edge into a drop of BlueMount lactophenol cotton blue stain on a glass microscope slide, followed by gentle placement of a coverslip." fig-align="center" height="400"}
+![Transfer growth to a drop of BlueMount™ and gently apply a coverslip. Figure created with BioRender.com.](images/FungalMicroscopy.png){fig-alt="Illustration showing transfer of a small mycelial fragment taken 2 to 3 millimeters from the colony edge into a drop of BlueMount lactophenol cotton blue stain on a glass microscope slide, followed by gentle placement of a coverslip." fig-align="center" height="400"}
 :::
 
 ::::

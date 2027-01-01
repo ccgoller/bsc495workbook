@@ -18,6 +18,7 @@ format:
     scrollable: false
     css: module-slides.css
     include-after-body: slides-a11y.html
+    html-math-method: mathml
     title-slide-attributes:
       data-background-color: "#4156A1"
 bibliography: references.bib
@@ -56,7 +57,7 @@ Module 2 builds on Module 1 and covers:
 
 - Autoclave & refrigerator (~4 °C)
 - Incubators (4 °C, ~20 °C, 28 °C)
-- Forceps & scalpel *(metal handle)*
+- Forceps & scalpel
 - Ruler & fine-tip Sharpie
 :::
 
@@ -114,18 +115,18 @@ Place all used plates, gloves, and Kimwipes in **red biohazard bags**. Autoclave
 
 ## Emerging Fungal Hyphae
 
-![Illustration showing pigmented brown and blue filamentous fungal hyphae growing outward from the cut edges of green leaf tissue placed on water agar.](images/FungalHyphae.png){fig-alt="Illustration showing pigmented brown and blue filamentous fungal hyphae growing outward from the cut edges of green leaf tissue placed on water agar." fig-align="center" height="420"}
+![Fungal hyphae emerging from green leaf tissue. Figure created with BioRender.com.](images/FungalHyphae.png){fig-alt="Illustration showing pigmented brown and blue filamentous fungal hyphae growing outward from the cut edges of green leaf tissue placed on water agar." fig-align="center" height="410"}
 
-Transfer emerging hyphae within **1–3 days** onto nutrient-rich **PDA** (one isolate per plate).
+Transfer hyphae to nutrient-rich **PDA** within **1–3 days** of emergence (one isolate per plate).
 
 
 ## Part I — Subculturing Protocol
 
 | Step | Action |
 |---|---|
-| 1 | Disinfect bench with 70% ethanol; minimize airflow |
+| 1 | Wear gloves; disinfect bench with 70% ethanol; minimize airflow |
 | 2 | Label **bottom edge** of PDA plate with isolate ID & date |
-| 3 | Flame-sterilize scalpel/punch and allow to cool |
+| 3 | Use a sterilized scalpel, forceps, and agar punch |
 | 4 | Cut a small water agar **plug** containing target hyphae |
 | 5 | Keep lids hovering; place plug at center of PDA plate |
 | 6 | Close immediately and seal edge with **Parafilm** |
@@ -136,7 +137,7 @@ Transfer emerging hyphae within **1–3 days** onto nutrient-rich **PDA** (one i
 :::: {.columns}
 
 ::: {.column width="55%"}
-![Diagram of a PDA Petri dish divided by four intersecting lines into eight equal radial segments, showing ruler measurements in millimeters from the edge of the central agar plug to the advancing fungal colony margin.](images/MeasureGrowthPDA.png){fig-alt="Diagram of a PDA Petri dish divided by four intersecting lines into eight equal radial segments, showing ruler measurements in millimeters from the edge of the central agar plug to the advancing fungal colony margin." fig-align="center" height="390"}
+![Measure growth along each of the eight segments, from the plug to the colony edge. Figure created with BioRender.com.](images/MeasureGrowthPDA.png){fig-alt="Diagram of a PDA Petri dish divided by four intersecting lines into eight equal radial segments, showing ruler measurements in millimeters from the edge of the central agar plug to the advancing fungal colony margin." fig-align="center" height="390"}
 :::
 
 ::: {.column width="45%"}
@@ -148,7 +149,7 @@ Transfer emerging hyphae within **1–3 days** onto nutrient-rich **PDA** (one i
 | 5–8 | 3.1, 2.2, 2.6, 2.1 mm |
 | **Average** | **2.5 mm** |
 
-- Measure daily for **7 days**
+- Keep measuring for **7 days** from plating
 - Plot growth rate (**distance ÷ time**)
 - Photograph top & bottom of plates
 :::
