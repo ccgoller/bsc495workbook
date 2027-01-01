@@ -17,3 +17,8 @@ Thumbs.db
 *.log
 *.tex
 *.toc
+
+# Scratch / temporary output
+temp_output/
+logs.zip
+*.zip
