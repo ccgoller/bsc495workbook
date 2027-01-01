@@ -634,6 +634,12 @@ html.print-pdf .reveal .fragment {
   transform: none !important;
 }
 
+/* Reveal moves every slide into a .pdf-page; the emptied vertical-stack shells
+   would otherwise push the title slide down and spill a blank page into the PDF. */
+html.print-pdf .reveal .slides > section.stack:not(:has(section)) {
+  display: none !important;
+}
+
 html.print-pdf .reveal .pdf-page {
   overflow: hidden !important;
   -webkit-print-color-adjust: exact !important;
