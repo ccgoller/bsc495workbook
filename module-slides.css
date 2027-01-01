@@ -80,6 +80,13 @@
   border-top: 6px solid var(--brand-indigo);
 }
 
+/* A vertical stack only wraps its slides; without this reset every nested slide
+   gets a second top border and is inset by the stack's padding. */
+.reveal .slides > section.stack {
+  padding: 0 !important;
+  border-top: none;
+}
+
 .reveal .slides section#title-slide,
 .reveal .slides section.title-slide,
 .reveal .slides section[data-background-color="#4156A1"],
@@ -396,7 +403,7 @@
   top: auto !important;
   bottom: 14px !important;
   right: auto !important;
-  left: 16px !important;
+  left: 56px !important;
   width: auto !important;
   height: auto !important;
   z-index: 20;
@@ -486,6 +493,13 @@
   margin: 0.5em 0;
 }
 
+/* The theme offsets column children with side margins, which pushes a full-width
+   table past the column edge where it is clipped. */
+.reveal .slides .columns > .column:nth-child(n) > table {
+  margin-left: 0;
+  margin-right: 0;
+}
+
 .reveal table caption {
   caption-side: top;
   text-align: left;
@@ -566,20 +580,34 @@
 /* Citations and references slide */
 .reveal .citation a {
   color: var(--brand-indigo-dark);
-  text-decoration: none;
   font-weight: 500;
 }
 
+/* Quarto already renders the references slide with `.smaller` (0.7em), so this
+   resolves to 16px on the 1280x720 canvas instead of an unreadable 9px. */
 .reveal .references,
 .reveal #refs {
-  font-size: 0.52em;
+  font-size: 0.88em;
   line-height: 1.35;
+}
+
+/* Longer bibliographies flow into two columns so they still fit on one slide. */
+.reveal .references:has(.csl-entry:nth-child(6)) {
+  column-count: 2;
+  column-gap: 2.2rem;
+}
+
+.reveal .references:has(.csl-entry:nth-child(14)),
+.reveal #refs:has(.csl-entry:nth-child(14)) {
+  font-size: 0.76em;
 }
 
 .reveal .csl-entry {
   margin-bottom: 0.45em;
   padding-left: 1.4em;
   text-indent: -1.4em;
+  overflow-wrap: anywhere;
+  break-inside: avoid;
 }
 
 /* Slide entrance motion (screen only; disabled in reduced-motion and print/PDF) */
