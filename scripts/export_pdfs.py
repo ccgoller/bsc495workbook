@@ -4,10 +4,16 @@
 Serves `_book/` locally over an ephemeral localhost port and uses headless
 Chromium (via Playwright) so Google/local Roboto fonts, Bio-Indigo/Genomic
 Green backgrounds, logos, tables, and print CSS render accurately.
+
+PDFs are exported tagged (structure tree, document language, image alt text)
+with a heading outline. The export aborts if Roboto / Roboto Mono are not
+actually available to Chromium, rather than silently falling back to another
+font; pass `--allow-font-fallback` to override.
 """
 
 from __future__ import annotations
 
+import argparse
 import base64
 import functools
 import http.server
@@ -35,6 +41,29 @@ MODULES = [
     (6, "Sample Submission"),
     (7, "Genomic Analyses"),
 ]
+REQUIRED_FONTS = ["Roboto", "Roboto Mono"]
+
+# A family counts as available only if text set in it measures differently from
+# the generic fallbacks, i.e. the browser really resolved it (web or local font).
+MISSING_FONTS_JS = """async (families) => {
+    await document.fonts.ready;
+    const ctx = document.createElement('canvas').getContext('2d');
+    const sample = 'mmmmmmmmmmlliWQ@1';
+    const width = (font) => { ctx.font = font; return ctx.measureText(sample).width; };
+    const missing = [];
+    for (const family of families) {
+        try { await document.fonts.load(`72px "${family}"`); } catch (e) { /* measured below */ }
+        const resolved = ['serif', 'monospace'].some(
+            (generic) => width(`72px "${family}", ${generic}`) !== width(`72px ${generic}`)
+        );
+        if (!resolved) missing.push(family);
+    }
+    return missing;
+}"""
+
+
+class MissingFontError(RuntimeError):
+    pass
 
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):
@@ -88,6 +117,19 @@ def sync_assets_to_book() -> None:
             shutil.copytree(files_src, dst)
 
 
+def check_fonts(page, label: str, allow_fallback: bool) -> None:
+    missing = page.evaluate(MISSING_FONTS_JS, REQUIRED_FONTS)
+    if not missing:
+        return
+    message = (
+        f"{label}: {', '.join(missing)} not available to Chromium, so the PDF would use a fallback font. "
+        "Check network access to fonts.googleapis.com or install the fonts locally (e.g. `fonts-roboto`)."
+    )
+    if not allow_fallback:
+        raise MissingFontError(message)
+    print(f"   WARNING: {message}", file=sys.stderr)
+
+
 def build_header_template(num: int, title: str, logo_uri: str) -> str:
     logo_html = (
         f'<img src="{logo_uri}" alt="" style="height:20px;width:auto;margin-right:8px;vertical-align:middle;" />'
@@ -120,6 +162,14 @@ def build_footer_template() -> str:
 
 
 def main() -> int:
+    parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument(
+        "--allow-font-fallback",
+        action="store_true",
+        help="export even if Roboto / Roboto Mono cannot be loaded (PDFs will use a fallback font)",
+    )
+    args = parser.parse_args()
+
     sync_assets_to_book()
     PDF_DIR.mkdir(parents=True, exist_ok=True)
     book_pdf_dir = BOOK_DIR / "pdf"
@@ -173,7 +223,24 @@ def main() -> int:
                         });
                     }"""
                 )
+                # Reveal keeps non-current slides `hidden`/`aria-hidden` even though print-pdf
+                # shows them all, which would drop their content from the PDF tag tree.
+                # The per-page logo is announced once; its repeats are decorative.
+                page.evaluate(
+                    """() => {
+                        document.querySelectorAll('.reveal .pdf-page section').forEach(slide => {
+                            slide.removeAttribute('hidden');
+                            slide.removeAttribute('aria-hidden');
+                        });
+                        document.querySelectorAll('.reveal img.slide-logo').forEach((logo, index) => {
+                            if (index === 0) return;
+                            logo.setAttribute('alt', '');
+                            logo.setAttribute('aria-hidden', 'true');
+                        });
+                    }"""
+                )
                 time.sleep(0.15)
+                check_fonts(page, f"module{num}-slides", args.allow_font_fallback)
                 loaded_fonts = page.evaluate(
                     "() => [...document.fonts].filter(f => f.status === 'loaded').map(f => f.family)"
                 )
@@ -181,6 +248,8 @@ def main() -> int:
                     path=str(out_path),
                     print_background=True,
                     prefer_css_page_size=True,
+                    tagged=True,
+                    outline=True,
                     margin={"top": "0", "right": "0", "bottom": "0", "left": "0"},
                 )
                 shutil.copy2(out_path, book_pdf_dir / out_path.name)
@@ -195,12 +264,15 @@ def main() -> int:
                 page.emulate_media(media="print")
                 page.evaluate("() => document.fonts.ready")
                 time.sleep(0.25)
+                check_fonts(page, f"module{num}", args.allow_font_fallback)
                 page.pdf(
                     path=str(out_path),
                     format="Letter",
                     landscape=False,
                     print_background=True,
                     display_header_footer=True,
+                    tagged=True,
+                    outline=True,
                     header_template=build_header_template(num, title, logo_uri),
                     footer_template=build_footer_template(),
                     margin={"top": "0.65in", "right": "0.6in", "bottom": "0.65in", "left": "0.6in"},
@@ -209,6 +281,9 @@ def main() -> int:
                 print(f"   saved {out_path.stat().st_size:,} bytes")
 
             browser.close()
+    except MissingFontError as err:
+        print(f"ERROR: {err}", file=sys.stderr)
+        return 1
     finally:
         server.shutdown()
         server.server_close()

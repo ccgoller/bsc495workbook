@@ -1744,6 +1744,7 @@ pre.citation-block.citation-bibtex {
   .page-listen-bar,
   .module-resource-bar,
   .home-hero-video-card,
+  .quarto-video,
   #course-announcement-banner,
   .page-navigation,
   .nav-footer,
@@ -1852,6 +1853,18 @@ pre.citation-block.citation-bibtex {
   .table-responsive-region {
     overflow: visible !important;
     border: none !important;
+  }
+
+  // A captioned table taller than one page must flow from its caption; keeping the
+  // table region unbreakable pushed it to the next page and stranded the caption.
+  figure .table-responsive-region {
+    break-inside: auto;
+    page-break-inside: auto;
+  }
+
+  figcaption {
+    break-after: avoid;
+    page-break-after: avoid;
   }
 
   thead th {

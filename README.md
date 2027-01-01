@@ -50,6 +50,7 @@ Each module has a workbook chapter, a RevealJS slide deck, and PDF exports.
 - "Listen" toolbar on workbook pages (Web Speech API): play/pause, stop, section navigation, speed, and voice selection.
 - Searchable glossary of key terms with A–Z navigation and polite status announcements.
 - Alt text on images and descriptive link text throughout.
+- Exported PDFs are tagged (headings, lists, table headers, image alt text, document language) and carry heading bookmarks.
 - Peer-reviewed citations managed in [`references.bib`](./references.bib).
 
 ## Repository structure
@@ -85,6 +86,8 @@ quarto render --to html
 # 3. Export the 16 PDFs into pdf/ and _book/pdf/
 python3 scripts/export_pdfs.py
 ```
+
+The exporter stops with an error if Chromium cannot load Roboto / Roboto Mono (no network and no local copy), so PDFs are never silently produced in a fallback font. Pass `--allow-font-fallback` to export anyway.
 
 Live preview while editing:
 
